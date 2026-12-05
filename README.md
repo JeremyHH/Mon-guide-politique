@@ -36,10 +36,10 @@ Chaque push sur `main` lance `.github/workflows/deploy.yml`, qui construit le si
 
 ## Domaine
 
-Le site est publié par GitHub Pages sur **https://politique.zgougy.fr** (fichier `public/CNAME`).
+Le site est publié par GitHub Pages sur **https://mon-guide-politique.zgougy.fr** (fichier `public/CNAME`).
 Le chemin de base et l'URL du site sont fournis automatiquement au build par `actions/configure-pages` :
 aucun changement de code n'est nécessaire si le domaine change.
 
 Configuration requise (une fois) :
-1. DNS de `zgougy.fr` : enregistrement `CNAME` `politique` → `jeremyhh.github.io` (sur Cloudflare, en « DNS only » le temps que GitHub émette le certificat HTTPS).
-2. GitHub, *Settings → Pages* : *Custom domain* = `politique.zgougy.fr`, puis cocher *Enforce HTTPS*.
+1. DNS de `zgougy.fr` : enregistrement `CNAME` `mon-guide-politique` → `jeremyhh.github.io` (sur Cloudflare, en « DNS only » le temps que GitHub émette le certificat HTTPS).
+2. GitHub, *Settings → Pages* : *Custom domain* = `mon-guide-politique.zgougy.fr`, puis cocher *Enforce HTTPS*.
