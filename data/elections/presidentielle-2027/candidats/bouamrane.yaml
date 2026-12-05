@@ -2,9 +2,9 @@
 prenom: "Karim"
 nom: "Bouamrane"
 parti: "La France humaine et forte"
-statut: declare
+statut: retire
 declaration: 2026-06-09
-bio: "Maire socialiste de Saint-Ouen-sur-Seine depuis 2020, fondateur du mouvement La France humaine et forte. Candidat déclaré hors de la primaire du PS, à laquelle il est opposé ; veut éviter un second tour entre le RN et LFI."
+bio: "Maire socialiste de Saint-Ouen-sur-Seine depuis 2020, fondateur du mouvement La France humaine et forte. Candidat hors de la primaire du PS, il a retiré sa candidature le 3 décembre 2026 pour soutenir Raphaël Glucksmann."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://www.karimbouamrane2027.org/", type: campagne }
 positions:
@@ -65,6 +65,7 @@ photo:
   annee: 2026
 # Campagne : dates clés propres au candidat
 campagne:
+  - { date: 2026-12-03, quand: "3 décembre 2026", type: annonce, quoi: "Retire sa candidature sur BFMTV et apporte son soutien à Raphaël Glucksmann.", source: { titre: "LCP (3 décembre 2026)", url: "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et" } }
   - { date: 2026-05-17, quand: "17 mai 2026", type: parti, quoi: "Juge que le projet de primaire de la gauche « prend du plomb dans l'aile » et se dit opposé à toute primaire.", source: { titre: "franceinfo (17 mai 2026)", url: "https://www.franceinfo.fr/politique/ps/presidentielle-2027-tout-le-projet-primaire-de-la-gauche-prend-du-plomb-dans-l-aile-estime-karim-bouamrane-maire-socialiste-de-saint-ouen_8009609.html" } }
   - { date: 2026-06-09, quand: "9 juin 2026", type: annonce, quoi: "Annonce sa candidature sur France Inter : « Moi, Karim Bouamrane, je suis candidat pour la prochaine élection présidentielle ».", source: { titre: "franceinfo (9 juin 2026)", url: "https://www.franceinfo.fr/elections/presidentielle/karim-bouamrane-maire-ps-de-saint-ouen-annonce-sa-candidature-a-la-presidentielle_8051630.html" } }
   - { date: 2026-06-30, quand: "30 juin 2026", type: parti, quoi: "Dénonce les « barons socialistes » et maintient son refus d'une primaire : « Ce sont les sondages qui vont nous départager ».", source: { titre: "franceinfo (30 juin 2026)", url: "https://www.franceinfo.fr/elections/presidentielle/le-maire-de-saint-ouen-karim-bouamrane-fustige-les-barons-socialistes-qui-le-meprisent-et-que-sa-candidature-a-la-presidentielle-2027-bouscule_8086388.html" } }

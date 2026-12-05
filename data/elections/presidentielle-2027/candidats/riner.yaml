@@ -1,0 +1,33 @@
+# Positions avec « statut: verifie » : sourcées. Aucune position sourcée sur les six thèmes au 6 décembre 2026.
+prenom: "Teddy"
+nom: "Riner"
+parti: "Sans étiquette"
+statut: declare
+declaration: 2026-11-09
+bio: "Judoka, triple champion olympique individuel (2012, 2016, 2024). Déclare sa candidature le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux, sans étiquette partisane."
+positions:
+  retraites: null
+  immigration: null
+  energie: null
+  fiscalite: null
+  europe: null
+  securite: null
+analyses: []
+# Profil (sources : voir sourcesProfil)
+naissance: { date: 1989-04-07, lieu: "Les Abymes (Guadeloupe)" }
+biographie: "Judoka dans la catégorie des plus de 100 kg, il compte trois titres olympiques individuels et onze titres de champion du monde. Il n'a jamais exercé de mandat électif ni de fonction partisane."
+fonctions:
+  - { intitule: "N'a jamais exercé de mandat électif", periode: "" }
+resultats: []
+condamnations: []
+procedures: []
+# Campagne : dates clés propres au candidat
+campagne:
+  - { date: 2026-11-09, quand: "9 novembre 2026", type: annonce, quoi: "Annonce sa candidature dans une vidéo publiée sur ses réseaux sociaux.", source: { titre: "RTS (9 novembre 2026)", url: "https://www.rts.ch/info/monde/2026/article/presidentielle-2027-teddy-riner-annonce-sa-candidature-29410550.html" } }
+# Budget : pas de chiffrage global publié au 6 décembre 2026
+budget: null
+soutiens: []
+medias: []
+sourcesProfil:
+  - { titre: "Wikipédia, article « Teddy Riner » (consulté le 6 décembre 2026)", url: "https://fr.wikipedia.org/wiki/Teddy_Riner" }
+  - { titre: "RTS (9 novembre 2026)", url: "https://www.rts.ch/info/monde/2026/article/presidentielle-2027-teddy-riner-annonce-sa-candidature-29410550.html" }

@@ -1,13 +1,11 @@
-# Fiche en attente : non publiée tant que la candidature n'est pas officiellement déclarée
-# (annonce du 17 septembre 2026 sur BFMTV ; déclaration officielle attendue).
-# Pour la publier : renseigner `declaration`, puis déplacer ce fichier dans ../candidats/.
 # Positions avec « statut: verifie » : sourcées. Les autres restent à sourcer.
 prenom: "Éric"
 nom: "Zemmour"
 parti: "Reconquête"
 statut: declare
+declaration: 2026-11-10
 representation: true
-bio: "Président de Reconquête, candidat en 2022. A confirmé sa candidature le 17 septembre 2026 ; déclaration formelle annoncée pour l'automne."
+bio: "Président de Reconquête, candidat en 2022. Après l'avoir confirmée le 17 septembre 2026, a officiellement déclaré sa candidature le 10 novembre 2026 au journal de 20 h de TF1."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://www.parti-reconquete.fr/", type: parti }
 positions:
@@ -149,6 +147,7 @@ photo:
   annee: 2022
 # Campagne : dates clés propres au candidat (les étapes communes viennent du calendrier de l'élection)
 campagne:
+  - { date: 2026-11-10, quand: "10 novembre 2026", type: annonce, quoi: "Déclare officiellement sa candidature au journal de 20 h de TF1 ; promet un référendum sur l'immigration.", source: { titre: "Ouest-France (10 novembre 2026)", url: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-eric-zemmour-annonce-officiellement-sa-candidature-e868a4c6-dd1d-11f1-a62b-776e3051b0df" } }
   - { date: 2026-09-13, quand: "13 septembre 2026", type: meeting, quoi: "Meeting dans les Yvelines : appelle à « l'immigration négative ».", source: { titre: "L'Avenir/Belga (18 septembre 2026)", url: "https://www.lavenir.net/actu/monde/2026/09/18/zemmour-confirme-quil-sera-candidat-a-lelection-presidentielle-en-france-et-durcit-encore-son-discours-sur-limmigration-5OFMOVM6CVCDFHY4B3GI5QID3Q/" } }
   - { date: 2026-09-17, quand: "17 septembre 2026", type: annonce, quoi: "Confirme sur BFMTV qu'il sera candidat ; déclaration formelle annoncée pour l'automne.", source: { titre: "L'Avenir/Belga (18 septembre 2026)", url: "https://www.lavenir.net/actu/monde/2026/09/18/zemmour-confirme-quil-sera-candidat-a-lelection-presidentielle-en-france-et-durcit-encore-son-discours-sur-limmigration-5OFMOVM6CVCDFHY4B3GI5QID3Q/" } }
 # Tournée : meetings, déplacements, salons et débats (dates à venir incluses)
