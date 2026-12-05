@@ -2,9 +2,9 @@
 prenom: "François"
 nom: "Ruffin"
 parti: "Debout !"
-statut: declare
+statut: retire
 declaration: 2026-01-26
-bio: "Député de la Somme depuis 2017, journaliste et documentariste, fondateur de Debout !. Candidat qu'il y ait ou non une primaire de la gauche ; propose que le président soit payé au Smic."
+bio: "Député de la Somme depuis 2017, journaliste et documentariste, fondateur de Debout !. A retiré sa candidature le 21 novembre 2026, faute de primaire commune à la gauche, sans soutenir d'autre candidat."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://nouspresident.fr/", type: campagne }
 positions:
@@ -72,6 +72,7 @@ photo:
   annee: 2022
 # Campagne : dates clés propres au candidat
 campagne:
+  - { date: 2026-11-21, quand: "21 novembre 2026", type: annonce, quoi: "Retire sa candidature, faute de primaire commune à la gauche, sans appeler à soutenir un autre candidat.", source: { titre: "LCP (21 novembre 2026)", url: "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de" } }
   - { date: 2026-01-26, quand: "26 janvier 2026", type: annonce, quoi: "Se déclare candidat à une primaire de la gauche.", source: { titre: "franceinfo (30 janvier 2026)", url: "https://www.franceinfo.fr/politique/ps/primaire-a-gauche/francois-ruffin-paye-au-smic-une-fois-president-c-est-un-symbole-il-nous-faut-une-grande-loi-de-separation-de-l-argent-et-de-l-etat-explique-le-candidat-a-la-primaire-de-la-gauche_7774160.html" } }
   - { date: 2026-04-25, quand: "25 avril 2026", type: meeting, quoi: "Lance sa campagne lors d'un meeting à Lyon (environ 2 000 sympathisants).", source: { titre: "franceinfo (12 mai 2026)", url: "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-souhaite-qu-une-primaire-de-la-gauche-ait-lieu-mais-s-il-n-y-en-a-pas-j-y-vais-assure-francois-ruffin_7999316.html" } }
   - { date: 2026-05-12, quand: "12 mai 2026", type: annonce, quoi: "Confirme qu'il sera candidat même sans primaire de la gauche.", source: { titre: "franceinfo (12 mai 2026)", url: "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-souhaite-qu-une-primaire-de-la-gauche-ait-lieu-mais-s-il-n-y-en-a-pas-j-y-vais-assure-francois-ruffin_7999316.html" } }

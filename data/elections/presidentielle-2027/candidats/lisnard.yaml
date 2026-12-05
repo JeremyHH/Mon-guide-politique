@@ -65,6 +65,8 @@ photo:
   annee: 2013
 # Campagne : dates clés propres au candidat
 campagne:
+  - { date: 2026-11-30, quand: "30 novembre 2026", type: parti, quoi: "Dîner au Sénat avec Gabriel Attal, Bruno Retailleau, David Lisnard et Édouard Philippe : pas d'accord sur le mode de départage d'un candidat commun.", source: { titre: "franceinfo (30 novembre 2026)", url: "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html" } }
+  - { date: 2026-11-17, quand: "17 novembre 2026", type: parti, quoi: "Les équipes de Gabriel Attal, Bruno Retailleau et David Lisnard s'accordent sur le principe d'une primaire de la droite et du centre en janvier 2027, sans accord définitif.", source: { titre: "France 24 (17 novembre 2026)", url: "https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance" } }
   - { date: 2026-03-31, quand: "31 mars 2026", type: annonce, quoi: "Annonce sa candidature, quitte LR et plaide pour une primaire ouverte de la droite.", source: { titre: "LCP (1er avril 2026)", url: "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite" } }
 # Budget / chiffrage publié par le candidat (vérifié le 6 octobre 2026)
 budget:

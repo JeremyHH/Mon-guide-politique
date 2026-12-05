@@ -100,6 +100,7 @@ campagne:
 budget: null
 # Soutiens de personnalités (déclarations publiques depuis 2025, vérifiées le 5 octobre 2026)
 soutiens:
+  - { nom: "Karim Bouamrane", qualite: "Maire PS de Saint-Ouen-sur-Seine, ancien candidat déclaré", portee: national, date: 2026-12-03, source: { titre: "LCP (3 décembre 2026)", url: "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et" } }
   - { nom: "Michaël Delafosse", qualite: "Maire PS de Montpellier, président de la Métropole", portee: national, date: 2026-09-16, source: { titre: "La Tribune Dimanche (16 septembre 2026)", url: "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17131657444996/tribune-pres-de-300-elus-et-responsables-socialistes-appellent-a-voter-raphael-glucksmann-pour-la-primaire" } }
   - { nom: "Anne Hidalgo", qualite: "Ancienne maire de Paris, candidate PS à la présidentielle de 2022", portee: national, date: 2026-09-09, source: { titre: "franceinfo (9 septembre 2026)", url: "https://www.franceinfo.fr/elections/presidentielle/l-ancienne-maire-de-paris-anne-hidalgo-apporte-son-soutien-a-raphael-glucksmann-pour-la-presidentielle_8184305.html" } }
   - { nom: "Boris Vallaud", qualite: "Président du groupe socialiste à l'Assemblée nationale", portee: national, date: 2026-08-27, source: { titre: "franceinfo (27 août 2026)", url: "https://www.franceinfo.fr/elections/presidentielle/boris-vallaud-fait-le-choix-de-soutenir-raphael-glucksmann-pour-la-primaire-de-la-gauche-en-vue-de-la-presidentielle-2027_8165114.html" } }

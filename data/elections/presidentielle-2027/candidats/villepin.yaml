@@ -1,0 +1,37 @@
+# Positions avec « statut: verifie » : sourcées. Aucune position sourcée sur les six thèmes au 6 décembre 2026.
+prenom: "Dominique"
+nom: "de Villepin"
+parti: "La France humaniste"
+statut: declare
+declaration: 2026-11-20
+bio: "Ancien Premier ministre (2005-2007) et ministre des Affaires étrangères (2002-2004), fondateur de La France humaniste en 2025. Déclare sa candidature le 20 novembre 2026 : défend « le retour de l'État » et une présidence arbitre."
+positions:
+  retraites: null
+  immigration: null
+  energie: null
+  fiscalite: null
+  europe: null
+  securite: null
+analyses: []
+# Profil (sources : voir sourcesProfil)
+naissance: { date: 1953-11-14, lieu: "Rabat (Maroc)" }
+biographie: "Diplômé de Sciences Po et de l'ENA, diplomate de carrière. Secrétaire général de l'Élysée sous Jacques Chirac, puis ministre et Premier ministre, sans avoir jamais exercé de mandat électif. Devenu avocat et essayiste, il fonde en 2025 son mouvement, La France humaniste."
+fonctions:
+  - { intitule: "Premier ministre", periode: "2005 – 2007" }
+  - { intitule: "Ministre de l'Intérieur", periode: "2004 – 2005" }
+  - { intitule: "Ministre des Affaires étrangères", periode: "2002 – 2004" }
+  - { intitule: "Secrétaire général de la présidence de la République", periode: "1995 – 2002" }
+  - { intitule: "N'a jamais exercé de mandat électif", periode: "" }
+resultats: []
+condamnations: []
+procedures: []
+# Campagne : dates clés propres au candidat
+campagne:
+  - { date: 2026-11-20, quand: "20 novembre 2026", type: annonce, quoi: "Déclare sa candidature lors d'une conférence de presse à Paris.", source: { titre: "LCP (20 novembre 2026)", url: "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372" } }
+# Budget : pas de chiffrage global publié au 6 décembre 2026
+budget: null
+soutiens: []
+medias: []
+sourcesProfil:
+  - { titre: "Wikipédia, article « Dominique de Villepin » (consulté le 6 décembre 2026)", url: "https://fr.wikipedia.org/wiki/Dominique_de_Villepin" }
+  - { titre: "LCP (20 novembre 2026)", url: "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372" }
