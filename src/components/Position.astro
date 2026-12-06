@@ -3,8 +3,12 @@ import { dateFr } from "../lib/data";
 
 interface Props {
   position: { texte: string; statut: "verifie" | "a_verifier"; anterieur?: string; source?: { titre: string; url: string; date: Date } } | null | undefined;
+  /** Clé de la case « Je retiens » (« <élection>/<candidat>/<thème> ») ; sans clé, pas de case. */
+  cle?: string;
+  /** Pour l'étiquette accessible de la case : « <candidat>, <thème> ». */
+  libelle?: string;
 }
-const { position } = Astro.props;
+const { position, cle, libelle } = Astro.props;
 ---
 {position ? (
   <>
@@ -17,7 +21,49 @@ const { position } = Astro.props;
       ) : null}
       {position.statut === "a_verifier" && <span class="pill todo">À vérifier</span>}
     </span>
+    {cle && (
+      <label class="retenir">
+        <input type="checkbox" data-retenir={cle} aria-label={libelle ? `Je retiens : ${libelle}` : undefined} /> Je retiens
+      </label>
+    )}
   </>
 ) : (
   <span class="none">Pas de position connue</span>
 )}
+
+<script>
+  // Cases « Je retiens » : mémorisées dans ce navigateur seulement (rien n'est envoyé).
+  // Une même clé est cochée partout où elle apparaît (fiche du candidat, comparateur).
+  const CLE = "mon-guide-politique:retenues";
+  const lire = (): Record<string, true> => {
+    try {
+      return JSON.parse(localStorage.getItem(CLE) || "{}");
+    } catch {
+      return {};
+    }
+  };
+  const ecrire = (v: Record<string, true>) => {
+    try {
+      localStorage.setItem(CLE, JSON.stringify(v));
+    } catch {
+      // stockage indisponible (navigation privée stricte) : la case reste cochée jusqu'au rechargement
+    }
+  };
+  const synchroniser = () => {
+    const v = lire();
+    document.querySelectorAll<HTMLInputElement>("input[data-retenir]").forEach((i) => (i.checked = !!v[i.dataset.retenir!]));
+  };
+  document.addEventListener("change", (e) => {
+    const i = e.target as HTMLInputElement;
+    if (!i.matches?.("input[data-retenir]")) return;
+    const v = lire();
+    if (i.checked) v[i.dataset.retenir!] = true;
+    else delete v[i.dataset.retenir!];
+    ecrire(v);
+    synchroniser();
+  });
+  // Cases ajoutées après coup (vue face à face du comparateur) ou changées dans un autre onglet.
+  document.addEventListener("retenir:sync", synchroniser);
+  window.addEventListener("storage", (e) => e.key === CLE && synchroniser());
+  synchroniser();
+</script>

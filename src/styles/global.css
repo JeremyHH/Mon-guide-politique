@@ -558,3 +558,9 @@ table.resultats{min-width:520px}
 .da-barre{height:10px;background:var(--ground);border-radius:0 4px 4px 0}
 .da-barre span{display:block;height:100%;background:var(--s0);border-radius:0 4px 4px 0}
 .da-val{font-family:var(--f-mono);font-size:.74rem;color:var(--muted);text-align:right}
+/* Cases « Je retiens » (Position.astro) */
+.retenir{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-family:var(--f-display);font-size:.85rem;color:var(--muted);cursor:pointer;min-height:32px}
+.retenir input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+.retenir:has(input:checked){color:var(--accent);font-weight:600}
+.aide-retenir{margin:0 0 6px;color:var(--muted);font-size:.9rem;max-width:65ch}
+.cmp [data-col][hidden]{display:none}
