@@ -8,6 +8,7 @@ representation: true
 bio: "Président de Reconquête, candidat en 2022. Après l'avoir confirmée le 17 septembre 2026, a officiellement déclaré sa candidature le 10 novembre 2026 au journal de 20 h de TF1."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://www.parti-reconquete.fr/", type: parti }
+programme: { url: "https://leprogrammepourlafrance.fr/", titre: "Le programme pour la France (plateforme participative)", partiel: true, verifie: 2026-12-08 }
 positions:
   retraites:
     texte: "Repousser l'âge légal à « 64 voire 65 ans » et sortir progressivement de la répartition au profit de la capitalisation."

@@ -10,6 +10,7 @@ declaration: 2026-09-24
 bio: "Député du Haut-Rhin, apparenté au groupe Ensemble pour la République, ancien ministre délégué au Commerce extérieur (2022-2024) et ancien maire de Rixheim. Se présente sans étiquette en revendiquant « l'extrême centre » et une « refondation » du modèle français."
 # Site officiel (vérifié le 15 octobre 2026)
 site: { url: "https://becht2027.fr/", type: campagne }
+programme: { url: "https://becht2027.fr/projet-france/", titre: "Le Projet France", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration:

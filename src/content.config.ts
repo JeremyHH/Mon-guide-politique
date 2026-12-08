@@ -89,6 +89,11 @@ const candidats = defineCollection({
       .optional(),
     // Site officiel : de campagne si possible, sinon du parti ou du mouvement qui soutient la candidature.
     site: z.object({ url: z.string().url(), type: z.enum(["campagne", "parti", "mouvement"]) }).optional(),
+    // Programme publié par le candidat (ou son parti) : page officielle, pas un résumé de presse.
+    // partiel = une partie seulement (livret thématique, plateforme encore ouverte). Absent = rien de publié.
+    programme: z
+      .object({ url: z.string().url(), titre: z.string(), partiel: z.boolean().default(false), verifie: z.coerce.date() })
+      .optional(),
     // Clés = identifiants des thèmes de l'élection (vérifié dans src/lib/data.ts).
     positions: z.record(z.string(), position.nullable()),
     analyses: z.array(z.object({ titre: z.string(), resume: z.string(), source })).default([]),

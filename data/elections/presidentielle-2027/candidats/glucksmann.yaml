@@ -9,6 +9,7 @@ declaration: 2026-08-23
 bio: "Député européen, coprésident de Place publique. Vainqueur de la primaire PS – Place publique le 11 octobre 2026 (66,13 % dès le premier tour), il est le candidat soutenu par le Parti socialiste et Place publique."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://glucks2027.fr/", type: campagne }
+programme: { url: "https://glucks2027.fr/revolution-ecologique/", titre: "Révolution écologique : les 100 premiers jours", partiel: true, verifie: 2026-12-08 }
 positions:
   retraites:
     texte: "Supprimer la réforme de 2023 sans se focaliser sur l'âge légal : départ plus tôt pour les carrières hachées et les métiers pénibles, plus tard pour ceux en bonne santé."

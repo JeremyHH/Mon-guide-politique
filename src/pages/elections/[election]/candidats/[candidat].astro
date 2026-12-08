@@ -73,6 +73,14 @@ const TYPES_MEDIA = { interview: "Interview", debat: "Débat", emission: "Émiss
             <span class="site-domaine">{new URL(c.data.site.url).hostname.replace(/^www\./, "")} ↗</span>
           </a>
         )}
+        {c.data.programme ? (
+          <a class="site-officiel programme-officiel" href={c.data.programme.url} rel="noopener">
+            <span class="site-type">{c.data.programme.partiel ? "Programme (partiel)" : "Programme"}</span>
+            <span class="site-domaine">{c.data.programme.titre} ↗</span>
+          </a>
+        ) : c.data.statut === "declare" && (
+          <span class="programme-absent">Pas de programme publié à ce jour.</span>
+        )}
         {presidentiellesPassees(c).length > 0 && (
           <div class="deja-fiche">
             <span class="label">Déjà candidat·e à l'élection présidentielle</span>
