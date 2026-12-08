@@ -7,6 +7,7 @@ declaration: 2026-08-18
 bio: "Auteur-compositeur-interprète, acteur et écrivain, candidat à plusieurs élections depuis 2007. Candidat soutenu par le mouvement citoyen France Libre et par l'humoriste Dieudonné ; son programme défend notamment la sortie de l'Union européenne et de l'OTAN."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://dieudolalanne2027.com/", type: campagne }
+programme: { url: "https://dieudolalanne2027.com/programme", titre: "Le Projet 2027", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null

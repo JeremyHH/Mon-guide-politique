@@ -10,6 +10,7 @@ declaration: 2026-10-14
 bio: "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne (2018-2024) et directrice de la revue L'Audace !. Se revendique du « gaullisme social » et a lancé en septembre 2026 un mouvement destiné aux « orphelins de la politique », « Nous sommes la France »."
 # Site officiel (vérifié le 15 octobre 2026)
 site: { url: "https://www.natachapolony2027.fr/", type: campagne }
+programme: { url: "https://www.natachapolony2027.fr/projet", titre: "« Nous sommes la France »", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null

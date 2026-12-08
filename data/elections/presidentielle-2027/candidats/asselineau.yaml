@@ -6,6 +6,7 @@ statut: declare
 bio: "Fondateur et président de l'Union populaire républicaine (UPR), inspecteur général des finances. Candidat en 2017, il milite pour la sortie de la France de l'Union européenne (« Frexit »)."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://upr.fr/", type: parti }
+programme: { url: "https://upr.fr/notre-programme", titre: "Notre programme (UPR)", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null

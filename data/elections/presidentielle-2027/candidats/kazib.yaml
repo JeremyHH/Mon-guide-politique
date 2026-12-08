@@ -7,6 +7,7 @@ declaration: 2026-06-01
 bio: "Cheminot aiguilleur et syndicaliste SUD Rail, porte-parole de Révolution permanente, organisation trotskiste. Il avait tenté de se présenter en 2022 sans obtenir les parrainages nécessaires."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://anasse2027.fr/", type: campagne }
+programme: { url: "https://anasse2027.fr/programme", titre: "Programme 2027", verifie: 2026-12-08 }
 positions:
   retraites:
     texte: "Retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans condition de durée de cotisation."

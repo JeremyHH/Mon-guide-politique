@@ -8,6 +8,7 @@ representation: false
 bio: "Étudiant en histoire de 20 ans, originaire de Montreuil (Seine-Saint-Denis), fondateur du mouvement Trajectoire. Il parcourt la France en camion aménagé pour réunir les 500 parrainages, avec un projet central : une assemblée constituante tirée au sort chargée de rédiger une nouvelle Constitution."
 # Site officiel (vérifié le 15 octobre 2026)
 site: { url: "https://trajectoire2027.fr/", type: campagne }
+programme: { url: "https://trajectoire2027.fr/programme", titre: "Programme Trajectoire", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null

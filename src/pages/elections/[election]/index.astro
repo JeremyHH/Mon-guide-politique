@@ -94,10 +94,19 @@ const groupes = [
               {c.data.vainqueurPrimaire && <span class="pill vainqueur" title={`${c.data.vainqueurPrimaire.nom}${c.data.vainqueurPrimaire.resultat ? ` : ${c.data.vainqueurPrimaire.resultat}` : ""}`}>Vainqueur de la primaire</span>}
               <span class="status"><span class="pill ok">{STATUTS[c.data.statut]}</span></span>
             </div>
-            {c.data.site && (
-              <a class="ballot-site" href={c.data.site.url} rel="noopener" aria-label={`Site officiel de ${nomComplet(c)}`}>
-                {new URL(c.data.site.url).hostname.replace(/^www\./, "")} ↗
-              </a>
+            {(c.data.site || c.data.programme) && (
+              <div class="ballot-liens">
+                {c.data.site && (
+                  <a class="ballot-site" href={c.data.site.url} rel="noopener" aria-label={`Site officiel de ${nomComplet(c)}`}>
+                    {new URL(c.data.site.url).hostname.replace(/^www\./, "")} ↗
+                  </a>
+                )}
+                {c.data.programme && (
+                  <a class="ballot-site ballot-programme" href={c.data.programme.url} rel="noopener" aria-label={`Programme de ${nomComplet(c)}${c.data.programme.partiel ? " (partiel)" : ""}`}>
+                    programme{c.data.programme.partiel ? " (partiel)" : ""} ↗
+                  </a>
+                )}
+              </div>
             )}
             </div>
           ))}

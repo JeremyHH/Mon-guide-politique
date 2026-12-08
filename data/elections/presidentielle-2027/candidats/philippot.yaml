@@ -7,6 +7,7 @@ declaration: 2026-05-09
 bio: "Président des Patriotes, ancien vice-président du Front national et ancien député européen. Se dit prêt à se retirer au profit de Philippe de Villiers si celui-ci se présentait."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://les-patriotes.fr/", type: parti }
+programme: { url: "https://les-patriotes.fr/projetpourlafrance/", titre: "Projet pour la France", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null

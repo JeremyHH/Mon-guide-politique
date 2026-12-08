@@ -8,6 +8,7 @@ declaration: 2026-06-27
 bio: "Ingénieur, il a travaillé sur des projets locaux d'énergies renouvelables. Candidat d'Équinoxe, désigné par un vote des adhérents au jugement majoritaire."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://parti-equinoxe.fr/presidentielle-2027/", type: parti }
+programme: { url: "https://parti-equinoxe.fr/programme-2027/", titre: "Programme 2027 d'Équinoxe", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null

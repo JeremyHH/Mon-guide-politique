@@ -5,6 +5,7 @@ parti: "La France humaniste"
 statut: declare
 declaration: 2026-11-20
 bio: "Ancien Premier ministre (2005-2007) et ministre des Affaires étrangères (2002-2004), fondateur de La France humaniste en 2025. Déclare sa candidature le 20 novembre 2026 : défend « le retour de l'État » et une présidence arbitre."
+programme: { url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/", titre: "Réussir à nouveau (258 propositions)", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null
