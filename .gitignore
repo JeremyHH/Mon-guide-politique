@@ -2,3 +2,5 @@ node_modules/
 dist/
 .astro/
 .DS_Store
+# Programmes téléchargés par scripts/programmes (textes des candidats, non publiés)
+.programmes/

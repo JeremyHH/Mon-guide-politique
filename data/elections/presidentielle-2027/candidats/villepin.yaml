@@ -7,12 +7,168 @@ declaration: 2026-11-20
 bio: "Ancien Premier ministre (2005-2007) et ministre des Affaires étrangères (2002-2004), fondateur de La France humaniste en 2025. Déclare sa candidature le 20 novembre 2026 : défend « le retour de l'État » et une présidence arbitre."
 programme: { url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/", titre: "Réussir à nouveau (258 propositions)", verifie: 2026-12-08 }
 positions:
-  retraites: null
-  immigration: null
-  energie: null
-  fiscalite: null
-  europe: null
-  securite: null
+  retraites:
+    texte: "Clarifier le système de retraite autour de trois étages obligatoires, plutôt qu'une nouvelle réforme paramétrique."
+    mesures:
+      - "Système de retraite à trois étages obligatoires."
+      - "Refus d'une nouvelle réforme paramétrique de l'âge ou de la durée."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      date: 2026-12-09
+  immigration:
+    texte: "Un enregistrement biométrique obligatoire des étrangers sans titre de séjour et une « diplomatie migratoire » pour augmenter les réadmissions."
+    mesures:
+      - "Statut d'enregistrement biométrique obligatoire pour les étrangers sans titre de séjour."
+      - "Diplomatie migratoire pour augmenter fortement les réadmissions dans les pays d'origine."
+      - "Politique d'intégration décentralisée aux départements."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+      date: 2026-12-09
+  energie:
+    texte: "Une électricité abondante, bon marché et décarbonée, vendue aux industriels au prix de production du parc français."
+    mesures:
+      - "Électricité au prix de production du parc français pour les entreprises industrielles."
+      - "Un million de véhicules électriques compacts en leasing social, élargi aux revenus intermédiaires."
+      - "Mécanisme d'ajustement carbone aux frontières étendu progressivement."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      date: 2026-12-09
+  fiscalite:
+    texte: "Un « big bang fiscal » : passer de plus de 400 taxes à neuf impôts, rétablir l'ISF et repasser sous 3 % de déficit."
+    mesures:
+      - "Plus de 400 taxes remplacées par neuf impôts."
+      - "Rétablissement de l'impôt sur la fortune, barème proche de celui de 2016."
+      - "Impôts de production supprimés et intégrés à l'impôt sur les sociétés."
+      - "Règle pluriannuelle de finances publiques fixée par loi organique ; trajectoire sous 3 % de déficit."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      date: 2026-12-09
+  europe:
+    texte: "Un pilier européen de défense au sein de l'OTAN et des institutions européennes réformées pour l'efficacité."
+    mesures:
+      - "Pilier de défense européen membre de l'Alliance atlantique."
+      - "Consortium européen de modèles d'intelligence artificielle."
+      - "« Erasmus mondial de la culture » de 10 000 mobilités par an."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html"
+      date: 2026-12-09
+  securite:
+    texte: "Plus aucune peine sans exécution, un secrétariat d'État à la police judiciaire et des polices municipales renforcées par contrat avec l'État."
+    mesures:
+      - "Exécution de toutes les peines prononcées."
+      - "Secrétariat d'État à la police judiciaire contre la criminalité organisée."
+      - "Contrats État-collectivités pour les polices municipales."
+      - "5 000 places supplémentaires en EPIDE."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+      date: 2026-12-09
+  travail:
+    texte: "Une Charte des droits sociaux dans la Constitution, un emploi ou une formation garantis aux jeunes de 18 à 25 ans et « zéro accident du travail mortel » en 2032."
+    mesures:
+      - "Charte des droits sociaux et domaine réservé aux partenaires sociaux dans la Constitution."
+      - "Emploi ou formation garantis aux jeunes ni en emploi ni en formation."
+      - "Objectif zéro accident du travail mortel en 2032."
+      - "Sanctions financières du Défenseur des droits contre les discriminations à l'embauche."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+      date: 2026-12-09
+  sante:
+    texte: "Engager la « révolution de la prévention », garantir un accès rapide à un soignant et construire 100 000 places d'EHPAD et de logements pour le grand âge."
+    mesures:
+      - "Maillage de maisons de santé pour un accès rapide à un professionnel."
+      - "100 000 places d'EHPAD et de logements intermédiaires en dix ans."
+      - "Soins palliatifs de qualité pour tous, à domicile comme en institution."
+      - "Institut de santé environnementale sur l'effet des pesticides et pollutions."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+      date: 2026-12-09
+  education:
+    texte: "Répartir les moyens de l'éducation prioritaire selon l'indice de position sociale des élèves et ouvrir dès le bac un recrutement des enseignants réservé aux boursiers."
+    mesures:
+      - "Moyens de l'éducation prioritaire selon l'origine sociale des élèves, plutôt que par zones."
+      - "Présélection des futurs enseignants au niveau du bac, réservée aux boursiers."
+      - "École inclusive pilotée par un enseignant référent dans chaque établissement."
+      - "Statut d'attaché permanent d'enseignement à l'université."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      date: 2026-12-09
+  logement:
+    texte: "Une Banque publique du logement, plus de logements sociaux et 30 000 places d'hébergement « logement d'abord »."
+    mesures:
+      - "Banque publique du logement."
+      - "Production et rénovation de logements sociaux accélérées ; parc privé libéré."
+      - "30 000 places d'hébergement « logement d'abord »."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      date: 2026-12-09
+  agriculture:
+    texte: "Maintenir 400 000 exploitations familiales et financer la conversion de 20 % des exploitations au bio."
+    mesures:
+      - "Statut d'exploitation familiale : 400 000 exploitations maintenues."
+      - "Fonds national de transition agricole pour atteindre 20 % d'exploitations bio."
+      - "Plan de partage de l'eau à l'horizon 2050."
+      - "Rayon bio et local obligatoire dans les grandes surfaces."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      date: 2026-12-09
+  institutions:
+    texte: "Organiser des référendums réguliers et créer un référendum d'initiative citoyenne validé par le Conseil constitutionnel ; droit de vote à 16 ans."
+    mesures:
+      - "Référendums réguliers."
+      - "Référendum citoyen sur pétition d'une part significative des électeurs."
+      - "Droit de vote à 16 ans."
+      - "Autonomie fiscale renforcée des collectivités."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html"
+      date: 2026-12-09
+  defense:
+    texte: "Pérenniser la loi de programmation militaire et porter un multilatéralisme des biens communs (IA, climat, espace)."
+    mesures:
+      - "Effort de la loi de programmation militaire pérennisé ; filières de défense consolidées."
+      - "Traité universel de sécurité de l'IA et agence internationale à l'ONU."
+      - "Traité de l'espace interdisant sa militarisation et son appropriation."
+      - "Francophonie, premier espace international de coopération."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html"
+      date: 2026-12-09
+  societe:
+    texte: "Une réserve citoyenne nationale, des « Maisons du lien » dans chaque bassin de vie et l'accessibilité de tous les bâtiments publics d'ici 2035."
+    mesures:
+      - "Réserve citoyenne nationale et carte du citoyen engagé."
+      - "Maisons du lien dans chaque bassin de vie."
+      - "Bâtiments publics accessibles aux personnes handicapées d'ici 2035."
+      - "4 % de l'impôt sur le revenu affectés à l'audiovisuel public."
+    statut: verifie
+    source:
+      titre: "La France humaniste, « Réussir à nouveau », 258 propositions (page consultée le 9 décembre 2026)"
+      url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1953-11-14, lieu: "Rabat (Maroc)" }

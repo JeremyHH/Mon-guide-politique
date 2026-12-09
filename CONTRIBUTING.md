@@ -35,6 +35,8 @@ Uniquement les étapes institutionnelles, communes à tous les candidats (décre
 positions:
   retraites:
     texte: "Une phrase factuelle, sans adjectif."
+    mesures:                 # facultatif, 8 au plus : mesures précises de la même source
+      - "Âge légal porté à 65 ans."
     statut: verifie          # ou a_verifier
     source:
       titre: "Programme 2027, p. 12"
@@ -48,6 +50,7 @@ Pour une page de programme non datée (site de campagne), indiquer la date de co
 - Source primaire en priorité : programme, site officiel, discours, interview filmée.
 - Pas de déclaration trouvée : `retraites: null` (affiché « Pas de position connue »).
 - Même longueur approximative pour tous les candidats sur un même thème.
+- `mesures` : une phrase courte par mesure, tirée de la même source que la position (de préférence le programme officiel, lien `programme:` de la fiche). Les outils de `scripts/programmes/` téléchargent et indexent les programmes pour les retrouver.
 
 ## Une analyse
 

@@ -9,18 +9,138 @@ bio: "Avocat, essayiste et réalisateur franco-espagnol, auteur du pamphlet « C
 site: { url: "https://ruches.org/juan-branco", type: mouvement }
 programme: { url: "https://ruches.org/le-projet", titre: "La Voie, programme intégral", verifie: 2026-12-08 }
 positions:
-  retraites: null
-  immigration: null
-  energie: null
-  fiscalite: null
-  europe:
-    texte: "Estime qu'il faut « se préparer à la sortie de l'Union européenne », et éventuellement de l'euro, pour redonner au peuple la possibilité de décider."
+  retraites:
+    texte: "Aligner les régimes de retraite et fixer les taux selon l'espérance de vie de chaque catégorie sociale et professionnelle."
+    mesures:
+      - "Alignement des régimes de retraite, fin des régimes dérogatoires de la fonction publique."
+      - "Taux fixés selon l'espérance de vie par catégorie, renforcement des bas revenus."
+      - "Suppression de l'abattement fiscal de 10 % sur les pensions."
     statut: verifie
     source:
-      titre: "Sud Radio, « L'avocat Juan Branco, candidat à la présidentielle »"
-      url: "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle"
-      date: 2025-12-19
-  securite: null
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  immigration:
+    texte: "Un droit d'asile à deux niveaux et un asile attribué par commission citoyenne aux « combattants de la liberté »."
+    mesures:
+      - "Asile à deux niveaux : selon la situation individuelle, puis selon l'origine géographique."
+      - "Asile attribué par une commission citoyenne aux combattants de la liberté ; loi sur les lanceurs d'alerte réformée."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  energie: null
+  fiscalite:
+    texte: "Rétablir l'ISF et supprimer trente cotisations, vingt petits impôts et de nombreuses niches fiscales."
+    mesures:
+      - "Rétablissement de l'ISF avec précompte sur les droits de succession."
+      - "Suppression de trente cotisations et de vingt impôts à faible rendement."
+      - "Suppression du crédit d'impôt recherche et des niches (tickets-restaurant, chèques-vacances, journalistes, mécénat)."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  europe:
+    texte: "Un référendum sur la sortie de l'Union européenne, de l'euro, du Conseil de l'Europe et de Schengen, et la création d'une « Union des peuples européens »."
+    mesures:
+      - "Référendum (article 11) sur la sortie de l'UE, de l'euro, du Conseil de l'Europe et de Schengen."
+      - "Union des peuples européens et Union des peuples francophones."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  securite:
+    texte: "Supprimer les brigades anticriminalité au profit d'une police de proximité et créer un « Tribunal populaire » de transition."
+    mesures:
+      - "Suppression des BAC, police de proximité."
+      - "Tribunal populaire et Comité de clémence pour dix ans."
+      - "Justice de droit commun en toute matière."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  travail:
+    texte: "Un grand service public de l'emploi et de la formation, et une caisse de sécurité professionnelle à la place de l'assurance chômage."
+    mesures:
+      - "Fusion de France Travail, des missions locales, de l'AFPA, des GRETA et de France Compétences."
+      - "Allocations chômage dégressives dès la première année."
+      - "Prix planchers garantis."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  sante:
+    texte: "Un service public de la santé universel, une industrie pharmaceutique publique et un corps de médecine ambulatoire public."
+    mesures:
+      - "Service public de la santé universel."
+      - "Industrie pharmaceutique publique avec un pôle de recherche universitaire."
+      - "Corps de médecine ambulatoire (infirmiers, aides à domicile) dans la fonction publique hospitalière."
+      - "Unités de médecine scolaire itinérantes à partir du collège."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  education:
+    texte: "Doubler les budgets de la recherche et de l'enseignement, avec une hausse immédiate de 30 % pour les universités."
+    mesures:
+      - "Budgets des universités et de la recherche publique +30 % tout de suite, financés par la suppression du CIR."
+      - "Internats départementaux d'excellence non mixtes."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  logement:
+    texte: "Créer une garantie universelle des loyers."
+    mesures:
+      - "Garantie universelle des loyers."
+      - "Interdiction de rendre constructibles les espaces naturels incendiés."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  agriculture:
+    texte: "Interdire en cinq ans les pesticides cancérogènes et perturbateurs endocriniens et la spéculation bancaire sur les matières premières agricoles."
+    mesures:
+      - "Pesticides CMR de catégorie 1 et perturbateurs endocriniens interdits en cinq ans."
+      - "Interdiction des placements spéculant sur les prix agricoles."
+      - "Pépinières agricoles pour les produits locaux."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  institutions:
+    texte: "Remplacer l'Assemblée nationale et le Sénat par 14 500 « agoras » citoyennes, avec RIC en toutes matières et mandat révocable."
+    mesures:
+      - "Suppression du Sénat et de l'Assemblée nationale, 14 500 agoras de 3 500 citoyens."
+      - "RIC en toutes matières et mandat révocable."
+      - "Abrogation du 49.3."
+      - "Suppression des régions et des intercommunalités."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
+  defense:
+    texte: "Un référendum sur la sortie de l'OTAN, une politique de neutralité et un service d'État civil et militaire."
+    mesures:
+      - "Référendum sur la sortie de l'OTAN."
+      - "Neutralité et indépendance à l'égard des grandes puissances."
+      - "Service d'État, civil et militaire, soumis à référendum."
+      - "Commandes d'équipements souverains (frégates, hélicoptères, sous-marins)."
+    statut: verifie
+    source:
+      titre: "Juan Branco, « La Voie », programme intégral (page consultée le 9 décembre 2026)"
+      url: "https://ruches.org/le-projet"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1989-08-26, lieu: "Estepona (Andalousie, Espagne)" }

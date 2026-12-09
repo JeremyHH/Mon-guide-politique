@@ -11,37 +11,154 @@ site: { url: "https://marinetondelier.fr/", type: campagne }
 programme: { url: "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027", titre: "Le projet des Écologistes (557 mesures)", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Abroger la réforme de 2023 pour revenir à 62 ans ; objectif de 60 ans en priorité pour les carrières longues et les métiers pénibles, financé en partie par une réduction des exonérations de cotisations."
+    texte: "Abroger la réforme de 2023, revenir immédiatement à 62 ans et viser la retraite à 60 ans pour les carrières longues et pénibles."
+    mesures:
+      - "Âge minimum ramené à 62 ans tout de suite."
+      - "Retraite à 60 ans pour les carrières longues et les métiers pénibles."
+      - "Rendez-vous retraite à 55 ans pour les assurés aux faibles pensions."
+      - "Pensions des femmes du régime agricole améliorées."
     statut: verifie
     source:
-      titre: "franceinfo, « Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? »"
-      url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
-      date: 2026-09-30
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
   immigration:
-    texte: "Abroger la loi immigration de janvier 2024 ; refuser les quotas ; développer les voies légales de migration."
-    statut: a_verifier
+    texte: "Abroger les lois asile et immigration du quinquennat Macron et régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés."
+    mesures:
+      - "Abrogation des lois asile et immigration adoptées depuis 2017."
+      - "Régularisation sur critères objectifs : résidence, lien familial, activité professionnelle."
+      - "Fin des OQTF automatiques ou inapplicables."
+      - "Allocation pour demandeur d'asile revalorisée et indexée sur l'inflation."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
   energie:
-    texte: "Système reposant à terme sur les renouvelables, le nucléaire étant jugé trop cher et trop lent ; ne demande plus la fermeture anticipée des centrales existantes."
+    texte: "Sortir des énergies fossiles et refuser le nucléaire, jugé « ni viable ni crédible » ; supprimer les niches fiscales favorables aux fossiles."
+    mesures:
+      - "Pas de nouveau nucléaire : trop cher, trop lent, trop dangereux selon le programme."
+      - "Suppression progressive des niches fiscales favorables aux énergies fossiles."
+      - "Interdiction des vols intra-européens quand le train fait le trajet en moins de 4 h 30 ; trains de nuit."
+      - "Investissements fossiles des portefeuilles financiers réduits de 50 %."
     statut: verifie
     source:
-      titre: "Révolution Énergétique, « Qui dit quoi sur l'énergie parmi les candidats déclarés à la présidentielle ? »"
-      url: "https://www.revolution-energetique.com/actus/qui-dit-quoi-sur-lenergie-parmi-les-candidats-declares-a-la-presidentielle/"
-      date: 2026-06-27
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
   fiscalite:
-    texte: "Rétablir un ISF dès 1,3 million d'euros avec un volet climatique, soutenir la taxe Zucman, taxer de 10 % les héritages au-delà de 4 millions d'euros."
+    texte: "Taxer plus le capital que le travail : CSG sur les revenus du capital +3 points et taxe sur les transactions financières à 0,7 %."
+    mesures:
+      - "CSG sur les revenus du capital relevée de 3 points (livrets A et LDDS exonérés)."
+      - "Taxe sur les transactions financières portée à 0,7 %, assiette élargie."
+      - "Fin des exonérations de cotisations au-delà de 1,6 SMIC et sur les heures supplémentaires."
+      - "Hausse de la taxe sur les billets d'avion."
     statut: verifie
     source:
-      titre: "Les Écologistes, dossier de presse « Budget 2027 » (site de Marine Tondelier)"
-      url: "https://marinetondelier.fr/s/dossierpresse-budget2027.pdf"
-      date: 2026-08-26
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
   europe:
-    texte: "Une Europe fédérale, « écologique, sociale et démocratique », avec un État-providence européen et une justice fiscale européenne."
+    texte: "Plus de ressources propres pour le budget européen (taxes carbone aux frontières et sur les grandes entreprises) et une Europe de la défense."
+    mesures:
+      - "Ressources propres européennes : ajustement carbone aux frontières renforcé, taxation des grandes entreprises."
+      - "Lobbying des entreprises fossiles limité auprès des institutions européennes."
     statut: verifie
     source:
-      titre: "Site de Marine Tondelier, journal de campagne, « Épisode 27 - Une autre Europe est possible »"
-      url: "https://marinetondelier.fr/journal-de-campagne/une-autre-europe-est-possible"
-      date: 2026-09-16
-  securite: null
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  securite:
+    texte: "Rendre le parquet indépendant et renforcer la prévention, notamment des addictions."
+    mesures:
+      - "Parquet indépendant : nomination et discipline alignées sur celles des juges du siège."
+      - "Plus de moyens pour les « haltes soins addictions »."
+      - "200 inspecteurs du travail supplémentaires."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  travail:
+    texte: "Conditionner les exonérations de cotisations à des hausses de salaires, limiter l'écart de rémunération à 1 à 20 et garantir un emploi aux chômeurs de 55 ans."
+    mesures:
+      - "Exonérations restantes conditionnées aux hausses de salaires sous 2 000 €."
+      - "Écart de 1 à 20 entre dirigeants et salaire médian, condition des aides publiques."
+      - "Garantie d'emploi à 55 ans via « Territoires zéro chômeur de longue durée »."
+      - "Prud'hommes avec un magistrat professionnel et deux assesseurs."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  sante:
+    texte: "Prise en charge à 100 % des soins essentiels et sortie de la « civilisation des toxiques »."
+    mesures:
+      - "Soins essentiels à l'autonomie remboursés à 100 % par l'Assurance maladie."
+      - "500 nouvelles maisons France Services et unités mobiles."
+      - "Agence du médicament (ANSM) plus indépendante et mieux dotée."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  education:
+    texte: "Plus d'enseignants pour que chaque enfant maîtrise lire, écrire, compter avant le collège, et titulariser les 144 000 AESH."
+    mesures:
+      - "Recrutement d'enseignants pour la maîtrise des fondamentaux avant le collège."
+      - "Titularisation et formation des 144 000 AESH."
+      - "Plus d'heures d'éducation physique et sportive."
+      - "Enseignement moral et civique transformé en enseignement civique, professionnel et politique."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  logement:
+    texte: "Revaloriser les APL de 10 % sans hausse des loyers et créer des places d'hébergement inconditionnel."
+    mesures:
+      - "APL revalorisées de 10 %, avec un mécanisme contre la répercussion sur les loyers."
+      - "Places d'hébergement d'accueil inconditionnel (jusqu'à 200 000 nécessaires certains soirs)."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  agriculture:
+    texte: "Interdire immédiatement les pesticides les plus dangereux et imposer 50 % de produits bio, locaux et végétaux dans la restauration commerciale en 2032."
+    mesures:
+      - "Interdiction immédiate des pesticides CMR et volatils comme le prosulfocarbe."
+      - "50 % de produits bio, locaux et végétaux en restauration commerciale en 2032."
+      - "Interdiction des mutilations d'animaux d'élevage ; abattoirs de proximité."
+      - "Contrôle des grandes coopératives ; scrutin proportionnel aux chambres d'agriculture."
+      - "Interdiction de l'accaparement spéculatif des terres."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  institutions:
+    texte: "Fonder une « première république écologique » : lutte contre la corruption, indépendance de la justice et des médias, droit d'interpellation citoyenne."
+    mesures:
+      - "Droit de pétition auprès de toutes les assemblées, avec un seuil abaissé."
+      - "Éligibilité au Sénat dès 18 ans."
+      - "Concentration des médias limitée par une réforme de la loi de 1986."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
+  defense:
+    texte: "Intégrer l'armée française dans une Europe de la défense et soutenir l'Ukraine."
+    mesures:
+      - "Armée française inscrite dans l'Europe de la défense."
+      - "Fonds bilatéral de soutien à l'Ukraine et Facilité européenne pour la paix."
+      - "Exécution des mandats d'arrêt de la Cour pénale internationale contre Vladimir Poutine."
+    statut: verifie
+    source:
+      titre: "Les Écologistes, programme 2027 (PDF, consulté le 9 décembre 2026)"
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1986-08-23, lieu: "Bois-Bernard (Pas-de-Calais)" }
