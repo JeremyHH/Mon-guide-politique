@@ -19,6 +19,8 @@ const position = z
     source: source.optional(),
     // Position reprise d'un programme antérieur (ex. « Présidentielle 2022 »), faute de position actuelle.
     anterieur: z.string().optional(),
+    // Mesures précises du programme sur ce thème (une phrase chacune), de la même source que la position.
+    mesures: z.array(z.string().min(5)).max(8).default([]),
   })
   .refine((p) => p.statut !== "verifie" || p.source, {
     message: "Une position vérifiée doit avoir une source (titre, url, date).",

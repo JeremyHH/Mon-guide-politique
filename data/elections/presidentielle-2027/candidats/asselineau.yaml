@@ -8,10 +8,41 @@ bio: "Fondateur et président de l'Union populaire républicaine (UPR), inspecte
 site: { url: "https://upr.fr/", type: parti }
 programme: { url: "https://upr.fr/notre-programme", titre: "Notre programme (UPR)", verifie: 2026-12-08 }
 positions:
-  retraites: null
-  immigration: null
+  retraites:
+    texte: "Arrêter le processus de réforme des retraites, financé par la relance économique attendue de la sortie de l'euro."
+    mesures:
+      - "Fin des réformes reculant les droits à la retraite."
+      - "Garantie d'État du pouvoir d'achat des retraités après la sortie de l'euro."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
+  immigration:
+    texte: "Faire respecter les frontières dès la première année et donner un coup d'arrêt à l'immigration subie."
+    mesures:
+      - "Contrôle des frontières rétabli dès la première année."
+      - "Délit d'obstruction et d'aide au contournement de la loi visant des associations."
+      - "Interdiction de tout financement étranger des lieux de culte."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
   energie: null
-  fiscalite: null
+  fiscalite:
+    texte: "Mettre fin à « l'écrasement fiscal des classes moyennes » par une contribution universelle et proportionnelle de tous les ménages."
+    mesures:
+      - "Contribution de tous les ménages à l'impôt, proportionnelle aux revenus."
+      - "Baisse des taux d'imposition au fil des économies sur le train de vie de l'État."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
   europe:
     texte: "Sortir de l'Union européenne, de l'euro et de l'OTAN (« Frexit »)."
     statut: verifie
@@ -19,7 +50,75 @@ positions:
       titre: "Site de l'UPR, page d'accueil (page consultée le 4 octobre 2026)"
       url: "https://www.upr.fr/"
       date: 2026-10-04
-  securite: null
+  securite:
+    texte: "Augmenter de 20 % les budgets de la justice et de la police pour que toute condamnation soit exécutée."
+    mesures:
+      - "Budgets de la justice et de la police augmentés de 20 %."
+      - "Moyens du contre-terrorisme renforcés."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
+  travail:
+    texte: "Augmenter le SMIC brut de 24 % sur le quinquennat et créer un million d'emplois en trois ans grâce à la sortie de l'euro."
+    mesures:
+      - "SMIC brut +24 % sur cinq ans."
+      - "Un million d'emplois en trois ans attendus de la sortie de l'euro."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
+  sante:
+    texte: "Augmenter de 15 % le budget de l'hôpital public et suspendre les fermetures d'hôpitaux et de maternités."
+    mesures:
+      - "Budget de l'hôpital public +15 % dès le premier budget."
+      - "Moratoire sur la fermeture des hôpitaux publics et des maternités."
+      - "Interdiction de la rémunération des médecins hospitaliers par les laboratoires."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
+  education:
+    texte: "Rétablir le cadre national du baccalauréat et l'enseignement supérieur en français."
+    mesures:
+      - "Cadre de référence national du baccalauréat rétabli dès la première année."
+      - "Cours de l'enseignement supérieur en langue française."
+      - "Régime déclaratif rétabli pour l'instruction en famille."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
+  agriculture:
+    texte: "Revaloriser de 25 % les revenus des agriculteurs, interdire le glyphosate et arrêter les négociations de traités de libre-échange."
+    mesures:
+      - "Revenus agricoles garantis et revalorisés de 25 %."
+      - "Interdiction des pesticides dangereux comme le glyphosate, sans perte de revenus."
+      - "Arrêt des négociations de traités de libre-échange."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
+  defense:
+    texte: "Porter le budget de la défense à 3 % du PIB et revenir à une diplomatie gaullienne d'indépendance."
+    mesures:
+      - "Budget de la défense à 3 % du PIB."
+      - "Sortie de l'OTAN et diplomatie de souveraineté et d'indépendance."
+    statut: verifie
+    anterieur: "Présidentielle 2022"
+    source:
+      titre: "UPR, programme présidentiel et législatif 2022 (PDF, 15 février 2022)"
+      url: "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf"
+      date: 2022-02-15
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1957-09-14, lieu: "Paris" }

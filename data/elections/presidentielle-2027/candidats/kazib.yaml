@@ -10,29 +10,104 @@ site: { url: "https://anasse2027.fr/", type: campagne }
 programme: { url: "https://anasse2027.fr/programme", titre: "Programme 2027", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans condition de durée de cotisation."
+    texte: "Retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans condition d'annuités."
+    mesures:
+      - "Départ à 60 ans sans condition de durée de cotisation."
+      - "Départ à 55 ans pour les métiers pénibles."
     statut: verifie
     source:
-      titre: "Anasse Kazib 2027, « Programme » (page consultée le 4 octobre 2026)"
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
       url: "https://anasse2027.fr/programme"
-      date: 2026-10-04
+      date: 2026-12-09
   immigration:
-    texte: "Régulariser tous les sans-papiers et instaurer la liberté de circulation et d'installation."
+    texte: "Régulariser tous les sans-papiers ; liberté de circulation et d'installation."
+    mesures:
+      - "Régularisation de tous les sans-papiers."
+      - "Liberté de circulation et d'installation."
     statut: verifie
     source:
-      titre: "Anasse Kazib 2027, « Programme » (page consultée le 4 octobre 2026)"
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
       url: "https://anasse2027.fr/programme"
-      date: 2026-10-04
+      date: 2026-12-09
   energie: null
-  fiscalite: null
+  fiscalite:
+    texte: "Exproprier les banques et les secteurs stratégiques et supprimer les aides publiques aux grandes entreprises."
+    mesures:
+      - "Expropriation des groupes bancaires, prêts à taux zéro et fin des agios."
+      - "Expropriation des secteurs stratégiques (énergie, transports, banques, santé), placés sous le contrôle des travailleurs."
+      - "Suppression des aides publiques aux grandes entreprises."
+    statut: verifie
+    source:
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
+      url: "https://anasse2027.fr/programme"
+      date: 2026-12-09
   europe: null
   securite:
     texte: "Abroger les lois sécuritaires et dissoudre les corps spéciaux de police."
+    mesures:
+      - "Abrogation des lois sécuritaires, à commencer par la loi de 2004 sur les signes religieux à l'école."
+      - "Amnistie des manifestants, jeunes des quartiers populaires et syndicalistes condamnés."
+      - "Dissolution des corps spéciaux de police."
     statut: verifie
     source:
-      titre: "Anasse Kazib 2027, « Programme » (page consultée le 4 octobre 2026)"
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
       url: "https://anasse2027.fr/programme"
-      date: 2026-10-04
+      date: 2026-12-09
+  travail:
+    texte: "SMIC à 2 000 € net, hausse de 500 € de tous les salaires, semaine de 28 heures et interdiction des licenciements."
+    mesures:
+      - "SMIC à 2 000 € net, salaires augmentés de 500 € et indexés sur l'inflation."
+      - "Semaine de 28 heures sans baisse de salaire."
+      - "Interdiction des licenciements."
+      - "Fin de la sous-traitance et CDI pour tous."
+      - "Revenu étudiant au niveau du SMIC, financé par le patronat."
+    statut: verifie
+    source:
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
+      url: "https://anasse2027.fr/programme"
+      date: 2026-12-09
+  logement:
+    texte: "Exproprier les logements vides, plafonner et geler les loyers."
+    mesures:
+      - "Expropriation des logements vides."
+      - "Plafonnement et gel des loyers."
+    statut: verifie
+    source:
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
+      url: "https://anasse2027.fr/programme"
+      date: 2026-12-09
+  institutions:
+    texte: "Fin de la Ve République, du Sénat et de la fonction présidentielle."
+    mesures:
+      - "Suppression du Sénat et de la fonction de président de la République."
+    statut: verifie
+    source:
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
+      url: "https://anasse2027.fr/programme"
+      date: 2026-12-09
+  defense:
+    texte: "Aucun budget pour la guerre et retrait des troupes françaises à l'étranger."
+    mesures:
+      - "« Pas un euro pour la guerre » : démantèlement de l'industrie d'armement française."
+      - "Retrait des troupes françaises à l'étranger."
+      - "Suppression du SNU."
+      - "Soutien à l'autodétermination de la Palestine et de la Kanaky."
+    statut: verifie
+    source:
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
+      url: "https://anasse2027.fr/programme"
+      date: 2026-12-09
+  societe:
+    texte: "Avortement, PMA et transitions libres et gratuits ; abrogation de la loi de 2004 sur les signes religieux à l'école."
+    mesures:
+      - "Avortement, PMA et transitions de genre libres et gratuits."
+      - "Commissions contre les violences sexistes et sexuelles indépendantes des directions, au travail et dans les études."
+      - "Abrogation de la loi de 2004 sur les signes religieux à l'école."
+    statut: verifie
+    source:
+      titre: "Anasse Kazib 2027, « Programme », premières mesures (page consultée le 9 décembre 2026)"
+      url: "https://anasse2027.fr/programme"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1987-01-02, lieu: "Sarcelles (Val-d'Oise)" }

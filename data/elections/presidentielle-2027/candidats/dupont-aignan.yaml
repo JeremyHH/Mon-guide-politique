@@ -10,50 +10,167 @@ site: { url: "https://www.debout-la-france.fr/", type: parti }
 programme: { url: "https://www.debout-la-france.fr/notre-projet/", titre: "Le projet de Debout la France", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Maintenir l’âge de départ à 62 ans et la durée de cotisation actuelle, assouplir les règles pour les carrières longues et métiers pénibles, et réindexer les pensions sur l’inflation."
+    texte: "Maintenir l'âge de départ à 62 ans et 9 mois et indexer les pensions au moins sur l'inflation."
+    mesures:
+      - "Âge de départ maintenu à 62 ans et 9 mois."
+      - "Pensions indexées au minimum sur l'inflation."
+      - "Cumul emploi-retraite rétabli entre 62 et 67 ans."
+      - "Validation assouplie des trimestres des femmes d'agriculteurs."
     statut: verifie
-    anterieur: "Présidentielle 2022"
     source:
-      titre: "Élections présidentielles : les propositions des candidats sur la retraite"
-      url: "https://www.lafinancepourtous.com/2022/03/25/elections-presidentielles-les-propositions-des-candidats-sur-la-retraite/"
-      date: 2022-03-25
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/retraites/"
+      date: 2026-12-09
   immigration:
-    texte: "Rétablir les contrôles aux frontières nationales."
+    texte: "Sortir de Schengen, supprimer le droit du sol, suspendre le regroupement familial et réserver les aides non contributives aux Français."
+    mesures:
+      - "Sortie de Schengen et 10 000 agents aux frontières."
+      - "Suppression du droit du sol ; suspension du regroupement familial."
+      - "Fin des aides sociales non contributives pour les étrangers."
+      - "Interdiction des mariages avec des étrangers en situation irrégulière."
+      - "Sortie du Pacte européen sur la migration et l'asile."
     statut: verifie
     source:
-      titre: "franceinfo, « L'invité politique » du 2 juin 2026 (Nicolas Dupont-Aignan)"
-      url: "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-mardi-02-juin-2026_8001014.html"
-      date: 2026-06-02
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+      date: 2026-12-09
   energie:
-    texte: "Baisser le prix de l'électricité de 30 % en sortant du marché européen de l'électricité."
+    texte: "Supprimer les aides aux éoliennes et au solaire et sortir du marché européen de l'électricité."
+    mesures:
+      - "Fin des aides à l'éolien et au solaire, annulation du décret PPE3 (10 milliards d'euros)."
+      - "Sortie du marché européen de l'électricité, prix national."
+      - "Gel de la CSPE sur les factures."
     statut: verifie
     source:
-      titre: "franceinfo, « L'invité politique » du 2 juin 2026 (Nicolas Dupont-Aignan)"
-      url: "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-mardi-02-juin-2026_8001014.html"
-      date: 2026-06-02
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/environnement-energie/"
+      date: 2026-12-09
   fiscalite:
-    texte: "Exonérer de droits de succession la résidence principale et relever à 90 % le plafond d’exonération des pactes Dutreil pour la transmission d’entreprises."
+    texte: "Baisser la fiscalité des carburants et des successions, financé par la lutte contre la fraude."
+    mesures:
+      - "Suppression de la TVA sur la TICPE (« taxe sur la taxe »)."
+      - "Successions en ligne directe exonérées sur la résidence principale ; transmission d'entreprise exonérée."
+      - "Pôle antifraude de Bercy, objectif de 20 milliards d'euros."
+      - "Fin des subventions à des associations jugées « immigrationnistes » (10 milliards d'euros en trois ans)."
     statut: verifie
-    anterieur: "Présidentielle 2022"
     source:
-      titre: "Fiscalité successorale : le programme des candidats"
-      url: "https://www.lafinancepourtous.com/2022/01/31/fiscalite-successorale-le-programme-des-candidats/"
-      date: 2022-01-31
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/economie-travail/"
+      date: 2026-12-09
   europe:
-    texte: "Sortir de l'Union européenne pour la reconstruire sur d'autres bases."
+    texte: "Un référendum sur l'appartenance à l'Union européenne, la primauté du droit national et une « Europe des nations libres »."
+    mesures:
+      - "Référendum sur l'appartenance de la France à l'UE."
+      - "Primauté du droit national sur le droit européen."
+      - "Suppression du Digital Services Act."
+      - "Europe des nations libres et des coopérations."
     statut: verifie
     source:
-      titre: "franceinfo, « L'invité politique » du 2 juin 2026 (Nicolas Dupont-Aignan)"
-      url: "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-mardi-02-juin-2026_8001014.html"
-      date: 2026-06-02
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/affaires-europeennes/"
+      date: 2026-12-09
   securite:
-    texte: "Simplifier la législation pénale, abaisser la majorité pénale à 16 ans, réinstaurer les peines planchers et supprimer les aménagements de peine pour les récidivistes."
+    texte: "Créer 40 000 places de prison et abroger la loi de 2019 qui évite la prison pour les peines de moins d'un an."
+    mesures:
+      - "40 000 nouvelles places de prison."
+      - "Abrogation de la loi de 2019 sur les courtes peines."
+      - "« Droit de timbre » de 150 à 500 € pour chaque condamnation."
+      - "Recréation des Renseignements généraux."
     statut: verifie
-    anterieur: "Présidentielle 2022"
     source:
-      titre: "Présidentielle 2022 : Quelles sont les propositions en matière de justice de Nicolas Dupont-Aignan ?"
-      url: "https://www.lemondedudroit.fr/decryptages/79665-presidentielle-2022-quelles-sont-propositions-en-matiere-justice-nicolas-dupont-aignan.html"
-      date: 2022-02-01
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/securite/"
+      date: 2026-12-09
+  travail:
+    texte: "Porter le SMIC à 1 600 € net, compensé par une baisse des cotisations salariales."
+    mesures:
+      - "SMIC à 1 600 € net, financé par une baisse des cotisations salariales."
+      - "Exonération de charges pour le premier CDI d'un jeune et pour un chômeur de longue durée."
+      - "Congé parental de trois ans rémunéré à 75 % du SMIC, partagé entre les parents."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/economie-travail/"
+      date: 2026-12-09
+  sante:
+    texte: "Former 12 000 médecins par an et lier une bourse d'études à une installation en zone sous-dotée."
+    mesures:
+      - "12 000 médecins formés par an."
+      - "Bourse pour les étudiants en médecine contre une installation en zone sous-dotée."
+      - "80 000 postes de plus en EHPAD (+25 % d'encadrement)."
+      - "Lits de soins palliatifs en EHPAD avec une infirmière permanente."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/sante/"
+      date: 2026-12-09
+  education:
+    texte: "Un examen de fin de primaire conditionnant l'entrée au collège, des établissements « d'apaisement civique » et des internats d'excellence."
+    mesures:
+      - "Examen de type certificat d'études pour entrer au collège."
+      - "Établissements « d'apaisement civique » pour les élèves perturbateurs."
+      - "Internats pour élèves méritants."
+      - "Minimum d'œuvres classiques ; suppression des enseignements de langues d'origine."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/instruction-publique/"
+      date: 2026-12-09
+  logement:
+    texte: "Une garantie universelle des loyers impayés et des logements sociaux conditionnés dans les communes déjà très dotées."
+    mesures:
+      - "Garantie universelle des loyers impayés financée à 1 % du loyer."
+      - "Plus de nouveaux logements sociaux là où ils dépassent 50 % des résidences principales."
+      - "Bail résilié pour les locataires condamnés pour trafic de drogue."
+      - "Plus-values immobilières exonérées après dix ans."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/logement/"
+      date: 2026-12-09
+  agriculture:
+    texte: "Sortir de la PAC pour une politique agricole nationale, sur le modèle suisse ou canadien."
+    mesures:
+      - "Politique agricole nationale à la place de la PAC."
+      - "Pas de droits de succession sur les 100 premiers hectares de terres agricoles."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/agriculture/"
+      date: 2026-12-09
+  institutions:
+    texte: "Instaurer le référendum d'initiative citoyenne pour la loi et la Constitution."
+    mesures:
+      - "RIC législatif et constituant."
+      - "Référendum sur l'appartenance à l'UE."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/"
+      date: 2026-12-09
+  defense:
+    texte: "Sortir du commandement intégré de l'OTAN et porter le budget de la défense à 2,3 % du PIB, avec un second porte-avions."
+    mesures:
+      - "Sortie du commandement intégré de l'OTAN."
+      - "Budget de la défense à 2,3 % du PIB, sanctuarisé."
+      - "Second porte-avions et budget du renseignement doublé."
+      - "Service national."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/projet/defense/"
+      date: 2026-12-09
+  societe:
+    texte: "Revaloriser l'AAH d'environ 300 € pour les handicaps lourds et remplacer le pass Culture par un « ticket découverte culturelle »."
+    mesures:
+      - "AAH relevée d'environ 300 € pour les handicaps lourds."
+      - "« Ticket découverte culturelle » pour les 14-18 ans."
+      - "Service national pour l'emploi des 18-25 ans sans diplôme."
+    statut: verifie
+    source:
+      titre: "Debout la France, « Notre projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.debout-la-france.fr/notre-projet/"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1961-03-07, lieu: "Paris" }

@@ -9,18 +9,127 @@ bio: "Maire de Cannes depuis 2014 et président de l'Association des maires de F
 site: { url: "https://www.unenouvelleenergie.fr/", type: mouvement }
 programme: { url: "https://www.unenouvelleenergie.fr/notre-programme/", titre: "Le programme de Nouvelle Énergie", verifie: 2026-12-08 }
 positions:
-  retraites: null
-  immigration: null
-  energie: null
-  fiscalite:
-    texte: "Baisser l'impôt sur les sociétés de 25 % à 20 % et plafonner la taxation des revenus du capital à 22 %."
+  retraites:
+    texte: "Âge légal à 65 ans, avant une réforme d'ensemble combinant répartition et capitalisation."
+    mesures:
+      - "Âge légal porté à 65 ans, « impératif national »."
+      - "Puis système mixte répartition et capitalisation."
     statut: verifie
     source:
-      titre: "France 3 Provence-Alpes-Côte d'Azur, « David Lisnard appelle à \"libérer l'innovation\" en supprimant le principe de précaution de la Constitution »"
-      url: "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/cannes/en-pleine-campagne-pour-l-election-presidentielle-david-lisnard-appelle-a-liberer-l-innovation-en-supprimant-le-principe-de-precaution-de-la-constitution-3358204.html"
-      date: 2026-05-28
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+      date: 2026-12-09
+  immigration:
+    texte: "Diviser par huit la délivrance de titres de séjour, supprimer l'AME et inscrire la primauté du droit national en matière migratoire dans la Constitution."
+    mesures:
+      - "Titres de séjour divisés par huit ; quotas de main-d'œuvre qualifiée."
+      - "Regroupement familial conditionné à des ressources et à des tests d'intégration ; fin de l'automaticité du droit du sol."
+      - "AME remplacée par une aide d'urgence (700 millions d'euros d'économies)."
+      - "Rétention administrative portée à 24 mois ; demandes d'asile traitées dans les consulats."
+      - "Dénonciation de l'accord franco-algérien de 1968 ; sortie de la CEDH en dernier recours."
+      - "Référendum sur l'immigration."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+      date: 2026-12-09
+  energie: null
+  fiscalite:
+    texte: "Une « règle d'or » de maîtrise des comptes publics et la baisse des impôts de production."
+    mesures:
+      - "Règle institutionnelle de limitation des déficits."
+      - "Plan de réduction des déficits et de la dette."
+      - "Suppression de la C3S et de la CVAE."
+      - "Exonération de CFE et de cotisations Urssaf la première année d'une entreprise nouvelle."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/"
+      date: 2026-12-09
   europe: null
-  securite: null
+  securite:
+    texte: "Abaisser la majorité pénale à 16 ans, construire des places de prison et interdire les Frères musulmans."
+    mesures:
+      - "Majorité pénale à 16 ans ; excuse de minorité inversée dès 13 ans."
+      - "Sanction dès la première infraction ; effectifs doublés dans les juridictions correctionnelles."
+      - "Polices municipales renforcées, maires responsabilisés."
+      - "Interdiction des Frères musulmans, expulsion des prêcheurs radicaux."
+      - "Internats disciplinaires fermés pour mineurs."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/securite/"
+      date: 2026-12-09
+  travail:
+    texte: "Un contrat de travail unique fusionnant CDI et CDD, l'assouplissement du Code du travail et des charges patronales négatives pour embaucher des allocataires du RSA."
+    mesures:
+      - "Contrat de travail unique, indemnités de licenciement progressives."
+      - "Suppression des charges des particuliers employeurs au niveau du SMIC."
+      - "Charges patronales négatives pour l'embauche d'allocataires du RSA de longue durée."
+      - "Assouplissement du Code du travail."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+      date: 2026-12-09
+  sante:
+    texte: "Doubler le nombre d'étudiants en médecine d'ici 2030, supprimer les ARS et mieux rembourser les actes dans les zones sous-dotées."
+    mesures:
+      - "Étudiants en médecine doublés d'ici 2030 ; exercice supervisé dès la 5e année."
+      - "Conventionnement différencié : actes mieux remboursés dans les zones sous-dotées."
+      - "Suppression des ARS, maires à la présidence des conseils d'administration des hôpitaux."
+      - "Consortium pharmaceutique européen sur le modèle d'Airbus."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/sante/"
+      date: 2026-12-09
+  education:
+    texte: "Libre choix de l'école avec un chèque-éducation, suppression progressive de la carte scolaire et autonomie des établissements."
+    mesures:
+      - "Chèque-éducation : même financement public, quelle que soit l'école choisie."
+      - "Carte scolaire assouplie puis supprimée."
+      - "Chefs d'établissement libres de recruter les enseignants, revalorisés."
+      - "Programmes recentrés sur les fondamentaux ; internats et externats d'excellence."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/education/"
+      date: 2026-12-09
+  logement:
+    texte: "Revoir la loi SRU et remplacer l'interdiction de louer les « passoires thermiques » par un bonus-malus."
+    mesures:
+      - "Politique du logement non centrée sur le seul logement social ; loi SRU revue."
+      - "Bonus-malus à la place de l'interdiction de location des passoires thermiques."
+      - "DPE réformé pour ne plus pénaliser le chauffage électrique."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+      date: 2026-12-09
+  agriculture:
+    texte: "En finir avec les surtranspositions, imposer des clauses miroirs et recentrer la PAC sur la production."
+    mesures:
+      - "Fin des surtranspositions françaises des normes européennes."
+      - "Clauses miroirs obligatoires pour les produits importés."
+      - "Transfert d'une part des charges vers la valeur ajoutée pour améliorer les revenus."
+      - "Dossier PAC annuel remplacé par un contrat d'objectifs de cinq ans ; assurance aléas climatiques."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/agriculture/"
+      date: 2026-12-09
+  institutions:
+    texte: "Une décentralisation « radicale » avec des provinces, et une loi recentrée sur les grands principes."
+    mesures:
+      - "Quarante à cinquante provinces, compétences transférées et pouvoir réglementaire local."
+      - "Partage de recettes fiscales nationales avec les collectivités."
+      - "Droit d'initiative législative réservé au Parlement sur un périmètre défini."
+    statut: verifie
+    source:
+      titre: "Nouvelle Énergie, « Le programme de Nouvelle Énergie pour 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1969-02-02, lieu: "Limoges (Haute-Vienne)" }

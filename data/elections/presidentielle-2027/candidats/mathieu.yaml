@@ -14,6 +14,18 @@ positions:
   fiscalite: null
   europe: null
   securite: null
+  institutions:
+    texte: "Une présidence de transition : 500 citoyens tirés au sort rédigent en neuf mois une nouvelle Constitution, soumise au référendum."
+    mesures:
+      - "500 citoyens tirés au sort sous l'égide du CESE, en dix commissions."
+      - "Neuf mois de délibération en douze sessions de trois jours."
+      - "Référendum (article 11) au début et à la fin du processus."
+      - "Coût estimé de 167 à 253 millions d'euros, convention et référendum compris."
+    statut: verifie
+    source:
+      titre: "Benoit Mathieu 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://benoitmathieu2027.fr/programme"
+      date: 2026-12-09
 analyses: []
 # Profil : pas d'article Wikipédia ; sources = presse régionale
 biographie: "Sans expérience politique antérieure, il dit avoir décidé de se lancer après la réélection d'Emmanuel Macron en 2022. Il prévoit un tour de France à vélo d'environ 10 000 km en un an pour rencontrer en priorité des maires sans étiquette. Il défend une démocratie plus directe : référendum d'initiative citoyenne, conventions citoyennes tirées au sort et assemblée citoyenne chargée de réécrire la Constitution."

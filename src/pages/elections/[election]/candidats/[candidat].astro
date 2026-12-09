@@ -261,7 +261,7 @@ const TYPES_MEDIA = { interview: "Interview", debat: "Débat", emission: "Émiss
       {election.data.themes.map((t) => (
         <div class="pos">
           <h3>{t.nom}</h3>
-          <p><Position position={c.data.positions[t.id]} cle={`${c.id}/${t.id}`} libelle={`${nomComplet(c)}, ${t.nom}`} /></p>
+          <div class="pos-texte"><Position position={c.data.positions[t.id]} cle={`${c.id}/${t.id}`} libelle={`${nomComplet(c)}, ${t.nom}`} /></div>
         </div>
       ))}
     </section>

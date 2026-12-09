@@ -12,22 +12,54 @@ bio: "Député du Haut-Rhin, apparenté au groupe Ensemble pour la République, 
 site: { url: "https://becht2027.fr/", type: campagne }
 programme: { url: "https://becht2027.fr/projet-france/", titre: "Le Projet France", verifie: 2026-12-08 }
 positions:
-  retraites: null
+  retraites:
+    texte: "Une retraite par points négociée avec les partenaires sociaux puis soumise à référendum, avec un âge de départ choisi."
+    mesures:
+      - "Chaque euro cotisé donne un point."
+      - "Âge de départ choisi après un nombre minimal de trimestres."
+      - "Pension indexée sur le rapport entre actifs et retraités."
+      - "Réforme soumise à référendum."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-5-fcaa35990f220f19.pdf"
+      date: 2026-12-09
   immigration:
-    texte: "Reprendre le contrôle de la politique migratoire avec une politique « fondée sur le mérite et les projets », remanier entièrement le code de l'entrée et du séjour et faire de l'intégration une condition du séjour."
+    texte: "Un plan de contrôle de l'immigration : code de l'entrée et du séjour refondu, cinq catégories de titres et regroupement familial limité."
+    mesures:
+      - "Titres de séjour ramenés à cinq catégories."
+      - "Contingent annuel d'étudiants étrangers fixé par le Parlement."
+      - "Immigration de travail selon les besoins du marché ; nationalité possible après dix ans."
+      - "Regroupement familial limité hors Union européenne."
+      - "Programme d'échanges « Victor Hugo » pour les étudiants francophones."
     statut: verifie
     source:
-      titre: "Site de campagne d'Olivier Becht, « La sécurité » (page consultée le 15 octobre 2026)"
-      url: "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/"
-      date: 2026-10-15
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-7-a99af3a0434069da.pdf"
+      date: 2026-12-09
   energie:
-    texte: "Engager une « révolution énergétique » fondée sur le développement des carburants de synthèse, pour réduire la dépendance aux importations pétrolières."
+    texte: "Atteindre la neutralité carbone avant les objectifs européens ; taxes flottantes sur les carburants et baisse du prix de l'électricité."
+    mesures:
+      - "Neutralité carbone en avance sur les objectifs européens."
+      - "Taxes flottantes pour amortir les hausses à la pompe."
+      - "Production de carburants de synthèse en France."
     statut: verifie
     source:
-      titre: "Sud Radio, « Olivier Becht : \"Je suis candidat à l'élection présidentielle et j'irai jusqu'au bout !\" »"
-      url: "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout"
-      date: 2026-10-11
-  fiscalite: null
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/projet-france/les-5-refondations/refondation-energie/"
+      date: 2026-12-09
+  fiscalite:
+    texte: "Ni hausse ni baisse des taux d'impôts ; un « rabot » de 3 % sur toutes les dépenses publiques (50 milliards d'euros, un tiers du déficit)."
+    mesures:
+      - "Taux des impôts gelés pendant le quinquennat."
+      - "Abattement uniforme de 3 % sur toutes les dépenses publiques."
+      - "Fonds souverain « Fonds Marianne » pour financer les grands chantiers."
+      - "Interdiction du rachat des entreprises stratégiques par des puissances étrangères."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-10-35f1f9c6d62b4e2a.pdf"
+      date: 2026-12-09
   europe:
     texte: "Lancer une nouvelle dynamique européenne autour d'un « noyau dur » de six, sept ou huit États capables de peser face aux États-Unis et à la Chine."
     statut: verifie
@@ -36,12 +68,78 @@ positions:
       url: "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout"
       date: 2026-10-11
   securite:
-    texte: "Recruter 10 000 policiers, créer des centres de redressement encadrés par des militaires pour les délinquants les plus durs, ajouter des places en prison de haute sécurité et juger chaque affaire en dix-huit mois maximum."
+    texte: "Des peines plus rapides : courtes peines de trois jours, prisons de haute sécurité et centres de redressement encadrés par des militaires."
+    mesures:
+      - "Peines de prison courtes de trois jours, dans des lieux dédiés ; prisons modulaires."
+      - "Plus de places en prison de haute sécurité."
+      - "Centres de redressement encadrés par des militaires pour les délinquants les plus durs."
+      - "Écoles de la dernière chance pour les mineurs."
+      - "Obligation de soins pour les malades psychiatriques dangereux et les condamnés pour crimes sexuels."
     statut: verifie
     source:
-      titre: "Site de campagne d'Olivier Becht, « La sécurité » (page consultée le 15 octobre 2026)"
-      url: "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/"
-      date: 2026-10-15
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-7-a99af3a0434069da.pdf"
+      date: 2026-12-09
+  travail:
+    texte: "Un « CDI universel » qui suit le salarié d'un emploi à l'autre et remplace l'assurance chômage, le RSA et les aides au logement ; un « bouclier travail »."
+    mesures:
+      - "CDI universel avec un revenu socle entre deux emplois, contre une obligation de formation ou 25 heures d'activité d'intérêt général par semaine."
+      - "« Bouclier travail » : 60 % de chaque hausse de revenu reviennent en net au salarié."
+      - "Plus de 20 milliards d'euros d'économies attendues sur le chômage et l'inactivité."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-5-fcaa35990f220f19.pdf"
+      date: 2026-12-09
+  sante:
+    texte: "Une faculté de médecine dans presque chaque département, adossée à un hôpital, pour lutter contre les déserts médicaux."
+    mesures:
+      - "Faculté de médecine dans presque chaque département."
+      - "Accès rapide aux soins garanti."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf"
+      date: 2026-12-09
+  education:
+    texte: "Recréer les écoles normales et rémunérer les enseignants 1,8 SMIC en début de carrière."
+    mesures:
+      - "Rétablissement des écoles normales."
+      - "Salaire de début de carrière des enseignants à 1,8 SMIC."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/projet-france/videos/"
+      date: 2026-12-09
+  agriculture:
+    texte: "Un plan « Ambition Phyto Zéro » avec les agriculteurs pour se passer des pesticides d'ici dix ans."
+    mesures:
+      - "Sortie des pesticides en dix ans, avec les agriculteurs."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-8-51a3e2d478b8f0ba.pdf"
+      date: 2026-12-09
+  institutions:
+    texte: "Un référendum d'initiative citoyenne permettant de saisir l'Assemblée nationale, et un vote blanc qui peut annuler l'élection."
+    mesures:
+      - "RIC permettant à chacun de saisir directement l'Assemblée nationale."
+      - "Élection annulée et nouveau scrutin dans les trois mois si le vote blanc atteint la moitié des votants."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/projet-france/les-5-refondations/refondation-democratique-territoriale/"
+      date: 2026-12-09
+  societe:
+    texte: "Créer des « Maisons de Vie » de solidarité et un délit de radicalisation religieuse liée au terrorisme."
+    mesures:
+      - "Maisons de Vie : aide aux familles monoparentales, recherche d'hébergeurs volontaires."
+      - "Délit de radicalisation religieuse liée à une entreprise terroriste, jusqu'à trois ans de prison."
+    statut: verifie
+    source:
+      titre: "Olivier Becht, « Le Projet France », livre-programme (consulté le 9 décembre 2026)"
+      url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-5-fcaa35990f220f19.pdf"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1976-04-28, lieu: "Strasbourg (Bas-Rhin)" }

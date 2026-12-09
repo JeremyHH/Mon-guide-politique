@@ -6,7 +6,7 @@ type: presidentielle
 date: 2027-04-18
 libelleDate: "18 avril et 2 mai 2027"
 resume: "Élection du président de la République pour cinq ans, au suffrage universel direct, en deux tours."
-miseAJour: 2026-12-06
+miseAJour: 2026-12-09
 introCandidats: "Candidatures officiellement déclarées au 6 décembre 2026. Depuis la mi-octobre : Teddy Riner (9 novembre), Éric Zemmour (10 novembre, déclaration officielle) et Dominique de Villepin (20 novembre) se sont déclarés ; François Ruffin (21 novembre) et Karim Bouamrane (3 décembre, au profit de Raphaël Glucksmann) se sont retirés. Marine Tondelier retirera la sienne au profit de Jean-Luc Mélenchon si les adhérents écologistes approuvent l'accord avec LFI (vote du 10 au 13 décembre). Les parrainages (500 signatures d'élus) ne seront validés par le Conseil constitutionnel qu'au printemps 2027."
 
 themes:
@@ -16,6 +16,14 @@ themes:
   - { id: fiscalite, nom: Fiscalité et dépenses }
   - { id: europe, nom: Europe }
   - { id: securite, nom: Sécurité et justice }
+  - { id: travail, nom: Travail et pouvoir d'achat }
+  - { id: sante, nom: Santé }
+  - { id: education, nom: Éducation }
+  - { id: logement, nom: Logement }
+  - { id: agriculture, nom: Agriculture et alimentation }
+  - { id: institutions, nom: Institutions et démocratie }
+  - { id: defense, nom: Défense et international }
+  - { id: societe, nom: Société et laïcité }
 
 # Calendrier. « date » sert au tri et à repérer la prochaine étape ; « quand » est le libellé affiché.
 # phase : candidatures | campagne | vote | apres. indicatif : true quand la date n'est pas fixée par un texte.

@@ -11,33 +11,54 @@ site: { url: "https://www.avecretailleau.fr/", type: campagne }
 programme: { url: "https://www.avecretailleau.fr/projet", titre: "Mon projet", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Âge minimal de départ à 63 ans avec une décote de 7 % par an, taux plein automatique à 65 ans, lié à l'espérance de vie ; capitalisation pour 25 à 30 % des retraites des jeunes."
+    texte: "Pouvoir partir dès 63 ans, avec le taux plein garanti à 65 ans, et donner à chaque salarié un capital retraite."
+    mesures:
+      - "Départ possible dès 63 ans, taux plein garanti à 65 ans."
+      - "Suppression du « couperet » des 67 ans, en particulier pour les femmes."
+      - "Pénibilité traitée métier par métier."
+      - "Un capital retraite pour chaque salarié ; épargne retraite volontaire renforcée."
     statut: verifie
     source:
-      titre: "franceinfo, « Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? »"
-      url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
-      date: 2026-09-30
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/retraites"
+      date: 2026-12-09
   immigration:
-    texte: "Organiser un référendum sur l'immigration ; réduire fortement l'immigration légale."
+    texte: "Supprimer le droit du sol, fixer par la loi des quotas migratoires et conditionner les prestations sociales à cinq ans de séjour et de travail."
+    mesures:
+      - "Suppression du droit du sol."
+      - "Quotas migratoires fixés par la loi ; immigration de travail et étudiante réduites."
+      - "Prestations sociales après cinq ans de séjour et de travail."
+      - "Immigration familiale « exceptionnelle » ; fin des régularisations automatiques."
+      - "Départ forcé et immédiat comme règle ; centres de retour dans des pays tiers."
     statut: verifie
     source:
-      titre: "Euronews, « Présidentielle de 2027 : Bruno Retailleau annonce sa candidature et promet des référendums »"
-      url: "https://fr.euronews.com/2026/02/12/presidentielle-de-2027-bruno-retailleau-annonce-sa-candidature-et-promet-des-referendums"
-      date: 2026-02-12
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/immigration"
+      date: 2026-12-09
   energie:
-    texte: "Prolonger le parc nucléaire existant, construire six EPR2 et relancer les réacteurs à neutrons rapides."
+    texte: "Prolonger les centrales nucléaires jusqu'à 80 ans, construire les EPR2 et cesser de subventionner ce qui fait monter la facture."
+    mesures:
+      - "Centrales nucléaires prolongées jusqu'à 80 ans ; EPR2 et réacteurs de quatrième génération."
+      - "Production et stockage hydroélectriques accrus."
+      - "Fin des subventions qui font monter la facture ; charges réduites sur l'électricité."
+      - "Production d'électricité décidée en France, prix stabilisé."
     statut: verifie
     source:
-      titre: "Révolution Énergétique, « Qui dit quoi sur l'énergie parmi les candidats déclarés à la présidentielle ? »"
-      url: "https://www.revolution-energetique.com/actus/qui-dit-quoi-sur-lenergie-parmi-les-candidats-declares-a-la-presidentielle/"
-      date: 2026-06-27
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/electricite"
+      date: 2026-12-09
   fiscalite:
-    texte: "Réduire de 250 000 à 300 000 le nombre de fonctionnaires, supprimer ou réévaluer tous les trois ans les agences de l'État."
+    texte: "197 milliards d'euros d'économies, dont 146 milliards pour réduire le déficit, et une « règle d'or » budgétaire."
+    mesures:
+      - "Règle d'or budgétaire."
+      - "56 milliards d'euros par la réforme de l'État et la suppression d'agences."
+      - "32 milliards d'euros par la suppression de politiques et de dispositifs."
+      - "Handicap fiscal des entreprises réduit de 60 %."
     statut: verifie
     source:
-      titre: "Public Sénat, « Dette, retraites, fiscalité… que retenir du premier débat des candidats à l'élection présidentielle ? »"
-      url: "https://www.publicsenat.fr/actualites/politique/dette-retraites-fiscalite-que-retenir-du-premier-debat-des-candidats-a-lelection-presidentielle"
-      date: 2026-08-27
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/comptes-publics"
+      date: 2026-12-09
   europe:
     texte: "« Bouclier constitutionnel » pour faire primer le droit français sur le droit européen, notamment en matière d'immigration et de sécurité."
     statut: verifie
@@ -52,6 +73,81 @@ positions:
       titre: "Public Sénat, « Présidentielle 2027 : Bruno Retailleau veut \"renverser la table\" avec une profonde réforme constitutionnelle »"
       url: "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle"
       date: 2026-09-03
+  travail:
+    texte: "Rendre 30 milliards d'euros aux salariés et aux entreprises, plafonner les aides sociales à 70 % du SMIC et réduire les allocations chômage."
+    mesures:
+      - "500 € par an rendus à tous les salariés ; seuil « zéro cotisation » pour rapprocher brut et net."
+      - "Aides sociales plafonnées à 70 % du SMIC."
+      - "Durée et montant des allocations chômage réduits."
+      - "Code du travail refondé sur 50 principes ; 100 règles pénalisantes supprimées."
+    statut: verifie
+    source:
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/travail"
+      date: 2026-12-09
+  education:
+    texte: "Concentrer le primaire et le collège sur les savoirs, rétablir la sélection et faire de l'école un « sanctuaire »."
+    mesures:
+      - "Primaire et collège recentrés sur les savoirs fondamentaux."
+      - "Évaluation « qui dit la vérité » et sélection rétablies."
+      - "Formation et recrutement des enseignants reconstruits."
+      - "Établissements libres, familles rendues au choix de l'école ; chaque établissement évalué."
+      - "Voie professionnelle confiée aux régions et aux branches ; priorité à l'apprentissage."
+    statut: verifie
+    source:
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/education"
+      date: 2026-12-09
+  logement:
+    texte: "Verser 9 000 € aux communes par logement neuf, geler dix ans les normes de construction, supprimer l'encadrement des loyers et abroger le ZAN."
+    mesures:
+      - "9 000 € versés aux communes par logement neuf."
+      - "Normes de construction gelées pendant dix ans ; abrogation du « zéro artificialisation nette »."
+      - "Fin de l'encadrement des loyers et des interdictions de louer liées au DPE."
+      - "Expulsions accélérées pour squat ou impayés."
+      - "Logement social prioritaire pour les actifs ; vente des HLM aux locataires."
+    statut: verifie
+    source:
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/logement"
+      date: 2026-12-09
+  agriculture:
+    texte: "Protéger l'agriculture dans la Constitution, supprimer le principe de précaution par référendum et aligner les règles agricoles sur l'Europe."
+    mesures:
+      - "Agriculture protégée dans la Constitution."
+      - "Principe de précaution supprimé par référendum ; suppression de l'OFB."
+      - "Fin des surtranspositions : règles alignées sur l'Europe."
+      - "Stockage de l'eau autorisé pour les agriculteurs."
+      - "Budget agricole européen garanti sur sept ans ; importations contrôlées."
+    statut: verifie
+    source:
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/agriculture"
+      date: 2026-12-09
+  institutions:
+    texte: "Élargir le référendum à toute la matière législative, abaisser le seuil du référendum d'initiative partagée et inscrire une clause de sauvegarde dans la Constitution."
+    mesures:
+      - "Référendum possible sur toute la matière législative."
+      - "Seuil du référendum d'initiative partagée abaissé."
+      - "Clause de sauvegarde nationale contre les interprétations des juridictions européennes."
+      - "Censure d'une loi par le Conseil constitutionnel contestable par référendum ou par le Congrès (« dernier mot démocratique »)."
+      - "Droit à la sécurité inscrit dans la Constitution."
+    statut: verifie
+    source:
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/institutions"
+      date: 2026-12-09
+  societe:
+    texte: "Inscrire la laïcité et « nos racines » dans la Constitution, et verser 240 € par mois et par enfant mineur."
+    mesures:
+      - "Laïcité et racines de la France inscrites dans la Constitution ; charte républicaine."
+      - "240 € par mois et par enfant mineur ; revenu familial doublé au troisième enfant."
+      - "Congé parental prolongé jusqu'aux six mois de l'enfant ; plus de places de garde."
+    statut: verifie
+    source:
+      titre: "Bruno Retailleau 2027, « Le projet » (page consultée le 9 décembre 2026)"
+      url: "https://www.avecretailleau.fr/projet/theme/famille"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1960-11-20, lieu: "Cholet (Maine-et-Loire)" }

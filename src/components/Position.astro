@@ -2,7 +2,7 @@
 import { dateFr } from "../lib/data";
 
 interface Props {
-  position: { texte: string; statut: "verifie" | "a_verifier"; anterieur?: string; source?: { titre: string; url: string; date: Date } } | null | undefined;
+  position: { texte: string; statut: "verifie" | "a_verifier"; anterieur?: string; mesures?: string[]; source?: { titre: string; url: string; date: Date } } | null | undefined;
   /** Clé de la case « Je retiens » (« <élection>/<candidat>/<thème> ») ; sans clé, pas de case. */
   cle?: string;
   /** Pour l'étiquette accessible de la case : « <candidat>, <thème> ». */
@@ -14,6 +14,7 @@ const { position, cle, libelle } = Astro.props;
   <>
     {position.anterieur && <span class="pill anterieur" title="Pas encore de position pour 2027 : position tirée du programme de cette élection.">Programme {position.anterieur}</span>}
     {position.texte}
+    {position.mesures && position.mesures.length > 0 && <ul class="mesures">{position.mesures.map((m) => <li>{m}</li>)}</ul>}
     <span class="mono src">
       {position.source ? (
         <a href={position.source.url} rel="noopener">{position.source.titre}</a>

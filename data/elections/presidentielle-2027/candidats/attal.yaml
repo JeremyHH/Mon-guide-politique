@@ -11,47 +11,176 @@ site: { url: "https://attalpresident.fr/", type: campagne }
 programme: { url: "https://attalpresident.fr/programme", titre: "Mon programme pour la France", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Supprimer l'âge légal : seule la durée de cotisation compte, avec décote ou surcote ; ajouter une part de capitalisation (1 000 euros versés par l'État à chaque nouveau-né)."
+    texte: "Supprimer l'âge légal au profit de la seule durée de cotisation, avec une part de capitalisation."
+    mesures:
+      - "Âge légal supprimé, départ selon la durée de cotisation."
+      - "Part de capitalisation fléchée vers l'innovation."
+      - "Moitié de l'intéressement orientée vers l'épargne retraite."
+      - "Petites pensions protégées."
     statut: verifie
     source:
-      titre: "franceinfo, « Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? »"
-      url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
-      date: 2026-09-30
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
   immigration:
-    texte: "« Accueillir moins pour accueillir mieux » : privilégier l'immigration de travail avec un système à points comme au Canada, et réduire le regroupement familial."
+    texte: "Un système à points pour l'immigration, des quotas révisés tous les deux ans et une « préférence travail » inscrite dans la Constitution."
+    mesures:
+      - "Système à points sur le modèle canadien."
+      - "Quotas migratoires révisés tous les deux ans."
+      - "Regroupement familial durci."
+      - "Pas de régularisation massive décidée seul dans l'espace Schengen."
     statut: verifie
     source:
-      titre: "Site de campagne de Gabriel Attal, « Frontières » (page consultée le 4 octobre 2026)"
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
       url: "https://attalpresident.fr/programme/frontieres"
-      date: 2026-10-04
+      date: 2026-12-09
   energie:
-    texte: "« Plan Messmer II » : ramener les énergies fossiles sous 30 % de la consommation en 2035, sécuriser la construction de 14 EPR et viser un réacteur par an, accélérer l'électrification."
+    texte: "Prix de l'électricité stable sur cinq ans, géoénergie multipliée par cinq d'ici 2035 et émissions de gaz à effet de serre divisées par deux en dix ans."
+    mesures:
+      - "Stabilité des prix de l'électricité pendant cinq ans."
+      - "Subventions à la géoénergie doublées ; capacités multipliées par cinq d'ici 2035."
+      - "Recherche européenne sur la fusion nucléaire ; réutilisation des déchets nucléaires."
+      - "Leasing électrique pour les travailleurs de première ligne ; bonus pour l'électrique d'occasion."
+      - "Mines de lithium accélérées dans le Massif central et en Alsace."
     statut: verifie
     source:
-      titre: "Site de campagne de Gabriel Attal, « Un plan de désendettement et un Messmer II »"
-      url: "https://attalpresident.fr/actualites/gabriel-attal-presente-un-plan-de-desendettement-et-un-messmer-ii-pour-sortir-des-dependances-francaises"
-      date: 2026-09-23
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
   fiscalite:
-    texte: "150 milliards d'euros d'économies, dont deux tiers sur les dépenses sociales ; déficit sous 3 % avant la fin du mandat, équilibre des finances publiques en 2037 ; règle d'or dans la Constitution."
+    texte: "Aucune hausse d'impôts pendant cinq ans, déficit sous 3 % avant 2032 et 100 000 postes publics en moins sans licenciement."
+    mesures:
+      - "Aucune hausse d'impôts pendant cinq ans, ni sur l'héritage ni sur l'assurance-vie."
+      - "Déficit sous 3 % avant 2032, zéro déficit en 2037 ; règle d'or dans la Constitution."
+      - "100 000 postes en moins dans l'État et les collectivités, par départs volontaires."
+      - "Réforme de l'assurance chômage : 5 milliards d'euros d'économies."
+      - "Taxation des produits chinois vendus à perte."
     statut: verifie
     source:
-      titre: "Site de campagne de Gabriel Attal, « Un plan de désendettement et un Messmer II »"
-      url: "https://attalpresident.fr/actualites/gabriel-attal-presente-un-plan-de-desendettement-et-un-messmer-ii-pour-sortir-des-dependances-francaises"
-      date: 2026-09-23
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
   europe:
-    texte: "Bâtir des « États-Unis d'Europe » : fusion économique, technologique et écologique d'un noyau dur de pays volontaires, avec 12 grands projets communs et une préférence européenne."
+    texte: "Bâtir les « États-Unis d'Europe », étendre le parapluie nucléaire français à l'Europe et préparer le retour du Royaume-Uni dans l'UE."
+    mesures:
+      - "« États-Unis d'Europe »."
+      - "Saisie des avoirs russes gelés."
+      - "Préparation du retour du Royaume-Uni dans l'Union européenne."
+      - "Puissance de calcul européenne multipliée par sept ; politique européenne commune de l'IA."
     statut: verifie
     source:
-      titre: "Site de campagne de Gabriel Attal, « À Reims : bâtir les États-Unis d'Europe pour retrouver notre puissance »"
-      url: "https://attalpresident.fr/actualites/gabriel-attal-a-reims-batir-les-etats-unis-d-europe-pour-retrouver-notre-puissance"
-      date: 2026-09-17
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
   securite:
-    texte: "Une réforme « en profondeur » du système judiciaire."
+    texte: "Recruter 3 000 magistrats et greffiers, supprimer les remises de peine automatiques et instaurer la comparution immédiate pour les mineurs."
+    mesures:
+      - "3 000 magistrats et greffiers recrutés."
+      - "Fin des remises de peine et aménagements automatiques ; suppression du juge de l'application des peines."
+      - "Comparution immédiate pour les mineurs ; fin de l'excuse de minorité pour les actes les plus graves."
+      - "Nouvelles prisons construites par une loi d'exception."
+      - "Crimes sexuels sur mineurs imprescriptibles ; parquet national contre la pédocriminalité."
     statut: verifie
     source:
-      titre: "franceinfo, « \"Quotas limitatifs\" pour l'immigration… Gabriel Attal profite-t-il de l'été pour ancrer sa campagne à droite ? »"
-      url: "https://www.franceinfo.fr/elections/presidentielle/quotas-limitatifs-pour-l-immigration-presence-dans-les-medias-de-la-sphere-bollore-gabriel-attal-profite-t-il-de-l-ete-pour-ancrer-sa-campagne-presidentielle-a-droite_8137157.html"
-      date: 2026-08-07
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
+  travail:
+    texte: "Un « droit au brut » (treizième mois pour les classes moyennes), la suppression du plafond d'heures supplémentaires et une « Constitution du travail »."
+    mesures:
+      - "« Droit au brut » : un treizième mois pour les classes moyennes, sans hausse du coût du travail."
+      - "Suppression du plafond légal d'heures supplémentaires."
+      - "Code du travail remplacé par une « Constitution du travail »."
+      - "Statut « Auto-TPE » pour embaucher un premier salarié ; intéressement étendu aux petites structures."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme/travail-salaires"
+      date: 2026-12-09
+  sante:
+    texte: "Un assistant médical à intelligence artificielle pour chaque Français et l'équilibre des comptes de la Sécurité sociale."
+    mesures:
+      - "Assistant médical IA pour chaque Français."
+      - "Comptes de la Sécurité sociale à l'équilibre."
+      - "Infertilité placée au cœur de la politique de santé."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
+  education:
+    texte: "Revaloriser les enseignants de 200 à 500 € nets par mois, rétablir le redoublement et les groupes de niveau, et ramener les classes du primaire sous vingt élèves."
+    mesures:
+      - "200 à 500 € nets de plus par mois pour les enseignants."
+      - "Redoublement, groupes de niveau et certificat d'études en fin de CM2 rétablis ; brevet obligatoire pour entrer au lycée."
+      - "Moins de vingt élèves par classe en moyenne en primaire d'ici cinq ans."
+      - "Conseil de discipline dès le primaire ; barème national des sanctions."
+      - "Fermeture des cent collèges les plus en difficulté."
+      - "Maîtrise de l'IA intégrée aux savoirs fondamentaux."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme/education"
+      date: 2026-12-09
+  logement:
+    texte: "Une loi de programmation pour le logement sur cinq ans."
+    mesures:
+      - "Loi de programmation du logement sur cinq ans, pour un cadre stable."
+      - "Procédures bloquant un projet plafonnées à dix-huit mois."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme/mesures/loi-programmation-logement"
+      date: 2026-12-09
+  agriculture:
+    texte: "Prix planchers indexés sur les coûts de production, clauses miroirs dans tous les accords et refus du traité Mercosur."
+    mesures:
+      - "Prix planchers indexés sur les coûts de production."
+      - "Clauses miroirs dans tous les accords commerciaux ; refus du Mercosur."
+      - "Contractualisation pluriannuelle obligatoire."
+      - "Soutien aux petites retenues d'eau agricoles ; PAC renforcée."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
+  institutions:
+    texte: "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs, et instaurer une journée référendaire annuelle."
+    mesures:
+      - "350 députés et 200 sénateurs."
+      - "Une journée référendaire par an ; référendums locaux facilités."
+      - "Réforme institutionnelle soumise à référendum."
+      - "Suppression d'un échelon de collectivité ; maire « élu le plus puissant de France »."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
+  defense:
+    texte: "Créer un « dôme de fer » européen contre les missiles et les drones et adapter la défense aux guerres d'aujourd'hui."
+    mesures:
+      - "Dôme de fer européen contre missiles et drones."
+      - "Parapluie nucléaire français étendu à l'Europe."
+      - "Agence européenne de recherche avancée de défense ; préférence européenne dans la commande de défense."
+      - "Audit des programmes d'armement ; fonds d'investissement pour les PME de défense."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
+  societe:
+    texte: "Interdire les réseaux sociaux aux moins de quinze ans, créer une carte famille monoparentale et verser 1 000 € à chaque nouveau-né."
+    mesures:
+      - "Réseaux sociaux interdits aux moins de quinze ans."
+      - "Carte famille monoparentale ; pensions alimentaires versées automatiquement et défiscalisées."
+      - "1 000 € versés par l'État à chaque nouveau-né."
+      - "Un mois d'engagement civique pour chaque jeune avant 25 ans."
+      - "Amende dès le premier acte de maltraitance animale."
+    statut: verifie
+    source:
+      titre: "Gabriel Attal, « Mon programme pour la France » (page consultée le 9 décembre 2026)"
+      url: "https://attalpresident.fr/programme"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1989-03-16, lieu: "Clamart (Hauts-de-Seine)" }

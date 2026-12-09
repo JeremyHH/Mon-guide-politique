@@ -11,35 +11,176 @@ site: { url: "https://melenchon2027.fr/", type: campagne }
 programme: { url: "https://melenchon2027.fr/programme/decouvrir/", titre: "L'Avenir en commun", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Retraite d'abord à 62 ans, puis « le plus vite possible » à 60 ans pour 40 années de cotisation ; départ possible à 60 ans sans tous ses trimestres, avec une pension au prorata."
+    texte: "Abroger la réforme portant l'âge à 64 ans, puis revenir à la retraite à 60 ans à taux plein pour 40 annuités."
+    mesures:
+      - "Abrogation immédiate de la réforme de 2023."
+      - "Retour progressif à 60 ans à taux plein avec 40 annuités."
+      - "Minimum contributif porté au SMIC, minimum vieillesse au seuil de pauvreté."
+      - "Fin des avantages fiscaux de la retraite par capitalisation."
     statut: verifie
     source:
-      titre: "franceinfo, « Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? »"
-      url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
-      date: 2026-09-30
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1"
+      date: 2026-12-09
   immigration:
-    texte: "Régularisation des travailleurs sans papiers, accueil digne."
-    statut: a_verifier
+    texte: "Garantir le droit d'asile, rétablir le droit du sol intégral et régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers."
+    mesures:
+      - "Régularisation des travailleurs, étudiants et parents d'enfants scolarisés."
+      - "Abrogation des lois asile et immigration adoptées sous Emmanuel Macron."
+      - "Aide médicale d'État intégrée au régime général de la Sécurité sociale."
+      - "Scolarisation de tous les enfants exilés."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      date: 2026-12-09
   energie:
-    texte: "Sortie progressive du nucléaire et 100 % d'énergies renouvelables."
+    texte: "Planifier le passage à 100 % d'énergies renouvelables et la sortie du nucléaire, sans nouveaux EPR2 ni petits réacteurs."
+    mesures:
+      - "100 % d'énergies renouvelables, avec sobriété et efficacité énergétiques."
+      - "Arrêt progressif des centrales vieillissantes ; fin des programmes EPR2 et SMR."
+      - "Au moins 45 gigawatts d'éolien en mer en 2050."
+      - "Isolation d'au moins 700 000 logements par an."
+      - "« Règle verte » inscrite dans la Constitution."
     statut: verifie
     source:
-      titre: "Révolution Énergétique, « Qui dit quoi sur l'énergie parmi les candidats déclarés à la présidentielle ? »"
-      url: "https://www.revolution-energetique.com/actus/qui-dit-quoi-sur-lenergie-parmi-les-candidats-declares-a-la-presidentielle/"
-      date: 2026-06-27
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+      date: 2026-12-09
   fiscalite:
-    texte: "Geler la dette française détenue par la Banque centrale européenne (environ 600 milliards d'euros) ; augmenter les salaires ; créer un pôle bancaire public."
+    texte: "Un impôt sur le revenu à 14 tranches, le rétablissement d'un ISF à volet climatique et un « héritage maximum »."
+    mesures:
+      - "Impôt sur le revenu à 14 tranches."
+      - "ISF rétabli avec un volet climatique."
+      - "Héritage maximum ; successions inférieures à 150 000 € exonérées."
+      - "Taxe sur les transactions financières ; séparation des banques d'affaires et de détail."
+      - "Retour sur les privatisations (aéroports, autoroutes, FDJ)."
     statut: verifie
     source:
-      titre: "franceinfo, « Que proposent les candidats à la présidentielle pour réduire la dette publique ? »"
-      url: "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/que-proposent-les-candidats-a-la-presidentielle-pour-reduire-la-dette-publique_8215481.html"
-      date: 2026-09-29
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+      date: 2026-12-09
   europe:
-    texte: "Désobéissance aux traités budgétaires européens."
-    statut: a_verifier
+    texte: "Désobéir aux règles européennes « bloquantes » et proposer de modifier les traités, notamment pour que la BCE puisse acheter de la dette publique."
+    mesures:
+      - "Désobéissance aux règles européennes jugées bloquantes."
+      - "Révision du traité de fonctionnement de l'UE et du statut de la BCE."
+      - "Taxation des plus riches au niveau européen pour le budget de l'Union."
+      - "Mesures antidumping d'urgence (sidérurgie, automobile, pharmacie)."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1"
+      date: 2026-12-09
   securite:
-    texte: "Police de proximité, dissolution de la BRAV-M."
-    statut: a_verifier
+    texte: "Recréer une police judiciaire indépendante, remplacer l'IGPN par une autorité indépendante et doubler les moyens de la police scientifique."
+    mesures:
+      - "Corps de police judiciaire indépendant ; moyens de la police scientifique doublés."
+      - "IGPN et IGGN remplacées par une autorité indépendante."
+      - "Code de déontologie de la police de 1986 rétabli."
+      - "Coopérations judiciaires renforcées avec les pays de production de drogue."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2"
+      date: 2026-12-09
+  travail:
+    texte: "Porter le SMIC à 1 700 € net, indexer les salaires sur l'inflation et rétablir les 35 heures effectives."
+    mesures:
+      - "SMIC à 1 700 € net tout de suite ; salaires indexés sur l'inflation."
+      - "35 heures effectives, heures supplémentaires majorées ; conférence sur le passage aux 32 heures."
+      - "Garantie d'emploi au SMIC pour les chômeurs de longue durée."
+      - "Contrats précaires limités à 10 % dans les PME et 5 % dans les grandes entreprises."
+      - "Prix des produits de première nécessité bloqués."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+      date: 2026-12-09
+  sante:
+    texte: "Instaurer le « 100 % Sécu » en intégrant les complémentaires à la Sécurité sociale."
+    mesures:
+      - "Remboursement à 100 % des soins prescrits ; complémentaires intégrées à la Sécurité sociale."
+      - "2 500 postes de psychologues dans les centres médico-psychologiques."
+      - "Moyens accrus pour les facultés de médecine."
+      - "Assises de la médecine de proximité dans chaque territoire."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2"
+      date: 2026-12-09
+  education:
+    texte: "Abroger Parcoursup, garantir une école publique à moins de quinze minutes de chaque domicile et supprimer l'ANR et le Hcéres."
+    mesures:
+      - "Abrogation de Parcoursup."
+      - "École, collège et lycée publics à moins de 15 minutes du domicile."
+      - "Gratuité réelle de l'école publique."
+      - "Suppression de l'ANR et du Hcéres, au profit des grands organismes de recherche."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      date: 2026-12-09
+  logement:
+    texte: "Une garantie universelle des loyers, la relance du logement public et la réquisition des logements vides en urgence."
+    mesures:
+      - "Garantie universelle des loyers."
+      - "Aides publiques aux HLM rétablies."
+      - "Réquisition des logements vides pour l'hébergement d'urgence."
+      - "Rénovation thermique financée par l'État pour les ménages modestes."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      date: 2026-12-09
+  agriculture:
+    texte: "Une agriculture relocalisée et écologique avec 500 000 emplois agricoles, des prix planchers et l'interdiction des fermes-usines."
+    mesures:
+      - "500 000 emplois agricoles créés."
+      - "Prix planchers ; caisse de défaisance pour reprendre les dettes agricoles."
+      - "Interdiction des fermes-usines ; consommation de protéines animales réduite de moitié."
+      - "Fin des pesticides les plus dangereux (acétamipride, flupyradifurone)."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+      date: 2026-12-09
+  institutions:
+    texte: "Passer à la 6e République par une Assemblée constituante et instaurer le référendum d'initiative citoyenne."
+    mesures:
+      - "Assemblée constituante pour une 6e République."
+      - "RIC : révoquer des élus, proposer ou abroger une loi."
+      - "Parrainages citoyens à la place des 500 signatures d'élus."
+      - "Référendum sur l'accession de la Kanaky-Nouvelle-Calédonie à l'indépendance au 1er janvier 2028."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      date: 2026-12-09
+  defense:
+    texte: "Sortir graduellement de l'OTAN, en commençant par le commandement intégré, au profit d'une autonomie européenne de défense."
+    mesures:
+      - "Sortie du commandement intégré de l'OTAN, puis de l'Alliance, après vote de l'Assemblée."
+      - "Respect des mandats d'arrêt de la Cour pénale internationale."
+      - "Solutions de paix sous l'égide de l'ONU."
+      - "Condition militaire et service de santé des armées renforcés."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/les-accords-de-coalition/"
+      date: 2026-12-09
+  societe:
+    texte: "Un statut « famille monoparentale », 10 000 équipements sportifs supplémentaires et une représentation élue des personnes handicapées."
+    mesures:
+      - "Statut « famille monoparentale » ouvrant des réductions dans les transports et services publics."
+      - "10 000 équipements sportifs, en priorité pour le sport féminin et le parasport."
+      - "Pass'Sport à 150 €."
+      - "Représentants élus des personnes en situation de handicap."
+    statut: verifie
+    source:
+      titre: "Mélenchon 2027, « L'Avenir en commun », programme (page consultée le 9 décembre 2026)"
+      url: "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1951-08-19, lieu: "Tanger (Maroc)" }
