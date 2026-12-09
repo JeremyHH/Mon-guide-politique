@@ -1,5 +1,5 @@
 ---
-import { elections, fiches, lien } from "../lib/data";
+import { elections, candidatsDe, fiches, lien, nomComplet, slugCandidat } from "../lib/data";
 import { RUBRIQUES } from "../lib/config";
 
 interface Props {
@@ -10,10 +10,14 @@ const ici = Astro.url.pathname.replace(/\/$/, "");
 const slug = (id: string) => id.split("/")[1];
 
 type Lien = { nom: string; href: string };
-type Groupe = { titre?: string; liens: Lien[] };
+type Groupe = { titre?: string; liens: Lien[]; classe?: string };
 type Entree = { id: Props["page"]; nom: string; href: string; groupes?: Groupe[]; ouvertParDefaut?: boolean };
 
 const prochaine = (await elections()).find((e) => +e.data.date >= Date.now() - 86400000 * 30);
+// Declared candidates of that election (withdrawn ones excluded), alphabetical: one link each to their page.
+const candidatsMenu = prochaine
+  ? (await candidatsDe(prochaine)).map((c) => ({ nom: nomComplet(c), href: `/elections/${prochaine.id}/candidats/${slugCandidat(c)}` }))
+  : [];
 
 const versFiches = async (rubrique: "institutions" | "voter") =>
   (await fiches(rubrique)).map((f) => ({ nom: f.data.titre, href: `/${rubrique}/${slug(f.id)}` }));
@@ -49,6 +53,7 @@ const menu: Entree[] = [
               ...(RUBRIQUES.quiz ? [{ nom: "Quiz « qui me ressemble »", href: `/elections/${prochaine.id}/quiz` }] : []),
             ],
           },
+          ...(candidatsMenu.length ? [{ titre: "Candidats", liens: candidatsMenu, classe: "sm-candidats" }] : []),
           { liens: [{ nom: "Toutes les élections", href: "/elections" }] },
         ],
       }]
@@ -79,9 +84,9 @@ const actuel = (href: string) => (lien(href).replace(/\/$/, "") === ici ? "page"
               {e.nom}
               <svg class="chevron" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
             </button>
-            <div class="sous-menu" id={`sm-${e.id}`}>
+            <div class={e.groupes.some((g) => g.classe) ? "sous-menu sous-menu-large" : "sous-menu"} id={`sm-${e.id}`}>
               {e.groupes.map((g) => (
-                <div class="sm-groupe">
+                <div class={g.classe ? `sm-groupe ${g.classe}` : "sm-groupe"}>
                   {g.titre && <p class="label sm-titre">{g.titre}</p>}
                   <ul>
                     {g.liens.map((l) => (

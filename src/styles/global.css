@@ -197,6 +197,10 @@ table.data tbody th{font-family:var(--f-display)}
 .sm-groupe ul{list-style:none;margin:0;padding:0;display:grid}
 .sm-titre{margin:4px 10px 2px}
 .sm-groupe + .sm-groupe{border-top:1px solid var(--line);padding-top:8px}
+/* Candidates of the upcoming election: two columns, scrolling inside the dropdown if needed. */
+.sous-menu-large{min-width:min(92vw,520px);max-width:min(92vw,560px);left:auto;right:0}
+.sm-candidats ul{grid-template-columns:repeat(2,minmax(0,1fr));max-height:min(40vh,236px);overflow-y:auto;overscroll-behavior:contain}
+.sm-candidats a{padding:5px 10px;font-size:.88rem}
 .sous-menu a{display:block;padding:7px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-family:var(--f-display);font-size:.93rem;line-height:1.3}
 .sous-menu a:hover{background:var(--accent-soft)}
 .sous-menu a[aria-current="page"]{background:var(--accent-soft);color:var(--accent);font-weight:700}
