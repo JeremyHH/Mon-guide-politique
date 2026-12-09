@@ -59,7 +59,7 @@ const donnees = {
             <tr>
               <th>{nomComplet(c)}<div class="mono" style="color:var(--muted);font-weight:400">{c.data.parti}</div></th>
               {listeThemes.map((t, i) => (
-                <td data-col={t.id} hidden={i !== 0}>
+                <td data-col={t.id} data-label={t.nom} hidden={i !== 0}>
                   <Position position={c.data.positions[t.id]} cle={`${c.id}/${t.id}`} libelle={`${nomComplet(c)}, ${t.nom}`} />
                 </td>
               ))}
@@ -138,8 +138,8 @@ const donnees = {
       D.themes
         .map(
           (t) =>
-            `<tr><th>${esc(t.nom)}</th><td>${cellule(a.positions[t.id], `${a.id}/${t.id}`, `${a.nom}, ${t.nom}`)}</td>` +
-            `<td>${cellule(b.positions[t.id], `${b.id}/${t.id}`, `${b.nom}, ${t.nom}`)}</td></tr>`,
+            `<tr><th>${esc(t.nom)}</th><td data-label="${esc(a.nom)}">${cellule(a.positions[t.id], `${a.id}/${t.id}`, `${a.nom}, ${t.nom}`)}</td>` +
+            `<td data-label="${esc(b.nom)}">${cellule(b.positions[t.id], `${b.id}/${t.id}`, `${b.nom}, ${t.nom}`)}</td></tr>`,
         )
         .join("") +
       "</tbody>";

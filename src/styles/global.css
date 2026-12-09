@@ -573,3 +573,22 @@ table.resultats{min-width:520px}
 .retenir:has(input:checked){color:var(--accent);font-weight:600}
 .aide-retenir{margin:0 0 6px;color:var(--muted);font-size:.9rem;max-width:65ch}
 .cmp [data-col][hidden]{display:none}
+/* Phone: no sideways scrolling; each row becomes a card (name, then its cells, each labelled). */
+@media (max-width:700px){
+  .cmp-wrap{overflow-x:visible;border:0;background:none}
+  table.cmp{min-width:0;display:block}
+  .cmp thead{display:none}
+  .cmp tbody{display:grid;gap:12px}
+  .cmp tbody tr{display:block;border:1px solid var(--line);background:var(--paper)}
+  .cmp tbody th{display:block;width:auto;padding:12px 14px 4px;border-bottom:0}
+  .cmp td{display:block;padding:8px 14px 12px;border-bottom:0;border-top:1px solid var(--line)}
+  .cmp td[hidden]{display:none}
+  .cmp td[data-label]::before{content:attr(data-label);display:block;margin-bottom:4px;font-family:var(--f-display);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+}
+.src{overflow-wrap:anywhere}
+@media (max-width:700px){
+  /* Comparator themes: one swipeable row instead of a screen of chips. */
+  #vue-theme > .tools{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px;gap:8px}
+  #vue-theme > .tools::-webkit-scrollbar{display:none}
+  #vue-theme > .tools .chip{flex:0 0 auto}
+}
