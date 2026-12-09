@@ -104,6 +104,9 @@ table.cmp{border-collapse:collapse;width:100%;min-width:720px}
 .cmp td{font-size:.95rem}
 .cmp td .mono{display:block;color:var(--muted);margin-top:4px}
 .none{color:var(--muted);font-style:italic}
+.mesures{margin:6px 0 0;padding-left:1.2em;display:grid;gap:3px;font-size:.92em}
+.mesures li::marker{color:var(--rouge)}
+.pos .pos-texte{margin:0;max-width:65ch}
 .duel-pick{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 select{font:inherit;font-family:var(--f-display);padding:6px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px}
 

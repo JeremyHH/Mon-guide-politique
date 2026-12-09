@@ -13,26 +13,81 @@ positions:
   immigration: null
   energie: null
   fiscalite:
-    texte: "Une « baisse radicale des impôts », en particulier des taxes sur les carburants, et la gratuité des transports publics."
+    texte: "Baisser fortement les impôts, surtout les taxes sur les carburants, et nationaliser les entreprises à vocation sociale."
+    mesures:
+      - "Baisse « radicale » des impôts et des taxes sur les carburants."
+      - "Baisse des charges des TPE, PME et artisans."
+      - "Salaire des élus aligné sur le salaire moyen ; baisse du salaire des hauts fonctionnaires."
+      - "Nationalisation des entreprises à vocation sociale ; récupération du patrimoine national cédé au privé."
     statut: verifie
     source:
-      titre: "Site de campagne de Francis Lalanne, « Meeting Dieudo / Lalanne du 22 août : ce qu'il faut retenir »"
-      url: "https://dieudolalanne2027.com/meeting-dieudo-lalanne-du-22-aout-ce-quil-faut-retenir/"
-      date: 2026-08-27
+      titre: "Dieudo Lalanne 2027, « Nos propositions pour redresser la France » (page consultée le 9 décembre 2026)"
+      url: "https://dieudolalanne2027.com/programme"
+      date: 2026-12-09
   europe:
-    texte: "Sortir de l'Union européenne (« Frexit ») et créer une nouvelle monnaie nationale ; sortir également de l'OTAN."
+    texte: "Sortir de l'Union européenne (« Frexit ») et revenir au franc."
+    mesures:
+      - "Frexit organisé pour retrouver la maîtrise des lois et des frontières."
+      - "Retour au franc et reprise en main de la Banque de France."
     statut: verifie
     source:
-      titre: "Site de campagne de Francis Lalanne, « Meeting Dieudo / Lalanne du 22 août : ce qu'il faut retenir »"
-      url: "https://dieudolalanne2027.com/meeting-dieudo-lalanne-du-22-aout-ce-quil-faut-retenir/"
-      date: 2026-08-27
+      titre: "Dieudo Lalanne 2027, « Nos propositions pour redresser la France » (page consultée le 9 décembre 2026)"
+      url: "https://dieudolalanne2027.com/programme"
+      date: 2026-12-09
   securite:
-    texte: "Refondre la justice sur le principe de l'indépendance et de la séparation des pouvoirs ; augmenter les effectifs dédiés à la lutte contre la pédocriminalité et les trafics ; installer des caméras dans les salles d'audience et sur les policiers en intervention."
+    texte: "Indépendance de la justice et renforcement des effectifs contre la pédocriminalité et les trafics."
+    mesures:
+      - "Hausse des effectifs dédiés à la lutte contre la pédocriminalité et les trafics."
+      - "Caméras dans les salles d'audience, les bureaux de déposition et sur les policiers en intervention."
     statut: verifie
     source:
-      titre: "Site de campagne de Francis Lalanne, « Meeting Dieudo / Lalanne du 22 août : ce qu'il faut retenir »"
-      url: "https://dieudolalanne2027.com/meeting-dieudo-lalanne-du-22-aout-ce-quil-faut-retenir/"
-      date: 2026-08-27
+      titre: "Dieudo Lalanne 2027, « Nos propositions pour redresser la France » (page consultée le 9 décembre 2026)"
+      url: "https://dieudolalanne2027.com/programme"
+      date: 2026-12-09
+  agriculture:
+    texte: "Souveraineté alimentaire et refonte de la politique agricole sur les revendications des petits exploitants."
+    mesures:
+      - "Politique agricole construite avec les petits exploitants."
+      - "Droit de cultiver et d'élever pour se nourrir."
+    statut: verifie
+    source:
+      titre: "Dieudo Lalanne 2027, « Nos propositions pour redresser la France » (page consultée le 9 décembre 2026)"
+      url: "https://dieudolalanne2027.com/programme"
+      date: 2026-12-09
+  institutions:
+    texte: "Inscrire le RIC en toutes matières dans la Constitution et créer une assemblée constituante."
+    mesures:
+      - "Référendum d'initiative citoyenne en toutes matières."
+      - "Assemblée constituante."
+      - "Conseil des ministres filmé."
+      - "Abrogation des lois jugées « liberticides » sur la liberté d'expression."
+    statut: verifie
+    source:
+      titre: "Dieudo Lalanne 2027, « Nos propositions pour redresser la France » (page consultée le 9 décembre 2026)"
+      url: "https://dieudolalanne2027.com/programme"
+      date: 2026-12-09
+  defense:
+    texte: "Sortir de l'OTAN, retirer les troupes françaises des territoires en guerre et se rapprocher de la Russie via les BRICS."
+    mesures:
+      - "Sortie de l'OTAN."
+      - "Retrait des troupes françaises des territoires en guerre ; fin des aides aux pays en guerre."
+      - "Rapprochement avec la Russie via les BRICS et relance de la Francophonie."
+    statut: verifie
+    source:
+      titre: "Dieudo Lalanne 2027, « Nos propositions pour redresser la France » (page consultée le 9 décembre 2026)"
+      url: "https://dieudolalanne2027.com/programme"
+      date: 2026-12-09
+  societe:
+    texte: "Fin du passe sanitaire et des obligations médicales, et refus du contrôle social par l'État."
+    mesures:
+      - "Interdiction constitutionnelle de toute discrimination fondée sur le statut médical."
+      - "Refus de la facturation électronique obligatoire et du « flicage » des citoyens."
+      - "Gratuité des transports publics."
+    statut: verifie
+    source:
+      titre: "Dieudo Lalanne 2027, « Nos propositions pour redresser la France » (page consultée le 9 décembre 2026)"
+      url: "https://dieudolalanne2027.com/programme"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1958-08-08, lieu: "Bayonne (Pyrénées-Atlantiques)" }

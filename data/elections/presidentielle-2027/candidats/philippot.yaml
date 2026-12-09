@@ -9,18 +9,114 @@ bio: "Président des Patriotes, ancien vice-président du Front national et anci
 site: { url: "https://les-patriotes.fr/", type: parti }
 programme: { url: "https://les-patriotes.fr/projetpourlafrance/", titre: "Projet pour la France", verifie: 2026-12-08 }
 positions:
-  retraites: null
-  immigration: null
-  energie: null
-  fiscalite: null
-  europe:
-    texte: "Sortir de l'Union européenne et de l'OTAN."
+  retraites:
+    texte: "Baisser l'âge de départ à la retraite."
+    mesures:
+      - "Abaissement de l'âge légal de départ."
     statut: verifie
     source:
-      titre: "franceinfo, « Présidentielle 2027 : le souverainiste Florian Philippot annonce sa candidature à l'Élysée »"
-      url: "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-souverainiste-florian-philippot-annonce-sa-candidature-a-l-elysee_7993346.html"
-      date: 2026-05-09
-  securite: null
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  immigration:
+    texte: "Mettre fin à l'immigration de travail et aux travailleurs détachés ; expulser les détenus étrangers."
+    mesures:
+      - "Fin de l'immigration de travail."
+      - "Sortie de la directive européenne sur les travailleurs détachés."
+      - "Expulsion des prisonniers étrangers."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  energie:
+    texte: "Investir massivement dans le nucléaire et l'hydroélectricité, sortir du marché européen de l'électricité et rétablir le monopole public d'EDF."
+    mesures:
+      - "Sortie du marché européen de l'électricité."
+      - "Monopole public national d'EDF rétabli ; barrages protégés de la mise en concurrence."
+      - "Moratoire sur les éoliennes terrestres et en mer, plan de démantèlement des éoliennes installées."
+      - "Voiture thermique préservée au-delà de 2035."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  fiscalite: null
+  europe:
+    texte: "Sortir de l'Union européenne (« Frexit »), de l'euro, de Schengen et de la CEDH."
+    mesures:
+      - "Frexit par l'article 50, clé de voûte du projet."
+      - "Sortie de l'euro et nouvelle monnaie nationale."
+      - "Sortie de Schengen et de la CEDH."
+      - "Argent liquide garanti, refus de l'euro numérique."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  securite:
+    texte: "Construire les places de prison manquantes et réformer la justice des mineurs."
+    mesures:
+      - "Dizaines de milliers de places de prison supplémentaires."
+      - "Réforme de la justice des mineurs."
+      - "Fin des réductions automatiques de peine."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  sante:
+    texte: "Investir dans les soins de proximité et sortir de l'OMS."
+    mesures:
+      - "Investissement massif dans les soins de proximité pour désengorger l'hôpital."
+      - "Sortie de l'OMS et dénonciation du traité mondial sur les pandémies."
+      - "Protection stricte du secret médical et des données de santé."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  education:
+    texte: "En finir avec le collège unique et revaloriser la voie professionnelle."
+    mesures:
+      - "Fin du collège unique."
+      - "Revalorisation de la voie professionnelle."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  agriculture:
+    texte: "Remplacer la PAC par une « politique agricole française » et sortir des accords de libre-échange."
+    mesures:
+      - "Suppression de la PAC et de ses normes (jachère obligatoire), remplacée par une politique agricole française."
+      - "Priorité aux circuits courts, au bio et à la permaculture."
+      - "Fin des accords de libre-échange."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  institutions:
+    texte: "Créer le référendum d'initiative citoyenne sur tout sujet et l'inscrire dans la Constitution."
+    mesures:
+      - "RIC en toutes matières inscrit dans la Constitution."
+      - "Révision de la Constitution uniquement par référendum, fin du Congrès."
+      - "Inéligibilité à vie des élus condamnés définitivement pour corruption."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
+  defense:
+    texte: "Sortir de l'OTAN."
+    mesures:
+      - "Sortie du commandement intégré et de l'OTAN, comme de l'UE, de la CEDH et de l'OMS."
+    statut: verifie
+    source:
+      titre: "Les Patriotes, « Projet pour la France », édition 2026-2027 (PDF, septembre 2026)"
+      url: "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1981-10-24, lieu: "Croix (Nord)" }

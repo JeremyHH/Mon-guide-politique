@@ -10,12 +10,98 @@ bio: "Politologue, enseignante-chercheuse en relations internationales aux Pays-
 site: { url: "https://solutiondemocratique.fr/clara-egger/", type: parti }
 programme: { url: "https://solutiondemocratique.fr/programme-presidentielle/", titre: "Programme présidentielle 2027", verifie: 2026-12-08 }
 positions:
-  retraites: null
-  immigration: null
-  energie: null
-  fiscalite: null
-  europe: null
+  retraites:
+    texte: "Soumettre à référendum les principales réformes des retraites, après un état des lieux public du système."
+    mesures:
+      - "Réformes des retraites expliquées et soumises à référendum."
+      - "Enquête publique sur les catégories qui financent et bénéficient du système."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
+  immigration:
+    texte: "Dresser dès la première année un bilan public des politiques migratoires des trente dernières années ; la politique migratoire doit être connue et soutenue par les Français."
+    mesures:
+      - "Bilan des politiques migratoires menées depuis trente ans."
+      - "Critères d'installation en France rendus publics."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
+  energie:
+    texte: "Soumettre à référendum une loi d'orientation sur la place du nucléaire, faute d'initiative citoyenne."
+    mesures:
+      - "Référendum sur un projet de loi d'orientation énergétique proposé par le gouvernement."
+      - "Bilan des politiques de protection de l'environnement, dans le respect de l'accord de Paris."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
+  fiscalite:
+    texte: "Soumettre chaque année la loi de finances à référendum : aucun déficit sans le consentement des électeurs."
+    mesures:
+      - "Loi de finances adoptée par le Parlement puis soumise à référendum à la mi-décembre."
+      - "Possibilité pour les citoyens de proposer un budget alternatif par initiative populaire."
+      - "Projet de budget déposé dès début septembre."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
+  europe:
+    texte: "Aucun traité européen ratifié sans le consentement des citoyens ; une sortie de l'UE si les Français la décident par référendum."
+    mesures:
+      - "Traités à implications constitutionnelles soumis obligatoirement au vote des citoyens."
+      - "Sortie de l'Union européenne négociée si les Français la décident."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
   securite: null
+  sante:
+    texte: "Un bilan régulier et public de l'efficacité du système de santé."
+    mesures:
+      - "Bilan de l'accès aux soins, de la prévention, des délais et de la répartition territoriale."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
+  education:
+    texte: "Évaluer l'efficacité des politiques éducatives, avec une commission de spécialistes français et étrangers."
+    mesures:
+      - "Commission de spécialistes chargée de propositions, à partir des systèmes étrangers."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
+  institutions:
+    texte: "Inscrire dans la Constitution le référendum d'initiative citoyenne constituant et le référendum obligatoire sur les révisions constitutionnelles."
+    mesures:
+      - "Révision de l'article 89 soumise à référendum dès la nomination du Premier ministre."
+      - "Initiative citoyenne à 700 000 signatures en 18 mois."
+      - "Président opposé au 49.3 et aux ordonnances, hors urgence exceptionnelle."
+      - "Dissolution seulement si le Parlement ne peut soutenir un gouvernement ou si les citoyens la demandent."
+      - "Membres du Conseil constitutionnel approuvés par les trois cinquièmes des commissions parlementaires."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
+  defense:
+    texte: "Rendre transparentes les décisions de défense et d'intervention armée, dans la limite des intérêts stratégiques."
+    mesures:
+      - "Décisions d'intervention prises en urgence pouvant être remises en cause par un vote populaire."
+    statut: verifie
+    source:
+      titre: "Solution Démocratique, « Programme à l'élection présidentielle 2027 » (PDF, consulté le 9 décembre 2026)"
+      url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 biographie: "Originaire de l'Ardèche, diplômée de Sciences Po Grenoble et docteure en science politique (2016), elle a travaillé pour des ONG humanitaires avant de rejoindre l'université de Groningue, aux Pays-Bas, en 2018. Engagée en faveur du référendum d'initiative citoyenne, elle a été en 2022 la candidate du collectif Espoir RIC, devenu le parti Solution démocratique, sans obtenir les 500 parrainages requis. Son programme pour 2027 prévoit qu'une révision de la Constitution réclamée par 700 000 signataires puisse être soumise à référendum."

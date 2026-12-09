@@ -12,10 +12,78 @@ programme: { url: "https://parti-equinoxe.fr/programme-2027/", titre: "Programme
 positions:
   retraites: null
   immigration: null
-  energie: null
-  fiscalite: null
+  energie:
+    texte: "Une contribution carbone d'au moins 100 € la tonne en 2030, redistribuée à 80 % aux ménages, et une Chambre citoyenne pour l'écologie."
+    mesures:
+      - "Énergies fossiles taxées selon leurs émissions, pour tous les utilisateurs."
+      - "Prix du carbone d'au moins 100 € par tonne de CO2 en 2030."
+      - "80 % des recettes reversées aux ménages en « revenu carbone » mensuel."
+      - "Chambre citoyenne permanente de 150 personnes tirées au sort, avec un droit de veto sur les lois contraires à la trajectoire écologique."
+    statut: verifie
+    source:
+      titre: "Parti Équinoxe, « Programme 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://parti-equinoxe.fr/programme-2027/"
+      date: 2026-12-09
+  fiscalite:
+    texte: "Une taxe territoire unique et progressive et un contre-budget chiffré sur cinq ans."
+    mesures:
+      - "Taxe territoire unique et progressive pour les collectivités."
+      - "Aides aux entreprises sous conditions ; commande publique tournée vers la souveraineté."
+      - "Simplification des règles fiscales."
+    statut: verifie
+    source:
+      titre: "Parti Équinoxe, « Programme 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://parti-equinoxe.fr/programme-2027/"
+      date: 2026-12-09
   europe: null
   securite: null
+  sante:
+    texte: "Passer d'une logique de soins à une logique de santé : Défenseur de la santé, bilan de prévention pris en charge et installation des médecins liée aux besoins."
+    mesures:
+      - "Défenseur de la santé chargé d'évaluer toutes les nouvelles lois."
+      - "Bilan de prévention pris en charge."
+      - "Interdiction de la publicité pour les produits ultra-transformés ; taxe « santé » sur les produits gras, salés, sucrés."
+      - "Installation des médecins liée aux besoins prioritaires."
+    statut: verifie
+    source:
+      titre: "Parti Équinoxe, « Programme 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://parti-equinoxe.fr/programme-2027/"
+      date: 2026-12-09
+  education:
+    texte: "Valoriser les voies technologiques et professionnelles et démultiplier les formations dans les secteurs stratégiques."
+    mesures:
+      - "Voies technologiques et professionnelles valorisées."
+      - "Capacités de formation démultipliées dans les secteurs vitaux."
+    statut: verifie
+    source:
+      titre: "Parti Équinoxe, « Programme 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://parti-equinoxe.fr/programme-2027/"
+      date: 2026-12-09
+  agriculture:
+    texte: "Une sécurité sociale de l'alimentation et au moins deux repas végétariens par semaine en restauration collective."
+    mesures:
+      - "Sécurité sociale de l'alimentation."
+      - "Filières locales consolidées."
+      - "Deux repas végétariens par semaine minimum en restauration collective."
+      - "Respect en France des recommandations de l'Anses sur les pesticides."
+    statut: verifie
+    source:
+      titre: "Parti Équinoxe, « Programme 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://parti-equinoxe.fr/programme-2027/"
+      date: 2026-12-09
+  institutions:
+    texte: "Sortir du présidentialisme : scrutin mixte proportionnel, Sénat tiré au sort parmi les élus locaux, vote blanc reconnu et « 350 pays de France » remplaçant départements et intercommunalités."
+    mesures:
+      - "Président recentré sur la représentation, gouvernement responsable devant l'Assemblée."
+      - "Députés élus au scrutin mixte avec proportionnelle ; Sénat tiré au sort parmi les élus locaux."
+      - "350 « pays de France » à la place des départements et des intercommunalités."
+      - "Deux mandats au plus pour une même fonction, sauf maires des petites communes."
+      - "HATVP renforcée et sanctions lourdes contre les atteintes à la probité."
+    statut: verifie
+    source:
+      titre: "Parti Équinoxe, « Programme 2027 » (page consultée le 9 décembre 2026)"
+      url: "https://parti-equinoxe.fr/programme-2027/"
+      date: 2026-12-09
 analyses: []
 # Profil : pas d'article Wikipédia ; sources = site du parti et presse régionale
 biographie: "Ingénieur diplômé de l'Icam de Lille, il a grandi à Paillart (Oise) et a monté pendant cinq ans des projets d'énergies renouvelables avec des collectivités. Membre d'Équinoxe depuis les élections européennes de 2024, il a conduit la liste du parti dans le 5e arrondissement de Paris aux municipales de 2026. Il n'a jamais exercé de mandat électif."

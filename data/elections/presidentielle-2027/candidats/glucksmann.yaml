@@ -26,27 +26,72 @@ positions:
       url: "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
       date: 2026-08-24
   energie:
-    texte: "Indépendance énergétique et « révolution écologique » au cœur d'un « nouveau contrat patriotique »."
+    texte: "Sortir des énergies fossiles : au moins doubler les renouvelables d'ici 2035, prolonger les réacteurs nucléaires existants et investir 200 milliards d'euros publics sur le quinquennat."
+    mesures:
+      - "Contrats État-régions pour au moins doubler les capacités renouvelables d'ici 2035."
+      - "Prolongation des réacteurs nucléaires existants ; EDF, Framatome et Orano retirés des partenariats avec Rosatom."
+      - "Prix de l'électricité garanti sous l'inflation et moratoire sur les hausses de taxes."
+      - "Leasing social : un million de voitures électriques sur cinq ans à 100 € par mois."
+      - "Un million de pompes à chaleur à 1 € par jour."
+      - "État d'urgence écologique et écologie inscrite à l'article 1 de la Constitution ; loi de programmation écologique."
     statut: verifie
     source:
-      titre: "LCP, « Primaire de gauche : ce qui oppose Glucksmann, Faure, Royal, Guedj et Maurel »"
-      url: "https://lcp.fr/actualites/primaire-de-gauche-ce-qui-oppose-glucksmann-faure-royal-guedj-et-maurel-442266"
-      date: 2026-09-23
+      titre: "Glucksmann 2027, « Révolution écologique : les premiers 100 jours pour sortir des énergies fossiles », livret (novembre 2026)"
+      url: "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      date: 2026-12-09
   fiscalite:
-    texte: "Taxer le 1 % des plus gros héritages (15 milliards d'euros) pour augmenter le salaire net ; réorienter les aides publiques aux entreprises."
+    texte: "Une contribution exceptionnelle sur les plus hauts patrimoines (50 milliards d'euros) pour financer la transition climatique, et la taxation des usages polluants."
+    mesures:
+      - "Contribution exceptionnelle, une seule année, sur les plus hauts patrimoines, affectée à un fonds climat."
+      - "Fin de l'exonération de taxe sur le kérosène des vols intérieurs ; hausse de la taxe sur les billets d'avion ; jets privés et yachts ciblés."
+      - "Livret A et LDDS fusionnés en un « livret de souveraineté écologique et sociale » à 2,5 %, plafond doublé."
+      - "Stabilisation de la dette visée en 2032."
     statut: verifie
     source:
-      titre: "Public Sénat, « Fiscalité, école, immigration : ce que propose Raphaël Glucksmann »"
-      url: "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
-      date: 2026-08-24
+      titre: "Glucksmann 2027, « Révolution écologique : les premiers 100 jours pour sortir des énergies fossiles », livret (novembre 2026)"
+      url: "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      date: 2026-12-09
   europe:
-    texte: "Europe fédérale, défense européenne commune et soutien à l'Ukraine."
+    texte: "Un grand emprunt européen pour la transition écologique et une taxe européenne sur les superprofits pétroliers et gaziers."
+    mesures:
+      - "Emprunt européen pour financer la transition."
+      - "Taxe européenne sur les superprofits des compagnies pétrolières et gazières."
+      - "Renforcement du mécanisme d'ajustement carbone aux frontières et clauses miroirs dans les accords commerciaux."
     statut: verifie
     source:
-      titre: "LCP, « Primaire de gauche : ce qui oppose Glucksmann, Faure, Royal, Guedj et Maurel »"
-      url: "https://lcp.fr/actualites/primaire-de-gauche-ce-qui-oppose-glucksmann-faure-royal-guedj-et-maurel-442266"
-      date: 2026-09-23
-  securite: null
+      titre: "Glucksmann 2027, « Révolution écologique : les premiers 100 jours pour sortir des énergies fossiles », livret (novembre 2026)"
+      url: "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      date: 2026-12-09
+  securite:
+    texte: "Un milliard d'euros pour la sécurité civile face aux canicules et aux incendies dès juin 2027."
+    mesures:
+      - "1 milliard d'euros d'investissement pour la sécurité civile."
+      - "Fonds d'indemnisation qui avance le paiement des dommages aux sinistrés."
+    statut: verifie
+    source:
+      titre: "Glucksmann 2027, « Révolution écologique : les premiers 100 jours pour sortir des énergies fossiles », livret (novembre 2026)"
+      url: "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      date: 2026-12-09
+  travail:
+    texte: "Un chèque énergie de 500 € pour six millions de familles et de 200 € pour dix millions de familles des classes moyennes."
+    mesures:
+      - "Chèque énergie de 500 € (6 millions de familles) et de 200 € (10 millions de familles)."
+      - "Pass mobilité durable à 1 € par jour pour les moins de 25 ans."
+      - "Négociation avec les partenaires sociaux sur le travail par fortes chaleurs."
+    statut: verifie
+    source:
+      titre: "Glucksmann 2027, « Révolution écologique : les premiers 100 jours pour sortir des énergies fossiles », livret (novembre 2026)"
+      url: "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      date: 2026-12-09
+  education:
+    texte: "Rénover 4 000 écoles primaires par an et plus de 2 800 collèges et lycées face aux fortes chaleurs."
+    mesures:
+      - "Rénovation de 4 000 écoles primaires chaque année, en commençant par celles fermées par la canicule."
+    statut: verifie
+    source:
+      titre: "Glucksmann 2027, « Révolution écologique : les premiers 100 jours pour sortir des énergies fossiles », livret (novembre 2026)"
+      url: "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1979-10-15, lieu: "Boulogne-Billancourt (Hauts-de-Seine)" }

@@ -16,6 +16,14 @@ themes:
   - { id: fiscalite, nom: Fiscalité et dépenses }
   - { id: europe, nom: Europe }
   - { id: securite, nom: Sécurité et justice }
+  - { id: travail, nom: Travail et pouvoir d'achat }
+  - { id: sante, nom: Santé }
+  - { id: education, nom: Éducation }
+  - { id: logement, nom: Logement }
+  - { id: agriculture, nom: Agriculture et alimentation }
+  - { id: institutions, nom: Institutions et démocratie }
+  - { id: defense, nom: Défense et international }
+  - { id: societe, nom: Société et laïcité }
 
 # Calendrier. « date » sert au tri et à repérer la prochaine étape ; « quand » est le libellé affiché.
 # phase : candidatures | campagne | vote | apres. indicatif : true quand la date n'est pas fixée par un texte.

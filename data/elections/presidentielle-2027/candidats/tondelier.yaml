@@ -8,7 +8,7 @@ declaration: 2025-10-22
 bio: "Secrétaire nationale des Écologistes. Candidature autonome validée par les militants en juillet 2026. Le 30 novembre 2026, elle annonce un projet d'accord avec LFI pour soutenir Jean-Luc Mélenchon : s'il est approuvé par les adhérents (vote du 10 au 13 décembre), elle retirera sa candidature."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://marinetondelier.fr/", type: campagne }
-programme: { url: "https://lesecologistes.fr/share/page/6ImK65GKUnvibm33WGkjkj/projet", titre: "Le projet des Écologistes (557 mesures)", verifie: 2026-12-08 }
+programme: { url: "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027", titre: "Le projet des Écologistes (557 mesures)", verifie: 2026-12-08 }
 positions:
   retraites:
     texte: "Abroger la réforme de 2023 pour revenir à 62 ans ; objectif de 60 ans en priorité pour les carrières longues et les métiers pénibles, financé en partie par une réduction des exonérations de cotisations."

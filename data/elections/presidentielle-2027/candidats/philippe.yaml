@@ -10,33 +10,52 @@ site: { url: "https://www.edouardphilippe.fr/", type: campagne }
 programme: { url: "https://www.edouardphilippe.fr/programme", titre: "Le programme", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Reprendre la réforme de 2023, puis passer en moins de 10 ans à 65 ans et 45 annuités, avec des départs entre 60 et 64 ans pour les carrières longues et pénibles ; ajouter un volet capitalisation."
+    texte: "Porter progressivement l'âge de départ à 65 ans et la durée de cotisation à 45 ans, et généraliser la capitalisation collective."
+    mesures:
+      - "Âge de départ à 65 ans et 45 ans de cotisation, en moins de dix ans."
+      - "Capitalisation collective pour tous les salariés."
+      - "Plan d'épargne retraite ouvert à chaque Français."
     statut: verifie
     source:
-      titre: "franceinfo, « Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ? »"
-      url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
-      date: 2026-09-30
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/retraites"
+      date: 2026-12-09
   immigration:
-    texte: "Suspendre pour plusieurs années les demandes d'asile à Mayotte et en Guyane, mettre fin à l'accord franco-algérien de 1968, soumettre les régularisations massives à l'accord des pays Schengen."
+    texte: "Diviser l'immigration par deux avec des quotas, suspendre le regroupement familial pendant le quinquennat et dénoncer l'accord franco-algérien de 1968."
+    mesures:
+      - "Immigration divisée par deux, immigration de travail choisie par quotas."
+      - "Regroupement familial suspendu pendant le quinquennat."
+      - "Dénonciation de l'accord de 1968 avec l'Algérie."
+      - "« Verrou Schengen » : pas de régularisation massive dans un État sans l'accord de ses partenaires."
+      - "Moratoire total sur l'immigration à Mayotte."
     statut: verifie
     source:
-      titre: "franceinfo, « Après l'afflux de migrants à Ceuta, Edouard Philippe propose des mesures pour limiter l'immigration… »"
-      url: "https://www.franceinfo.fr/societe/immigration/apres-l-afflux-de-migrants-a-ceuta-edouard-philippe-propose-des-mesures-pour-limiter-l-immigration-et-les-regularisations-de-sans-papiers-dans-l-union-europeenne_8141837.html"
-      date: 2026-08-10
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/immigration"
+      date: 2026-12-09
   energie:
-    texte: "Relancer le nucléaire, développer les renouvelables et électrifier massivement les usages ; prix du carbone aux frontières européennes."
+    texte: "Faire de l'Europe une puissance énergétique et baisser le prix de l'électricité pour les industriels."
+    mesures:
+      - "Banque européenne d'investissement mobilisée pour financer le nucléaire et les interconnexions."
+      - "Prix du carbone aux frontières européennes renforcé."
+      - "Baisse du prix de l'électricité pour les industriels."
     statut: verifie
     source:
-      titre: "Site de campagne d'Édouard Philippe, « Pour une France plus conquérante » (page consultée le 4 octobre 2026)"
-      url: "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante"
-      date: 2026-10-04
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/energie"
+      date: 2026-12-09
   fiscalite:
-    texte: "Baisser de 50 milliards d'euros les impôts de production contre 50 milliards d'aides publiques en moins ; règle d'or ; déficit ramené à 2 % du PIB en fin de quinquennat ; aucun nouvel impôt."
+    texte: "Ramener le déficit sous 2,5 % du PIB (près de 150 milliards d'économies) et échanger 50 milliards d'impôts de production contre 50 milliards d'aides publiques."
+    mesures:
+      - "Déficit sous 2,5 % du PIB en fin de quinquennat."
+      - "« Règle d'or » budgétaire inscrite dans la Constitution par référendum."
+      - "250 000 postes de fonctionnaires en moins : un départ sur trois non remplacé dans les fonctions de bureau."
+      - "50 milliards d'impôts de production en moins contre 50 milliards d'aides publiques supprimées."
     statut: verifie
     source:
-      titre: "Site de campagne d'Édouard Philippe, « Pour une France plus prospère » (page consultée le 4 octobre 2026)"
-      url: "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere"
-      date: 2026-10-04
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/comptes-publics"
+      date: 2026-12-09
   europe:
     texte: "Protéger le marché européen face à la concurrence chinoise, achever le marché unique, construire une union des marchés de capitaux."
     statut: verifie
@@ -45,12 +64,85 @@ positions:
       url: "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere"
       date: 2026-10-04
   securite:
-    texte: "Peines courtes dès la première infraction, peines planchers pour les infractions les plus graves, suppression du juge d'application des peines, « état d'urgence narco »."
+    texte: "Un « état d'urgence narco », 30 000 places de prison pour les courtes peines et des peines rapides dès le premier délit."
+    mesures:
+      - "État d'urgence narco : interpellations de nuit, gardes à vue étendues."
+      - "30 000 places de prison pour les peines courtes."
+      - "Pouvoir de sanction donné aux maires ; amendes impayées prélevées sur les aides sociales."
+      - "Amende proportionnelle aux revenus pour les consommateurs de drogue."
+      - "Interdiction du syndicalisme des magistrats ; code de procédure pénale refondu en 100 jours."
     statut: verifie
     source:
-      titre: "Site de campagne d'Édouard Philippe, « Pour une France plus sûre » (page consultée le 4 octobre 2026)"
-      url: "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure"
-      date: 2026-10-04
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/securite"
+      date: 2026-12-09
+  travail:
+    texte: "Limiter l'indemnisation chômage à 12 mois pour les moins de 50 ans et développer l'apprentissage."
+    mesures:
+      - "Indemnisation chômage limitée à 12 mois (au lieu de 18)."
+      - "Temps partiel parental : 80 % du temps payé 100 % pendant deux mois."
+      - "Développement de l'apprentissage."
+    statut: verifie
+    source:
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/travail"
+      date: 2026-12-09
+  sante:
+    texte: "Remettre l'Assurance maladie à l'équilibre sans nouvel impôt et instaurer une obligation de solidarité pour les médecins dans les zones sous-dotées."
+    mesures:
+      - "Obligation de solidarité des médecins dans les zones qui manquent de soignants."
+      - "Nouvelles vaccinations obligatoires et politique de prévention."
+      - "Assurance maladie à l'équilibre sans nouvel impôt."
+    statut: verifie
+    source:
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/sante"
+      date: 2026-12-09
+  education:
+    texte: "Augmenter de 20 % le salaire des enseignants et créer des écoles publiques autonomes."
+    mesures:
+      - "Salaire des enseignants augmenté de 20 % en moyenne sur le quinquennat."
+      - "Statut d'école publique autonome (méthodes, horaires, organisation des classes)."
+      - "Pas d'IA avant le collège, puis apprentissage progressif de son usage."
+    statut: verifie
+    source:
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/ecole"
+      date: 2026-12-09
+  logement:
+    texte: "Supprimer les « frais de notaire » pour le premier achat des moins de 35 ans et geler cinq ans les normes de construction."
+    mesures:
+      - "Pas de droits de mutation pour le premier achat des moins de 35 ans."
+      - "Moratoire de cinq ans sur les normes de construction et d'habitation."
+      - "Prêt à taux zéro famille après une naissance."
+    statut: verifie
+    source:
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/logement"
+      date: 2026-12-09
+  defense:
+    texte: "Une nouvelle loi de programmation militaire : 250 000 réservistes, service national obligatoire et production massive de drones et de munitions."
+    mesures:
+      - "Réservistes portés de 45 000 à 250 000."
+      - "Service national obligatoire et universel."
+      - "Production massive de drones et de munitions."
+      - "Deux fois plus de navires dans le Pacifique et l'océan Indien."
+    statut: verifie
+    source:
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/defense"
+      date: 2026-12-09
+  societe:
+    texte: "Une allocation familiale unique de 350 € dès le premier enfant et un droit au répit pour les aidants."
+    mesures:
+      - "Allocation familiale de 350 € dès le premier enfant."
+      - "Pas d'impôt sur le revenu pour les classes moyennes les trois premières années de l'enfant."
+      - "15 jours de répit par an garantis aux aidants ; cumul intégral de l'AAH et des revenus du travail."
+    statut: verifie
+    source:
+      titre: "Avec Édouard 2027, « Le programme » (page consultée le 9 décembre 2026)"
+      url: "https://www.edouardphilippe.fr/programme/famille"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1970-11-28, lieu: "Rouen (Seine-Maritime)" }

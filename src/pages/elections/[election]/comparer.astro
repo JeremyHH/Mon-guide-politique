@@ -21,7 +21,7 @@ const donnees = {
     positions: Object.fromEntries(
       listeThemes.map((t) => {
         const p = c.data.positions[t.id];
-        return [t.id, p ? { texte: p.texte, aVerifier: p.statut === "a_verifier", source: p.source ? { titre: p.source.titre, url: p.source.url, date: dateFr(p.source.date) } : null } : null];
+        return [t.id, p ? { texte: p.texte, mesures: p.mesures, aVerifier: p.statut === "a_verifier", source: p.source ? { titre: p.source.titre, url: p.source.url, date: dateFr(p.source.date) } : null } : null];
       }),
     ),
   })),
@@ -83,7 +83,7 @@ const donnees = {
 </Base>
 
 <script>
-  type P = { texte: string; aVerifier: boolean; source: { titre: string; url: string; date: string } | null } | null;
+  type P = { texte: string; mesures: string[]; aVerifier: boolean; source: { titre: string; url: string; date: string } | null } | null;
   const D: { themes: { id: string; nom: string }[]; candidats: { id: string; nom: string; positions: Record<string, P> }[] } =
     JSON.parse(document.getElementById("donnees")!.textContent!);
   const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
@@ -94,7 +94,9 @@ const donnees = {
     if (!p) return `<span class="none">Pas de position connue</span>`;
     const src = p.source ? `<a href="${esc(p.source.url)}" rel="noopener">${esc(p.source.titre)}</a> · ${esc(p.source.date)}` : "";
     return (
-      `${esc(p.texte)}<span class="mono src">${src}${p.aVerifier ? `<span class="pill todo">À vérifier</span>` : ""}</span>` +
+      `${esc(p.texte)}` +
+      (p.mesures.length ? `<ul class="mesures">${p.mesures.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : "") +
+      `<span class="mono src">${src}${p.aVerifier ? `<span class="pill todo">À vérifier</span>` : ""}</span>` +
       `<label class="retenir"><input type="checkbox" data-retenir="${esc(cle)}" aria-label="Je retiens : ${esc(libelle)}"> Je retiens</label>`
     );
   };

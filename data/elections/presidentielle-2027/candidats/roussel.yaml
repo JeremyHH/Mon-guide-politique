@@ -11,13 +11,16 @@ site: { url: "https://www.fabienroussel2027.fr/", type: campagne }
 programme: { url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions", titre: "Nos propositions", verifie: 2026-12-08 }
 positions:
   retraites:
-    texte: "Rétablir le départ à la retraite à 60 ans sans baisse de pension, et augmenter le montant des pensions."
+    texte: "Abroger la réforme de 2023 et revenir à la retraite à 60 ans à taux plein."
+    mesures:
+      - "Retour de l'âge légal à 60 ans à taux plein."
+      - "Pensions indexées sur les prix, sans gel."
+      - "Financement par les cotisations : contribution des revenus financiers des entreprises égale à celle des salaires, fin des exonérations de cotisations."
     statut: verifie
-    anterieur: "Présidentielle 2022"
     source:
-      titre: "Fabien Roussel – La France des jours heureux, le programme (version FALC), présidentielle 2022"
-      url: "https://assets.nationbuilder.com/fabienroussel2022/pages/217/attachments/original/1646668113/Programme_FALC_Fabien_ROUSSEL.pdf"
-      date: 2022-03-07
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
   immigration:
     texte: "Ouvrir des voies légales et sécurisées pour les migrants dans le respect du droit international, et accueillir dignement les migrants avec une coordination européenne sur le droit d'asile."
     statut: verifie
@@ -27,11 +30,28 @@ positions:
       url: "https://www.institutmontaigne.org/presidentielle-2022/fabien-roussel/"
       date: 2022-02-14
   energie:
-    texte: "Doubler la production d'électricité nucléaire, renouvelable et hydraulique ; nationaliser TotalEnergies."
-    statut: a_verifier
+    texte: "Doubler la production d'électricité décarbonée d'ici 2050, avec le nucléaire public et les renouvelables, dans un pôle public de l'énergie."
+    mesures:
+      - "Construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050."
+      - "Sortie du marché européen de l'électricité et baisse de la TVA sur l'énergie, pour baisser de 30 % les prix du gaz et de l'électricité."
+      - "Nationalisation de TotalEnergies, réunie à EDF et Engie dans un pôle public de l'énergie."
+      - "Un million de véhicules électriques produits en France, à moins de 10 000 € ou 100 € par mois ; aides publiques réservées aux véhicules fabriqués en France."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
   fiscalite:
-    texte: "Hausse des salaires ; lutte renforcée contre la fraude et l'évasion fiscales ; taxer davantage les grandes fortunes et les grandes entreprises."
-    statut: a_verifier
+    texte: "Un fonds public de 500 milliards d'euros sur cinq ans pour doubler la production industrielle, avec la nationalisation des banques et des industries stratégiques."
+    mesures:
+      - "Fonds public de 500 milliards d'euros sur cinq ans, alimenté par des prêts à taux zéro."
+      - "Nationalisation des banques et des industries stratégiques."
+      - "Interdiction de délocaliser pour les entreprises qui reçoivent des aides publiques."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
   europe:
     texte: "Transformer l'Union européenne en profondeur : fin de la règle des 3 % de déficit, BCE sous contrôle démocratique, pacte pour le climat et l'urgence sociale, Europe « à géométrie choisie »."
     statut: verifie
@@ -41,13 +61,79 @@ positions:
       url: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2022-quelles-sont-les-propositions-des-candidats-sur-l-europe/"
       date: 2022-03-28
   securite:
-    texte: "Créer une police nationale de proximité de 30 000 agents, lancer un plan de sauvetage de la justice et renforcer les droits des détenus ainsi que le recrutement des surveillants."
+    texte: "Rétablir la police de proximité."
+    mesures:
+      - "Recrutement de policiers, gendarmes et douaniers de proximité, avec une direction dédiée."
     statut: verifie
-    anterieur: "Présidentielle 2022"
     source:
-      titre: "Fabien Roussel | Présidentielle 2022 – Institut Montaigne"
-      url: "https://www.institutmontaigne.org/presidentielle-2022/fabien-roussel/"
-      date: 2022-02-14
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
+  travail:
+    texte: "Porter le SMIC à 2 200 € brut par mois et indexer les salaires sur les prix."
+    mesures:
+      - "SMIC à 2 200 € brut par mois (1 867 € au 1er juin 2026)."
+      - "Retour de l'échelle mobile des salaires : hausse automatique au rythme des prix."
+      - "Égalité salariale femmes-hommes imposée aux entreprises en un an."
+      - "Prix du gazole et du sans-plomb plafonné à 1,60 € le litre, marges des raffineurs limitées."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
+  sante:
+    texte: "Prise en charge à 100 % des soins prescrits par la Sécurité sociale et plan de développement de l'hôpital public."
+    mesures:
+      - "Remboursement à 100 % des soins prescrits."
+      - "Recrutement de 100 000 personnels de santé à l'hôpital public."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
+  education:
+    texte: "Recruter 90 000 enseignants, abroger Parcoursup et MonMaster et ouvrir 300 000 places dans le supérieur public."
+    mesures:
+      - "Recrutement de 90 000 enseignants pour réduire les effectifs par classe et assurer les remplacements."
+      - "Abrogation de Parcoursup et de MonMaster : tout bachelier inscrit dans la filière de son choix, tout licencié admis en master."
+      - "Création de 300 000 places dans l'enseignement supérieur public."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
+  logement:
+    texte: "Produire 2 millions de logements en cinq ans et remettre sur le marché un million de logements vacants."
+    mesures:
+      - "200 000 logements sociaux par an, avec 15 milliards d'euros par an d'aides de l'État à la construction."
+      - "Réquisition des logements vides et encadrement des locations touristiques de type Airbnb."
+      - "« Loi SRU 2 » pour mieux répartir les logements sociaux."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
+  defense:
+    texte: "Sortir de l'OTAN et geler les budgets militaires."
+    mesures:
+      - "Sortie de l'OTAN et fin de l'alignement sur les États-Unis."
+      - "Gel des budgets militaires, contre l'objectif de 5 % du PIB fixé par l'OTAN."
+      - "Sécurité européenne fondée sur la coopération et la sécurité collective."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
+  societe:
+    texte: "Garantir dans la durée le financement de l'audiovisuel public et l'indépendance de ses journalistes."
+    mesures:
+      - "Financement de France Télévisions et Radio France plus important et garanti sur plusieurs années."
+      - "Moins de publicité sur les chaînes publiques."
+    statut: verifie
+    source:
+      titre: "Fabien Roussel 2027, « Nos propositions » (page consultée le 9 décembre 2026)"
+      url: "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1969-04-16, lieu: "Béthune (Pas-de-Calais)" }

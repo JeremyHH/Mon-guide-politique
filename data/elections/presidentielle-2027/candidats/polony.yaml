@@ -10,20 +10,114 @@ declaration: 2026-10-14
 bio: "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne (2018-2024) et directrice de la revue L'Audace !. Se revendique du « gaullisme social » et a lancé en septembre 2026 un mouvement destiné aux « orphelins de la politique », « Nous sommes la France »."
 # Site officiel (vérifié le 15 octobre 2026)
 site: { url: "https://www.natachapolony2027.fr/", type: campagne }
-programme: { url: "https://www.natachapolony2027.fr/projet", titre: "« Nous sommes la France »", verifie: 2026-12-08 }
+programme: { url: "https://www.npolony.fr/projet", titre: "« Nous sommes la France »", verifie: 2026-12-08 }
 positions:
   retraites: null
   immigration: null
-  energie: null
-  fiscalite:
-    texte: "Décréter un « état d'urgence de la production » avec un « pacte de production et des salaires » et une priorité à la production française dans la commande publique, pour que « l'argent des Français aille vers l'économie française »."
+  energie:
+    texte: "Un plan national d'adaptation à la chaleur, en priorité pour les crèches, les hôpitaux et les logements sociaux, et une TICPE flottante sur les carburants."
+    mesures:
+      - "Protection contre la chaleur érigée en service public : vitrages à contrôle solaire, protections extérieures, végétation."
+      - "TICPE flottante : la taxe sur les carburants baisse quand le prix hors taxe monte."
+      - "Développement du fret ferroviaire (de 9 à 25 % des marchandises transportées)."
     statut: verifie
     source:
-      titre: "RTL, « \"J'en ai assez de commenter le désastre\" : sur RTL, Natacha Polony dit vouloir \"rassembler ceux qui ne sont pas représentés\" »"
-      url: "https://www.rtl.fr/actu/politique/j-en-ai-assez-de-commenter-le-desastre-sur-rtl-natacha-polony-dit-vouloir-rassembler-ceux-qui-ne-sont-pas-representes-en-se-lancant-en-politique-avant-la-presidentielle-de-2027-7900666858"
-      date: 2026-08-31
-  europe: null
-  securite: null
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/canicules"
+      date: 2026-12-09
+  fiscalite:
+    texte: "Une planification industrielle : aucune aide publique sans contrepartie productive."
+    mesures:
+      - "Chaque grande politique économique jugée sur ce qu'elle apporte à l'indépendance énergétique, technologique, alimentaire et sanitaire."
+      - "État en mesure de prendre des participations, commander, investir et protéger."
+      - "« Pas un euro d'aide publique sans contrepartie productive »."
+      - "Réciprocité commerciale."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/produire"
+      date: 2026-12-09
+  europe:
+    texte: "Porter une « vision française » à la Banque centrale européenne, dans le respect des traités."
+    mesures:
+      - "Le gouvernement demande à la Banque de France de défendre une vision française au sein de la BCE."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/monnaie"
+      date: 2026-12-09
+  securite:
+    texte: "Faire de la protection des enfants la priorité de la justice."
+    mesures:
+      - "Filière judiciaire dédiée aux crimes sexuels, avec des moyens propres."
+      - "Parquet national spécialisé dans les violences faites aux enfants."
+      - "Formation des professionnels au repérage et au recueil de la parole des victimes."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/enfants"
+      date: 2026-12-09
+  sante:
+    texte: "Remettre une équipe de soins à proximité de chaque patient et lancer un plan d'urgence pour la psychiatrie."
+    mesures:
+      - "Équipes de soins de proximité, en associant infirmiers et pharmaciens."
+      - "Organisation des soins non programmés et rétablissement des obligations de garde."
+      - "Plan d'urgence pour installer des psychiatres dans les territoires qui en manquent."
+      - "Bilans de dépistage des troubles remboursés à 100 % dès la suspicion."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/medecin"
+      date: 2026-12-09
+  education:
+    texte: "Recentrer l'école primaire et le collège sur les savoirs fondamentaux, avec une loi de programmation de l'école sur dix ans."
+    mesures:
+      - "Enseignement explicite et méthode syllabique pour la lecture."
+      - "« Écoles normales du 21e siècle » pour former et recruter les professeurs."
+      - "Collège ouvert à la technique, aux arts et à la fabrication."
+      - "Professeurs protégés par l'institution : dépôt de plainte immédiat, fin du « pas de vague »."
+      - "AESH (accompagnants d'élèves handicapés) fonctionnaires et solution scolaire pour chaque enfant handicapé."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/ecoliers"
+      date: 2026-12-09
+  agriculture:
+    texte: "Une loi sur le revenu agricole minimum garanti et un « choc de simplification »."
+    mesures:
+      - "Revenu agricole minimum garanti par la loi."
+      - "Une norme créée, deux supprimées ; guichet unique et contrôles coordonnés."
+      - "Temps administratif des exploitants divisé par deux en cinq ans."
+      - "Produits français dans les cantines publiques ; plan « transformer sur place »."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/paysans"
+      date: 2026-12-09
+  defense:
+    texte: "Une politique non alignée et une loi de programmation pour la puissance maritime 2027-2037."
+    mesures:
+      - "« Politique non alignée », puissance d'équilibre."
+      - "Loi de programmation pour la puissance maritime 2027-2037 (surveillance des eaux, lutte contre la pêche illégale)."
+      - "Pas d'« État associé » pour la Nouvelle-Calédonie inscrit dans la Constitution."
+      - "Filière française de bombardiers d'eau."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/outre-mer"
+      date: 2026-12-09
+  societe:
+    texte: "Dix engagements pour les personnes handicapées, dont un congé handicap de 16 semaines."
+    mesures:
+      - "Congé handicap rémunéré de 16 semaines, ouvert aux parents et aux proches aidants."
+      - "Cumul d'un salaire et de l'allocation aux adultes handicapés."
+      - "Plan d'accessibilité des gares et des métros ; fonds national handicap pour les communes."
+      - "Droit au répit financé pour les aidants familiaux."
+    statut: verifie
+    source:
+      titre: "Natacha Polony, « Nous sommes la France », le projet (page consultée le 9 décembre 2026)"
+      url: "https://www.npolony.fr/projet/handicap"
+      date: 2026-12-09
 analyses: []
 # Profil (sources : voir sourcesProfil)
 naissance: { date: 1975-04-15, lieu: "Paris" }
