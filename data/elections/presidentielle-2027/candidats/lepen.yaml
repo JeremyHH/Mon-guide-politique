@@ -5,7 +5,7 @@ parti: "Rassemblement national"
 statut: declare
 representation: true
 declaration: 2026-07-07
-bio: "Députée du Pas-de-Calais, candidate en 2012, 2017 et 2022. Condamnée en appel le 7 juillet 2026 à 15 mois d'inéligibilité ferme, déjà purgés ; elle s'est pourvue en cassation."
+bio: "Députée du Pas-de-Calais, candidate en 2012, 2017 et 2022. Condamnée en appel le 7 juillet 2026 à 15 mois d'inéligibilité ferme, déjà purgés ; elle s'est pourvue en cassation ; l'audience est fixée au 4 mars 2027."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://marinelepen.com/", type: campagne }
 positions:
@@ -117,6 +117,8 @@ photo:
 campagne:
   - { date: 2026-07-07, quand: "7 juillet 2026", type: justice, quoi: "Condamnée en appel mais éligible, elle annonce sa candidature le soir même sur TF1 et forme un pourvoi en cassation.", source: { titre: "LCP (7 juillet 2026)", url: "https://lcp.fr/actualites/ce-soir-je-suis-candidate-a-l-election-presidentielle-annonce-marine-le-pen-438886" } }
   - { date: 2026-08-27, quand: "27 août 2026", type: debat, quoi: "Premier débat de la campagne, aux universités d'été du Medef, avec six autres candidats.", source: { titre: "Public Sénat, premier débat des candidats (27 août 2026)", url: "https://www.publicsenat.fr/actualites/politique/dette-retraites-fiscalite-que-retenir-du-premier-debat-des-candidats-a-lelection-presidentielle" } }
+  - { date: 2026-12-16, quand: "16 décembre 2026", type: justice, quoi: "La Cour de cassation refuse de transmettre ses questions prioritaires de constitutionnalité au Conseil constitutionnel ; l'examen du pourvoi est fixé au 4 mars 2027.", source: { titre: "RTS (16 décembre 2026)", url: "https://www.rts.ch/info/monde/2026/article/marine-le-pen-la-cour-de-cassation-rejette-son-recours-29450771.html" } }
+  - { date: 2027-03-04, quand: "4 mars 2027", type: justice, quoi: "Audience de la Cour de cassation sur son pourvoi ; décision attendue environ un mois plus tard.", source: { titre: "RTS (16 décembre 2026)", url: "https://www.rts.ch/info/monde/2026/article/marine-le-pen-la-cour-de-cassation-rejette-son-recours-29450771.html" } }
   - { date: 2027-04-01, quand: "Début avril 2027 au plus tard (indicatif)", type: justice, quoi: "Décision attendue de la Cour de cassation sur son pourvoi.", source: { titre: "Public Sénat", url: "https://www.publicsenat.fr/actualites/politique/condamnation-de-marine-le-pen-la-cour-de-cassation-pourrait-se-prononcer-au-plus-tard-debut-avril-2027" } }
 # Tournée : meetings, déplacements, salons et débats (dates à venir incluses)
 tournee:

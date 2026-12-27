@@ -251,6 +251,7 @@ procedures: []
 budget: null
 # Soutiens de personnalités (déclarations publiques depuis 2025, vérifiées le 5 octobre 2026)
 soutiens:
+  - { nom: "Marine Tondelier", qualite: "Secrétaire nationale des Écologistes, ancienne candidate déclarée", portee: national, date: 2026-12-13, source: { titre: "Euronews (13 décembre 2026)", url: "https://fr.euronews.com/2026/12/13/presidentielle-2027-les-ecologistes-se-rangent-derriere-melenchon" } }
   - { nom: "Robert Guédiguian", qualite: "cinéaste", portee: national, date: 2026-10-02, source: { titre: "L'Insoumission (2 octobre 2026)", url: "https://linsoumission.fr/2026/10/02/communistes-melenchon-2027" } }
   - { nom: "Annie Ernaux", qualite: "écrivaine, prix Nobel de littérature 2022", portee: national, date: 2026-06-07, source: { titre: "La France insoumise (8 juin 2026)", url: "https://lafranceinsoumise.fr/2026/06/08/26-000-personnes-a-saint-denis-pour-le-meeting-de-jean-luc-melenchon-la-demonstration-de-force-insoumise/" } }
   - { nom: "Éric Vuillard", qualite: "écrivain, prix Goncourt 2017", portee: national, date: 2026-06-07, source: { titre: "La France insoumise (8 juin 2026)", url: "https://lafranceinsoumise.fr/2026/06/08/26-000-personnes-a-saint-denis-pour-le-meeting-de-jean-luc-melenchon-la-demonstration-de-force-insoumise/" } }
@@ -273,6 +274,7 @@ photo:
   annee: 2026
 # Campagne : dates clés propres au candidat (les étapes communes viennent du calendrier de l'élection)
 campagne:
+  - { date: 2026-12-13, quand: "13 décembre 2026", type: parti, quoi: "Les adhérents écologistes approuvent l'accord avec LFI (67 %) : Marine Tondelier retire sa candidature et le soutient.", source: { titre: "LCP (13 décembre 2026)", url: "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france" } }
   - { date: 2026-11-30, quand: "30 novembre 2026", type: parti, quoi: "Projet d'accord avec Les Écologistes : Marine Tondelier retirerait sa candidature pour le soutenir, si les adhérents écologistes l'approuvent (vote du 10 au 13 décembre).", source: { titre: "franceinfo (30 novembre 2026)", url: "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html" } }
   - { date: 2026-05-03, quand: "3 mai 2026", type: annonce, quoi: "Annonce sa quatrième candidature à l'élection présidentielle.", source: { titre: "Public Sénat, décompte des candidats (18 septembre 2026)", url: "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart" } }
   - { date: 2026-06-07, quand: "7 juin 2026", type: meeting, quoi: "Premier meeting de campagne, à Saint-Denis (Seine-Saint-Denis).", source: { titre: "Public Sénat, décompte des candidats (18 septembre 2026)", url: "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart" } }
