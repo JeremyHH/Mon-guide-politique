@@ -2,10 +2,10 @@
 prenom: "Marine"
 nom: "Tondelier"
 parti: "Les Écologistes"
-statut: declare
+statut: retire
 representation: true
 declaration: 2025-10-22
-bio: "Secrétaire nationale des Écologistes. Candidature autonome validée par les militants en juillet 2026. Le 30 novembre 2026, elle annonce un projet d'accord avec LFI pour soutenir Jean-Luc Mélenchon : s'il est approuvé par les adhérents (vote du 10 au 13 décembre), elle retirera sa candidature."
+bio: "Secrétaire nationale des Écologistes. Candidature autonome validée par les militants en juillet 2026. A retiré sa candidature le 13 décembre 2026 au profit de Jean-Luc Mélenchon, après l'approbation de l'accord avec LFI par 67 % des adhérents écologistes (participation : 75 %)."
 # Site officiel (vérifié le 4 octobre 2026)
 site: { url: "https://marinetondelier.fr/", type: campagne }
 programme: { url: "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027", titre: "Le projet des Écologistes (557 mesures)", verifie: 2026-12-08 }
@@ -224,6 +224,7 @@ photo:
   annee: 2021
 # Campagne : dates clés propres au candidat (les étapes communes viennent du calendrier de l'élection)
 campagne:
+  - { date: 2026-12-13, quand: "13 décembre 2026", type: annonce, quoi: "Les adhérents écologistes approuvent l'accord avec LFI (67 %, participation 75 %) : elle retire sa candidature et soutient Jean-Luc Mélenchon.", source: { titre: "LCP (13 décembre 2026)", url: "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france" } }
   - { date: 2026-11-30, quand: "30 novembre 2026", type: parti, quoi: "Annonce un projet d'accord entre Les Écologistes et LFI : soutien à Jean-Luc Mélenchon et accord pour les législatives, soumis au vote des adhérents du 10 au 13 décembre.", source: { titre: "franceinfo (30 novembre 2026)", url: "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html" } }
   - { date: 2025-10-22, quand: "22 octobre 2025", type: annonce, quoi: "Se déclare candidate.", source: { titre: "Wikipédia, « Marine Tondelier »", url: "https://fr.wikipedia.org/wiki/Marine_Tondelier" } }
   - { date: 2025-12-08, quand: "8 décembre 2025", type: designation, quoi: "Désignée par Les Écologistes pour les représenter à la primaire de la gauche.", source: { titre: "Wikipédia, « Marine Tondelier »", url: "https://fr.wikipedia.org/wiki/Marine_Tondelier" } }
