@@ -31,7 +31,7 @@ const top5 = (l: { nom: string; montant: number }[]) => [...l].sort((x, y) => y.
 const couleursMissions = [...new Set([...top5(A.missions), ...top5(B.missions)])];
 const couleursRecettes = [...new Set([...top5(A.recettes), ...top5(B.recettes)])];
 ---
-<Base titre="Budget de l'État" page="budget" description="Le budget de l'État pour 2026 (loi de finances) et le projet pour 2027 : dépenses par mission, recettes par impôt, déficit et dette.">
+<Base titre="Budget de l'État" page="comprendre" description="Le budget de l'État pour 2026 (loi de finances) et le projet pour 2027 : dépenses par mission, recettes par impôt, déficit et dette.">
   <div class="hero bandeau">
     <div>
       <span class="label">Finances publiques</span>

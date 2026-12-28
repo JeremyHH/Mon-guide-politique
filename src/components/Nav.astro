@@ -3,7 +3,7 @@ import { elections, candidatsDe, fiches, lien, nomComplet, slugCandidat } from "
 import { RUBRIQUES } from "../lib/config";
 
 interface Props {
-  page: "accueil" | "institutions" | "voter" | "elections" | "budget" | "methode";
+  page: "accueil" | "institutions" | "voter" | "elections" | "comprendre" | "methode";
 }
 const { page } = Astro.props;
 const ici = Astro.url.pathname.replace(/\/$/, "");
@@ -58,7 +58,13 @@ const menu: Entree[] = [
         ],
       }]
     : [{ id: "elections" as const, nom: "Élections", href: "/elections" }]),
-  { id: "budget", nom: "Budget de l'État", href: "/budget-etat" },
+  // « Comprendre » : pages d'explication (finances publiques…), regroupées dans un sous-menu.
+  {
+    id: "comprendre",
+    nom: "Comprendre",
+    href: "/budget-etat",
+    groupes: [{ liens: [{ nom: "Le budget de l'État", href: "/budget-etat" }] }],
+  },
   { id: "methode", nom: "Méthode", href: "/methode" },
 ];
 const actuel = (href: string) => (lien(href).replace(/\/$/, "") === ici ? "page" : undefined);
