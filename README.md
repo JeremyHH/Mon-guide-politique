@@ -43,3 +43,10 @@ aucun changement de code n'est nécessaire si le domaine change.
 Configuration requise (une fois) :
 1. DNS de `zgougy.fr` : enregistrement `CNAME` `mon-guide-politique` → `jeremyhh.github.io` (sur Cloudflare, en « DNS only » le temps que GitHub émette le certificat HTTPS).
 2. GitHub, *Settings → Pages* : *Custom domain* = `mon-guide-politique.zgougy.fr`, puis cocher *Enforce HTTPS*.
+
+## Application web (Android)
+
+Le site est une application web installable (PWA) : manifeste généré au build (`src/pages/manifest.webmanifest.ts`),
+icônes dans `public/icones/`, service worker `public/sw.js` (pages en « réseau d'abord » avec copie hors ligne,
+ressources en cache). Après une modification du service worker, incrémenter sa constante `VERSION`.
+Sur Android (Chrome) : menu ⋮ → « Installer l'application » / « Ajouter à l'écran d'accueil ».
