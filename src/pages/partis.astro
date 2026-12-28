@@ -1,0 +1,118 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { elections, candidatsDe, nomComplet, slugCandidat, parNom, lien, dateFr } from "../lib/data";
+import { logoParti, siteParti } from "../lib/partis";
+
+type Chambre = Awaited<ReturnType<typeof getCollection<"parlement">>>[number]["data"];
+type Groupe = Chambre["groupes"][number];
+const chambres = Object.fromEntries((await getCollection("parlement")).map((c) => [c.id, c.data])) as Record<"assemblee" | "senat", Chambre>;
+const AN = chambres.assemblee, SE = chambres.senat;
+const total = (g: Groupe) => g.membres + g.apparentes + g.rattaches;
+const tries = (c: Chambre) => [...c.groupes].sort((a, b) => total(b) - total(a) || a.sigle.localeCompare(b.sigle, "fr"));
+
+// Candidats de la prochaine élection (la même que dans le menu), pour les relier à leur parti.
+const election = (await elections()).find((e) => +e.data.date >= Date.now() - 86400000 * 30);
+const candidats = election ? (await candidatsDe(election)).sort(parNom) : [];
+// Candidatures retirées : sans page, citées en texte simple sur la carte de leur parti.
+const retires = election
+  ? (await getCollection("candidats", (c) => c.id.startsWith(election.id + "/") && c.data.statut === "retire")).sort(parNom)
+  : [];
+const SANS_PARTI = new Set(["Sans étiquette", "Divers droite", "Divers gauche", "Divers centre"]);
+
+const noms = new Set<string>();
+for (const c of [AN, SE]) for (const g of c.groupes) g.partis.forEach((p) => noms.add(p));
+for (const c of candidats) if (!SANS_PARTI.has(c.data.parti)) noms.add(c.data.parti);
+
+const groupeDe = (c: Chambre, parti: string) => c.groupes.filter((g) => g.partis.includes(parti));
+const partis = [...noms].map((nom) => ({
+  nom,
+  an: groupeDe(AN, nom),
+  se: groupeDe(SE, nom),
+  declares: candidats.filter((c) => c.data.parti === nom),
+  retires: retires.filter((c) => c.data.parti === nom),
+}));
+const poids = (l: Groupe[]) => l.reduce((n, g) => n + total(g), 0);
+partis.sort((a, b) => poids(b.an) - poids(a.an) || poids(b.se) - poids(a.se) || a.nom.localeCompare(b.nom, "fr"));
+const avecElus = partis.filter((p) => p.an.length || p.se.length);
+const sansElus = partis.filter((p) => !p.an.length && !p.se.length);
+
+const lienCandidat = (c: (typeof candidats)[number]) => lien(`/elections/${election!.id}/candidats/${slugCandidat(c)}`);
+const majorite = (c: Chambre) => Math.floor(c.sieges / 2) + 1;
+const detail = (g: Groupe) =>
+  [g.apparentes && `${g.apparentes} apparenté${g.apparentes > 1 ? "s" : ""}`, g.rattaches && `${g.rattaches} rattaché${g.rattaches > 1 ? "s" : ""}`]
+    .filter(Boolean).join(", ");
+const elus = (c: Chambre, n: number) => `${n} ${c === AN ? "député" : "sénateur"}${n > 1 ? "s" : ""}`;
+---
+<Base titre="Les partis politiques" page="comprendre" description="Les partis politiques français : leurs groupes et leurs sièges à l'Assemblée nationale et au Sénat, et leurs candidats à la présidentielle.">
+  <div class="hero bandeau">
+    <div>
+      <span class="label">Vie politique</span>
+      <h1>Les partis politiques</h1>
+      <p class="lede">Combien de sièges chaque formation occupe à l'Assemblée nationale et au Sénat, et qui elle présente à {election ? election.data.nom.replace(/^Élection /, "l'élection ") : "la prochaine élection"}.</p>
+    </div>
+  </div>
+
+  <section class="fiche-section budget-bloc">
+    <h2 class="fiche-titre">Parti et groupe, ce n'est pas la même chose</h2>
+    <ul class="partis-reperes">
+      <li><strong>Un parti</strong> est une association qui présente des candidats aux élections. <strong>Un groupe</strong> réunit, dans une assemblée, des élus qui choisissent de travailler ensemble : il faut au moins 15 députés ou 10 sénateurs pour en former un.</li>
+      <li>Un groupe peut réunir les élus de plusieurs partis, et un parti peut ne pas avoir de groupe : ses élus rejoignent alors un groupe voisin ou siègent parmi les <strong>non-inscrits</strong>.</li>
+      <li>Les <strong>apparentés</strong> (et, au Sénat, les <strong>rattachés</strong>) votent le plus souvent avec un groupe sans en être membres à part entière ; ils comptent dans son effectif.</li>
+      <li>La majorité absolue est de <strong>{majorite(AN)} sièges</strong> à l'Assemblée et de <strong>{majorite(SE)} sièges</strong> au Sénat : aucun groupe ne l'atteint seul.</li>
+    </ul>
+  </section>
+
+  <div class="budget-paire partis-chambres">
+    {[AN, SE].map((c, i) => {
+      const liste = tries(c);
+      const max = Math.max(...liste.map(total));
+      return (
+        <section class={i === 0 ? "budget-annee partis-chambre" : "budget-annee partis-chambre senat"}>
+          <h2>{c.nom}</h2>
+          <p class="mono" style="margin:0;color:var(--muted)">{c.sieges} sièges · effectifs relevés le {dateFr(new Date(c.releve))}</p>
+          <ul class="partis-barres">
+            {liste.map((g) => (
+              <li>
+                <span class="partis-sigle" title={g.nom}>{g.sigle}</span>
+                <span class="partis-barre"><span style={`width:${(100 * total(g)) / max}%`}></span></span>
+                <span class="partis-nb">{total(g)}</span>
+                <span class="partis-nom">{g.nom}{detail(g) && <span class="mono"> · dont {detail(g)}</span>}</span>
+              </li>
+            ))}
+            <li class="partis-autre"><span class="partis-sigle">NI</span><span class="partis-barre"><span style={`width:${(100 * c.nonInscrits) / max}%`}></span></span><span class="partis-nb">{c.nonInscrits}</span><span class="partis-nom">Non-inscrits (aucun groupe)</span></li>
+            {c.vacants > 0 && <li class="partis-autre"><span class="partis-sigle">—</span><span class="partis-barre"><span style={`width:${(100 * c.vacants) / max}%`}></span></span><span class="partis-nb">{c.vacants}</span><span class="partis-nom">Sièges vacants</span></li>}
+          </ul>
+          <p class="mono src">Source : <a href={c.source.url} rel="noopener">{c.source.titre}</a>.</p>
+        </section>
+      );
+    })}
+  </div>
+
+  <section class="fiche-section budget-bloc">
+    <h2 class="fiche-titre">Les partis, leurs élus et leurs candidats</h2>
+    <p class="mono note-justice">Groupe où siègent l'essentiel des élus du parti, effectif total du groupe (apparentés et rattachés compris){election && <>, et candidatures à {election.data.menu ?? election.data.nom}</>}. Classement par nombre de sièges à l'Assemblée, puis au Sénat.</p>
+    <div class="partis-grille">
+      {[...avecElus, ...sansElus].map((p) => {
+        const logo = logoParti(p.nom), site = siteParti(p.nom);
+        const titre = <>{logo && <img class="parti-logo-carte" src={lien(logo.fichier)} alt="" height="28" loading="lazy" />}{p.nom}</>;
+        return (
+          <article class="partis-carte">
+            <h3>{site ? <a href={site} rel="noopener" title={`Site de ${p.nom}`}>{titre}</a> : titre}</h3>
+            <dl>
+              <div><dt>Assemblée</dt><dd>{p.an.length ? p.an.map((g) => <span title={g.nom}>{g.sigle} · {elus(AN, total(g))}</span>) : <span class="partis-vide">Pas de groupe</span>}</dd></div>
+              <div><dt>Sénat</dt><dd>{p.se.length ? p.se.map((g) => <span title={g.nom}>{g.sigle} · {elus(SE, total(g))}{g.partis.length > 1 && " (groupe commun)"}</span>) : <span class="partis-vide">Pas de groupe</span>}</dd></div>
+              {election && (
+                <div><dt>Présidentielle</dt><dd>
+                  {p.declares.length ? p.declares.map((c) => <a href={lienCandidat(c)}>{nomComplet(c)}</a>) : <span class="partis-vide">Pas de candidature déclarée</span>}
+                  {p.retires.length > 0 && <span class="partis-retire">{p.retires.length > 1 ? "Candidatures retirées" : "Candidature retirée"} : {p.retires.map(nomComplet).join(", ")}</span>}
+                </dd></div>
+              )}
+            </dl>
+          </article>
+        );
+      })}
+    </div>
+    <p class="mono src">Les groupes LIOT et RDSE ainsi que l'Union centriste réunissent des élus de plusieurs formations sans parti dominant ; ils ne sont rattachés à aucun parti ici. Les candidats sans étiquette ne figurent pas dans cette liste : voir <a href={election ? lien(`/elections/${election.id}`) : lien("/elections")}>tous les candidats</a>.</p>
+  </section>
+</Base>

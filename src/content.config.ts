@@ -226,6 +226,33 @@ const scrutins = defineCollection({
   }),
 });
 
+/* ---------- Parlement : groupes politiques de l'Assemblée et du Sénat ---------- */
+
+const parlement = defineCollection({
+  loader: file("./data/parlement.yaml"),
+  schema: z.object({
+    nom: z.string(),
+    sieges: z.number().int().positive(),
+    vacants: z.number().int().min(0),
+    nonInscrits: z.number().int().min(0),
+    source: z.object({ titre: z.string(), url: z.string().url() }),
+    releve: z.coerce.date(),
+    groupes: z.array(
+      z.object({
+        sigle: z.string(),
+        nom: z.string(),
+        membres: z.number().int().min(0),
+        apparentes: z.number().int().min(0).default(0),
+        rattaches: z.number().int().min(0).default(0),
+        partis: z.array(z.string()),
+      }),
+    ).min(1),
+  }).refine(
+    (c) => c.groupes.reduce((n, g) => n + g.membres + g.apparentes + g.rattaches, 0) + c.nonInscrits + c.vacants === c.sieges,
+    { message: "Groupes + non-inscrits + sièges vacants ≠ nombre de sièges" },
+  ),
+});
+
 /* ---------- Fiches pédagogiques (Markdown) ---------- */
 
 const fiches = defineCollection({
@@ -240,4 +267,4 @@ const fiches = defineCollection({
   }),
 });
 
-export const collections = { elections, candidats, quiz, scrutins, fiches };
+export const collections = { elections, candidats, quiz, scrutins, fiches, parlement };
