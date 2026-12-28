@@ -596,3 +596,26 @@ table.resultats{min-width:520px}
   #vue-theme > .tools::-webkit-scrollbar{display:none}
   #vue-theme > .tools .chip{flex:0 0 auto}
 }
+
+/* ---------- Recherche ---------- */
+.bar-outils{display:flex;align-items:center;gap:8px;order:3}
+.nav{margin-left:auto}
+.recherche-bouton{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:7px 14px;font-family:var(--f-display);font-size:.95rem;cursor:pointer}
+.recherche-bouton:hover{border-color:var(--bleu);color:var(--bleu)}
+@media (min-width:861px){.recherche-libelle{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.recherche-bouton{padding:8px}}
+@media (max-width:860px){.bar-outils{order:2;margin-left:auto}.nav{order:4;margin-left:0}}
+@media (max-width:420px){.recherche-libelle{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.recherche-bouton{padding:8px 10px}}
+.recherche{width:min(640px,calc(100vw - 24px));max-height:min(80vh,720px);margin:8vh auto auto;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);box-shadow:0 24px 60px rgba(15,23,42,.3);display:none;flex-direction:column}
+.recherche[open]{display:flex}
+.recherche::backdrop{background:rgba(12,18,38,.55)}
+.recherche-tete{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--muted)}
+.recherche-tete input{flex:1;min-width:0;font:inherit;font-size:1.05rem;border:0;background:none;color:var(--ink);outline:none}
+.recherche-fermer{font-family:var(--f-mono);font-size:.72rem;border:1px solid var(--line);background:var(--ground);color:var(--muted);border-radius:6px;padding:3px 7px;cursor:pointer}
+.recherche-etat{margin:0;padding:6px 16px 0;color:var(--muted);font-size:.75rem;min-height:1.2em}
+.recherche-resultats{list-style:none;margin:0;padding:6px 8px 10px;overflow-y:auto;display:grid;gap:2px}
+.recherche-resultats a{display:grid;gap:2px;padding:9px 10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.recherche-resultats a:hover,.recherche-resultats a:focus-visible{background:var(--bleu-soft);outline:none}
+.r-titre{font-family:var(--f-display);font-weight:700}
+.r-sous{font-size:.72rem;color:var(--muted)}
+.r-extrait{font-size:.86rem;color:var(--muted);line-height:1.4}
+.r-extrait mark{background:var(--warn-soft);color:var(--ink);border-radius:3px;padding:0 1px}

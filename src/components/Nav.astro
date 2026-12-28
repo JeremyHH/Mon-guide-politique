@@ -1,6 +1,7 @@
 ---
 import { elections, candidatsDe, fiches, lien, nomComplet, slugCandidat } from "../lib/data";
 import { RUBRIQUES } from "../lib/config";
+import Recherche from "./Recherche.astro";
 
 interface Props {
   page: "accueil" | "institutions" | "voter" | "elections" | "comprendre" | "methode";
@@ -69,10 +70,13 @@ const menu: Entree[] = [
 ];
 const actuel = (href: string) => (lien(href).replace(/\/$/, "") === ici ? "page" : undefined);
 ---
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principale">
-  <span class="nav-toggle-barres" aria-hidden="true"></span>
-  Menu
-</button>
+<div class="bar-outils">
+  <Recherche />
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principale">
+    <span class="nav-toggle-barres" aria-hidden="true"></span>
+    Menu
+  </button>
+</div>
 <nav class="nav" id="nav-principale" aria-label="Navigation principale">
   <ul class="nav-liste">
     {menu.map((e) => (
@@ -173,6 +177,6 @@ const actuel = (href: string) => (lien(href).replace(/\/$/, "") === ici ? "page"
     ouvert?.focus();
   });
   document.addEventListener("click", (e) => {
-    if (!(e.target as Element).closest(".nav, .nav-toggle")) fermerTout();
+    if (!(e.target as Element).closest(".nav, .bar-outils")) fermerTout();
   });
 </script>

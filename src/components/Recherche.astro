@@ -1,0 +1,103 @@
+---
+// Bouton « Rechercher » et fenêtre de recherche (index statique /recherche.json chargé à la première ouverture).
+import { lien } from "../lib/data";
+---
+<button class="recherche-bouton" type="button" aria-haspopup="dialog" aria-controls="recherche" title="Rechercher (touche /)">
+  <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2" /><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+  <span class="recherche-libelle">Rechercher</span>
+</button>
+
+<dialog class="recherche" id="recherche" aria-label="Rechercher sur le site" data-index={lien("/recherche.json")} data-base={lien("/")}>
+  <form method="dialog" class="recherche-tete" role="search">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2" /><path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+    <input type="search" id="recherche-champ" placeholder="Candidat, thème, mesure, procuration…" autocomplete="off" aria-label="Rechercher" aria-controls="recherche-resultats" />
+    <button type="submit" class="recherche-fermer" aria-label="Fermer">Échap</button>
+  </form>
+  <p class="mono recherche-etat" id="recherche-etat" aria-live="polite"></p>
+  <ul class="recherche-resultats" id="recherche-resultats"></ul>
+</dialog>
+
+<script>
+  type Entree = { t: string; s: string; u: string; x: string };
+  const dlg = document.getElementById("recherche") as HTMLDialogElement;
+  const champ = document.getElementById("recherche-champ") as HTMLInputElement;
+  const liste = document.getElementById("recherche-resultats")!;
+  const etat = document.getElementById("recherche-etat")!;
+  const base = dlg.dataset.base!.replace(/\/$/, "");
+  let index: (Entree & { nt: string; nx: string })[] | null = null;
+
+  const norm = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+  const echap = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+
+  async function charger() {
+    if (index) return;
+    etat.textContent = "Chargement…";
+    const r = await fetch(dlg.dataset.index!);
+    index = ((await r.json()) as Entree[]).map((e) => ({ ...e, nt: norm(e.t + " " + e.s), nx: norm(e.x) }));
+    etat.textContent = "";
+  }
+
+  // Extrait autour du premier mot trouvé, mots recherchés surlignés.
+  function extrait(e: Entree, mots: string[]) {
+    if (!e.x) return "";
+    const nx = norm(e.x);
+    const trouves = mots.map((m) => nx.indexOf(m)).filter((i) => i >= 0);
+    // Mot présent seulement dans le titre : on montre le début du texte.
+    const i = trouves.length ? Math.max(0, Math.min(...trouves) - 60) : 0;
+    let s = (i > 0 ? "…" : "") + e.x.slice(i, i + 180) + (e.x.length > i + 180 ? "…" : "");
+    s = echap(s);
+    for (const m of mots) {
+      const re = new RegExp(`(${m.split("").map((ch) => ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\p{M}*")})`, "giu");
+      s = s.normalize("NFD").replace(re, "<mark>$1</mark>").normalize("NFC");
+    }
+    return s;
+  }
+
+  function chercher() {
+    if (!index) return;
+    const mots = norm(champ.value).split(/\s+/).filter((m) => m.length > 1);
+    if (!mots.length) {
+      liste.innerHTML = "";
+      etat.textContent = "";
+      return;
+    }
+    const res = index
+      .map((e) => {
+        let score = 0;
+        for (const m of mots) {
+          if (e.nt.includes(m)) score += 10;
+          else if (e.nx.includes(m)) score += 1;
+          else return null;
+        }
+        return { e, score };
+      })
+      .filter((r): r is { e: (typeof index)[number]; score: number } => r !== null)
+      .sort((a, b) => b.score - a.score || a.e.t.localeCompare(b.e.t, "fr"))
+      .slice(0, 30);
+    etat.textContent = res.length ? `${res.length}${res.length === 30 ? "+" : ""} résultat${res.length > 1 ? "s" : ""}` : "Aucun résultat.";
+    liste.innerHTML = res
+      .map(({ e }) => `<li><a href="${base}${e.u}"><span class="r-titre">${echap(e.t)}</span><span class="r-sous mono">${echap(e.s)}</span>${e.x ? `<span class="r-extrait">${extrait(e, mots)}</span>` : ""}</a></li>`)
+      .join("");
+  }
+
+  async function ouvrir() {
+    dlg.showModal();
+    champ.focus();
+    champ.select();
+    await charger();
+    chercher();
+  }
+
+  document.querySelectorAll<HTMLButtonElement>(".recherche-bouton").forEach((b) => b.addEventListener("click", ouvrir));
+  champ.addEventListener("input", chercher);
+  // Clic hors de la fenêtre : fermer.
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+  // Raccourci clavier « / » (hors champ de saisie).
+  document.addEventListener("keydown", (e) => {
+    const cible = e.target as HTMLElement;
+    if (e.key === "/" && !dlg.open && !/^(INPUT|TEXTAREA|SELECT)$/.test(cible.tagName) && !cible.isContentEditable) {
+      e.preventDefault();
+      ouvrir();
+    }
+  });
+</script>
