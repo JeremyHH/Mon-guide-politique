@@ -4,12 +4,13 @@ import { RUBRIQUES } from "../lib/config";
 
 interface Props {
   election: Election;
-  actif: "apercu" | "comparer" | "quiz";
+  actif: "apercu" | "calendrier" | "comparer" | "quiz";
 }
 const { election, actif } = Astro.props;
 const base = `/elections/${election.id}`;
 const onglets = [
-  ["apercu", "Candidats et calendrier", base],
+  ["apercu", "Candidats", base],
+  ["calendrier", "Calendrier", `${base}/calendrier`],
   ["comparer", "Comparer", `${base}/comparer`],
   ...(RUBRIQUES.quiz ? ([["quiz", "Quiz", `${base}/quiz`]] as const) : []),
 ];

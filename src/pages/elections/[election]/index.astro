@@ -2,7 +2,6 @@
 import Base from "../../../layouts/Base.astro";
 import NavElection from "../../../components/NavElection.astro";
 import BandeauVerif from "../../../components/BandeauVerif.astro";
-import Frise from "../../../components/Frise.astro";
 import { logoParti, siteParti } from "../../../lib/partis";
 import { elections, candidatsDe, compteCandidats, presidentiellesPassees, candidatUnique, nomComplet, slugCandidat, STATUTS, lien, type Election } from "../../../lib/data";
 
@@ -121,7 +120,7 @@ const groupes = [
     )}
   </div>
 
-  <Frise election={election} titre="Calendrier" />
+  <p style="margin:0"><a href={lien(`/elections/${election.id}/calendrier`)}>Voir le calendrier de l'élection →</a></p>
 </Base>
 
 <script>

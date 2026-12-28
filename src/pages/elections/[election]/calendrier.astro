@@ -1,0 +1,15 @@
+---
+import Base from "../../../layouts/Base.astro";
+import NavElection from "../../../components/NavElection.astro";
+import Frise from "../../../components/Frise.astro";
+import { elections, type Election } from "../../../lib/data";
+
+export async function getStaticPaths() {
+  return (await elections()).map((e) => ({ params: { election: e.id }, props: { election: e } }));
+}
+const { election } = Astro.props as { election: Election };
+---
+<Base titre={`Calendrier · ${election.data.nom}`} page="elections" description={`Les grandes étapes de l'${election.data.nom.charAt(0).toLowerCase()}${election.data.nom.slice(1)}, des candidatures à la prise de fonction.`}>
+  <NavElection election={election} actif="calendrier" />
+  <Frise election={election} titre="Calendrier" />
+</Base>

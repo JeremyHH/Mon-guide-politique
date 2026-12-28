@@ -28,7 +28,8 @@ export const GET: APIRoute = async () => {
 
   for (const e of await elections()) {
     const base = `/elections/${e.id}`;
-    entrees.push({ t: `${e.data.nom} : candidats et calendrier`, s: "Élection", u: base, x: propre(`${e.data.resume} ${e.data.introCandidats}`) });
+    entrees.push({ t: `${e.data.nom} : les candidats`, s: "Élection", u: base, x: propre(`${e.data.resume} ${e.data.introCandidats}`) });
+    entrees.push({ t: `${e.data.nom} : le calendrier`, s: "Élection", u: `${base}/calendrier`, x: propre(e.data.calendrier.map((c) => `${c.quand} ${c.quoi}`).join(" ")) });
     entrees.push({ t: "Comparer les positions", s: e.data.menu ?? e.data.nom, u: `${base}/comparer`, x: e.data.themes.map((t) => t.nom).join(" ") });
     for (const c of await candidatsDe(e)) {
       const nom = nomComplet(c);
