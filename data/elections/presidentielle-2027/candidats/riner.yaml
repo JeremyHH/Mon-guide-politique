@@ -5,6 +5,8 @@ parti: "Sans étiquette"
 statut: declare
 declaration: 2026-11-09
 bio: "Judoka, triple champion olympique individuel (2012, 2016, 2024). Déclare sa candidature le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux, sans étiquette partisane."
+# Site officiel (vérifié le 28 décembre 2026)
+site: { url: "https://www.riner2027.fr/", type: campagne }
 positions:
   retraites: null
   immigration: null
