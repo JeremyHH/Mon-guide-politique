@@ -68,6 +68,7 @@ const SITES: Record<string, string> = {
   "La France humaniste": "https://lafrancehumaniste.fr/",
   "À nous maintenant": "https://www.anousmaintenant.fr/",
   "Trajectoire": "https://trajectoire2027.fr/",
+  "Mouvement démocrate": "https://www.mouvementdemocrate.fr/",
 };
 
 export function siteParti(parti: string): string | undefined {

@@ -1,0 +1,42 @@
+# Groupes politiques de l'Assemblée nationale et du Sénat.
+# Effectifs relevés sur les pages officielles (voir « source » et « releve ») ; à mettre à jour à chaque changement de groupe.
+# « partis » : parti(s) dont les élus forment l'essentiel du groupe, écrits exactement comme dans les fiches candidats
+# (champ « parti »), pour relier groupes, partis et candidats. Laisser vide quand le groupe ne correspond à aucun parti.
+
+assemblee:
+  nom: Assemblée nationale
+  sieges: 577
+  vacants: 3
+  nonInscrits: 12
+  source: { titre: "Assemblée nationale, effectif des groupes politiques (XVIIe législature)", url: "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif" }
+  releve: 2026-12-29
+  groupes:
+    - { sigle: RN, nom: "Rassemblement national", membres: 117, apparentes: 3, partis: ["Rassemblement national"] }
+    - { sigle: EPR, nom: "Ensemble pour la République", membres: 72, apparentes: 17, partis: ["Renaissance"] }
+    - { sigle: LFI-NFP, nom: "La France insoumise - Nouveau Front populaire", membres: 68, apparentes: 2, partis: ["La France insoumise"] }
+    - { sigle: SOC, nom: "Socialistes et apparentés", membres: 59, apparentes: 8, partis: ["Parti socialiste"] }
+    - { sigle: DR, nom: "Droite républicaine", membres: 40, apparentes: 7, partis: ["Les Républicains"] }
+    - { sigle: EcoS, nom: "Écologiste et social", membres: 39, apparentes: 0, partis: ["Les Écologistes"] }
+    - { sigle: Dem, nom: "Les Démocrates", membres: 35, apparentes: 2, partis: ["Mouvement démocrate"] }
+    - { sigle: HOR, nom: "Horizons & Indépendants", membres: 28, apparentes: 7, partis: ["Horizons"] }
+    - { sigle: LIOT, nom: "Libertés, Indépendants, Outre-mer et Territoires", membres: 24, apparentes: 0, partis: [] }
+    - { sigle: GDR, nom: "Gauche démocrate et républicaine", membres: 17, apparentes: 0, partis: ["Parti communiste français"] }
+    - { sigle: UDR, nom: "Union des droites pour la République", membres: 17, apparentes: 0, partis: ["Union des droites pour la République"] }
+
+senat:
+  nom: Sénat
+  sieges: 348
+  vacants: 0
+  nonInscrits: 3
+  source: { titre: "Sénat, liste des sénateurs par groupes politiques (page mise à jour le 28 décembre 2026)", url: "https://www.senat.fr/senateurs/grp.html" }
+  releve: 2026-12-29
+  groupes:
+    - { sigle: LR, nom: "Les Républicains", membres: 87, apparentes: 21, rattaches: 16, partis: ["Les Républicains"] }
+    - { sigle: UC, nom: "Union centriste et Indépendants", membres: 56, apparentes: 2, rattaches: 5, partis: [] }
+    - { sigle: SER, nom: "Socialiste, écologiste et républicain", membres: 60, apparentes: 2, partis: ["Parti socialiste"] }
+    - { sigle: CRCE-K, nom: "Communiste républicain citoyen et écologiste - Kanaky", membres: 18, partis: ["Parti communiste français"] }
+    - { sigle: RDSE, nom: "Rassemblement démocratique et social européen", membres: 18, partis: [] }
+    - { sigle: RDPI, nom: "Rassemblement des démocrates, progressistes et indépendants", membres: 13, apparentes: 3, partis: ["Renaissance"] }
+    - { sigle: UNT, nom: "Union nationale pour les territoires", membres: 14, rattaches: 1, partis: ["Rassemblement national", "Union des droites pour la République"] }
+    - { sigle: GEST, nom: "Écologiste - Solidarité et territoires", membres: 13, apparentes: 2, partis: ["Les Écologistes"] }
+    - { sigle: LIRT, nom: "Les Indépendants - République et territoires", membres: 14, partis: ["Horizons"] }
