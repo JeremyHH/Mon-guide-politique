@@ -6,7 +6,7 @@ const depot = import.meta.env.PUBLIC_REPO_URL || "https://github.com";
 const signaler = `${depot}/issues/new?template=correction.yml`;
 const historique = `${depot}/commits/main/data`;
 ---
-<Base titre="Méthode" page="methode">
+<Base titre="Méthode" page="methode" description="Comment le guide est fait : sources officielles, choix des candidats, règles pour retenir une position, neutralité de la présentation et corrections.">
   <div class="method">
       <h2 style="font-size:2rem">Méthode</h2>
       <div><h3>Les fiches {RUBRIQUES.institutions ? "institutions et vote" : "sur le vote"}</h3><p>Elles décrivent les règles en vigueur, à partir de la Constitution, du Code électoral et des sites officiels (Légifrance, Conseil constitutionnel, service-public, vie-publique). Chaque fiche indique ses sources et sa date de mise à jour. Elles expliquent les règles sans prendre parti sur les réformes possibles.</p></div>

@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
+import sitemap from "@astrojs/sitemap";
 
 // SITE et BASE sont fournis par le workflow de déploiement (GitHub Pages).
 const base = process.env.BASE || "/";
@@ -22,4 +23,6 @@ export default defineConfig({
   base,
   trailingSlash: "ignore",
   markdown: { rehypePlugins: [liensInternes] },
+  // sitemap-index.xml pour les moteurs de recherche (URL absolues tirées de SITE).
+  integrations: [sitemap({ filter: (page) => !/\/recherche\.json$/.test(page) })],
 });

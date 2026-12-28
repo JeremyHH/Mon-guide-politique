@@ -7,7 +7,7 @@ import { RUBRIQUES } from "../../lib/config";
 const suivies = await elections();
 const scrutins = await getCollection("scrutins");
 ---
-<Base titre="Élections" page="elections">
+<Base titre="Élections" page="elections" description="Les élections suivies : les candidats, leurs positions comparées thème par thème avec leurs sources, et un quiz de proximité.">
   <div>
     <h2 style="font-size:2rem">Élections</h2>
     <p class="lede">Pour chaque scrutin suivi : les candidats et leurs positions comparées thème par thème{RUBRIQUES.quiz && ", ainsi qu'un quiz de proximité"}.</p>

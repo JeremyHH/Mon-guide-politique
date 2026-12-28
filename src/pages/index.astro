@@ -10,7 +10,7 @@ const compte = prochaine ? await compteCandidats(prochaine) : null;
 const institutions = RUBRIQUES.institutions ? (await fiches("institutions")).slice(0, 4) : [];
 const slug = (id: string) => id.split("/")[1];
 ---
-<Base titre="Accueil" page="accueil">
+<Base titre="Accueil" page="accueil" description="Comprendre les institutions, savoir s'inscrire et voter, comparer ce que proposent les candidats à la présidentielle 2027 : un guide neutre, sourcé, sans publicité ni collecte de données.">
   <div class="hero bandeau">
     <div>
       <span class="label">Vie démocratique · France</span>

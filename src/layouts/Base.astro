@@ -9,14 +9,39 @@ interface Props {
   page: "accueil" | "institutions" | "voter" | "elections" | "comprendre" | "methode";
 }
 const { titre, description = "Savoir voter, comparer les candidats : un guide neutre et sourcé de la vie démocratique française.", page } = Astro.props;
+const titrePage = page === "accueil" ? "Mon guide politique : comprendre, voter, choisir" : `${titre} · Mon guide politique`;
+const canonique = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
+const image = Astro.site ? new URL(lien("/icones/partage.png"), Astro.site).href : undefined;
+const accueil = Astro.site ? new URL(lien("/"), Astro.site).href : undefined;
+const donnees = page === "accueil" && accueil ? JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Mon guide politique",
+  url: accueil,
+  inLanguage: "fr-FR",
+  description,
+  publisher: { "@type": "Organization", name: "Zgougy", url: "https://zgougy.fr/" },
+}) : undefined;
 ---
 <!doctype html>
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{page === "accueil" ? "Mon guide politique" : `${titre} · Mon guide politique`}</title>
+    <title>{titrePage}</title>
     <meta name="description" content={description} />
+    {canonique && <link rel="canonical" href={canonique} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mon guide politique" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content={titrePage} />
+    <meta property="og:description" content={description} />
+    {canonique && <meta property="og:url" content={canonique} />}
+    {image && <meta property="og:image" content={image} />}
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {donnees && <script type="application/ld+json" set:html={donnees} />}
     <link rel="manifest" href={lien("/manifest.webmanifest")} />
     <meta name="theme-color" content="#14286b" />
     <meta name="mobile-web-app-capable" content="yes" />
