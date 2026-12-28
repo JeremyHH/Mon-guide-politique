@@ -26,7 +26,7 @@ const donnees = {
   questions: questions.map((q) => q.positions),
 };
 ---
-<Base titre={`Quiz · ${election.data.nom}`} page="elections">
+<Base titre={`Quiz · ${election.data.nom}`} page="elections" description={`${election.data.nom} : répondez aux affirmations et voyez de quels candidats vous êtes le plus proche. Le score se calcule dans votre navigateur, rien n'est envoyé.`}>
   <BandeauVerif slot="bandeau" />
   <NavElection election={election} actif="quiz" />
   <div>

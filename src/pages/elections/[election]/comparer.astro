@@ -27,7 +27,7 @@ const donnees = {
   })),
 };
 ---
-<Base titre={`Comparer · ${election.data.nom}`} page="elections">
+<Base titre={`Comparer · ${election.data.nom}`} page="elections" description={`${election.data.nom} : les positions des candidats comparées thème par thème, une phrase sourcée par case.`}>
   <BandeauVerif slot="bandeau" />
   <NavElection election={election} actif="comparer" />
   <div>
