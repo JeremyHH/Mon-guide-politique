@@ -1,0 +1,49 @@
+---
+import { hemicycle } from "../lib/hemicycle";
+import { total, type Chambre } from "../lib/partisListe";
+
+interface Props {
+  chambre: Chambre;
+  /** Sigles des groupes à mettre en avant ; les autres sièges sont estompés. Tous en couleur si absent. */
+  surligne?: string[];
+}
+const { chambre: c, surligne } = Astro.props;
+const GRIS = "#9aa0ad";
+const detail = (g: Chambre["groupes"][number]) =>
+  [g.apparentes && `${g.apparentes} apparenté${g.apparentes > 1 ? "s" : ""}`, g.rattaches && `${g.rattaches} rattaché${g.rattaches > 1 ? "s" : ""}`]
+    .filter(Boolean).join(", ");
+// De la gauche vers la droite : groupes dans l'ordre du fichier, puis non-inscrits et sièges vacants.
+const blocs = [
+  ...c.groupes.map((g) => ({ sigle: g.sigle, nom: g.nom, n: total(g), couleur: g.couleur, detail: detail(g), vide: false })),
+  { sigle: "NI", nom: "Non-inscrits (aucun groupe)", n: c.nonInscrits, couleur: GRIS, detail: "", vide: false },
+  ...(c.vacants ? [{ sigle: "—", nom: "Sièges vacants", n: c.vacants, couleur: GRIS, detail: "", vide: true }] : []),
+].filter((b) => b.n > 0);
+const { sieges, r } = hemicycle(c.sieges);
+let i = 0;
+const places = blocs.map((b) => ({ ...b, sieges: sieges.slice(i, (i += b.n)), estompe: !!surligne && !surligne.includes(b.sigle) }));
+const centre = surligne ? places.filter((b) => !b.estompe).reduce((n, b) => n + b.n, 0) : c.sieges;
+const de = c.nom === "Sénat" ? "du Sénat" : "de l'Assemblée nationale";
+---
+<svg class="partis-hemicycle" viewBox="-1.04 -1.04 2.08 1.12" role="img"
+  aria-label={`Répartition des ${c.sieges} sièges ${de}, de la gauche vers la droite : ${blocs.map((b) => `${b.sigle} ${b.n}`).join(", ")}`}>
+  {places.map((b) => (
+    <g fill={b.vide ? "none" : b.couleur} stroke={b.vide ? b.couleur : "none"} stroke-width={r / 3} opacity={b.estompe ? 0.16 : undefined}>
+      <title>{b.sigle} · {b.nom} : {b.n}</title>
+      {b.sieges.map((p) => <circle cx={p.x.toFixed(4)} cy={(-p.y).toFixed(4)} r={r.toFixed(4)} />)}
+    </g>
+  ))}
+  <text x="0" y="-0.06" text-anchor="middle" class="partis-hemi-total">{centre}</text>
+</svg>
+<p class="partis-sens mono"><span>← gauche</span><span>droite →</span></p>
+{!surligne && (
+  <ul class="partis-legende">
+    {blocs.map((b) => (
+      <li>
+        <span class={b.vide ? "partis-puce vide" : "partis-puce"} style={`--c:${b.couleur}`}></span>
+        <span class="partis-sigle" title={b.nom}>{b.sigle}</span>
+        <span class="partis-nb">{b.n}</span>
+        <span class="partis-nom">{b.nom}{b.detail && <span class="mono"> · dont {b.detail}</span>}</span>
+      </li>
+    ))}
+  </ul>
+)}
