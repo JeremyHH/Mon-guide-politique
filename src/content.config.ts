@@ -240,6 +240,7 @@ const parlement = defineCollection({
     groupes: z.array(
       z.object({
         sigle: z.string(),
+        couleur: z.string().regex(/^#[0-9a-f]{6}$/i),
         nom: z.string(),
         membres: z.number().int().min(0),
         apparentes: z.number().int().min(0).default(0),
