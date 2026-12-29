@@ -2,6 +2,7 @@
 import { elections, candidatsDe, fiches, lien, nomComplet, slugCandidat } from "../lib/data";
 import { RUBRIQUES } from "../lib/config";
 import Recherche from "./Recherche.astro";
+import { listePartis } from "../lib/partisListe";
 
 interface Props {
   page: "accueil" | "institutions" | "voter" | "elections" | "comprendre" | "methode";
@@ -19,6 +20,11 @@ const prochaine = (await elections()).find((e) => +e.data.date >= Date.now() - 8
 const candidatsMenu = prochaine
   ? (await candidatsDe(prochaine)).map((c) => ({ nom: nomComplet(c), href: `/elections/${prochaine.id}/candidats/${slugCandidat(c)}` }))
   : [];
+
+// Une fiche par parti, par ordre alphabétique.
+const partisMenu = (await listePartis()).partis
+  .map((p) => ({ nom: p.nom, href: `/partis/${p.slug}` }))
+  .sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 
 const versFiches = async (rubrique: "institutions" | "voter") =>
   (await fiches(rubrique)).map((f) => ({ nom: f.data.titre, href: `/${rubrique}/${slug(f.id)}` }));
@@ -65,7 +71,10 @@ const menu: Entree[] = [
     id: "comprendre",
     nom: "Comprendre",
     href: "/budget-etat",
-    groupes: [{ liens: [{ nom: "Le budget de l'État", href: "/budget-etat" }, { nom: "Les partis politiques", href: "/partis" }] }],
+    groupes: [
+      { liens: [{ nom: "Le budget de l'État", href: "/budget-etat" }, { nom: "Les partis politiques", href: "/partis" }] },
+      { titre: "Partis", liens: partisMenu, classe: "sm-candidats" },
+    ],
   },
   { id: "methode", nom: "Méthode", href: "/methode" },
 ];

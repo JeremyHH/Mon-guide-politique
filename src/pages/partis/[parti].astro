@@ -1,0 +1,91 @@
+---
+import Base from "../../layouts/Base.astro";
+import Hemicycle from "../../components/Hemicycle.astro";
+import { nomComplet, slugCandidat, lien, dateFr, STATUTS } from "../../lib/data";
+import { logoParti, siteParti } from "../../lib/partis";
+import { listePartis, total, type Chambre, type Parti } from "../../lib/partisListe";
+
+export async function getStaticPaths() {
+  const { partis } = await listePartis();
+  return partis.map((p) => ({ params: { parti: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: Parti };
+const { AN, SE, election } = await listePartis();
+const logo = logoParti(p.nom), site = siteParti(p.nom);
+const pct = (n: number, c: Chambre) => `${((100 * n) / c.sieges).toLocaleString("fr-FR", { maximumFractionDigits: 1 })} %`;
+const detail = (g: Chambre["groupes"][number]) =>
+  [g.apparentes && `${g.apparentes} apparenté${g.apparentes > 1 ? "s" : ""}`, g.rattaches && `${g.rattaches} rattaché${g.rattaches > 1 ? "s" : ""}`]
+    .filter(Boolean).join(", ");
+const chambres = [
+  { c: AN, groupes: p.an, elu: "député", ou: "à l'Assemblée nationale" },
+  { c: SE, groupes: p.se, elu: "sénateur", ou: "au Sénat" },
+];
+const pluriel = (n: number, mot: string) => `${n} ${mot}${n > 1 ? "s" : ""}`;
+---
+<Base titre={`${p.nom} · Les partis politiques`} page="comprendre" description={`${p.nom} : ses groupes et ses sièges à l'Assemblée nationale et au Sénat, et ses candidats à la présidentielle.`}>
+  <article class="fiche-parti">
+    <div class="sheet fiche-entete">
+      <a class="back" href={lien("/partis")}>← Les partis politiques</a>
+      <div class="parti-entete">
+        {logo && <img class="parti-logo-fiche" src={lien(logo.fichier)} alt={`Logo : ${p.nom}`} height="72" />}
+        <div>
+          <h1>{p.nom}</h1>
+          {site && <a class="parti-site" href={site} rel="noopener">Site officiel : {new URL(site).hostname.replace(/^www\./, "")} ↗</a>}
+        </div>
+      </div>
+    </div>
+
+    <div class="budget-paire partis-chambres">
+      {chambres.map(({ c, groupes, elu, ou }, i) => {
+        const n = groupes.reduce((s, g) => s + total(g), 0);
+        return (
+          <section class={i === 0 ? "budget-annee partis-chambre" : "budget-annee partis-chambre senat"}>
+            <h2>{c.nom}</h2>
+            {groupes.length ? (
+              <>
+                <p class="parti-chiffre"><strong>{pluriel(n, elu)}</strong> sur {c.sieges} ({pct(n, c)})</p>
+                <Hemicycle chambre={c} surligne={groupes.map((g) => g.sigle)} />
+                <ul class="parti-groupes">
+                  {groupes.map((g) => (
+                    <li>
+                      <span class="partis-puce" style={`--c:${g.couleur}`}></span>
+                      <span><strong>{g.sigle}</strong> · {g.nom} : {pluriel(total(g), elu)}{detail(g) && <span class="mono"> (dont {detail(g)})</span>}
+                        {g.partis.length > 1 && <span class="partis-vide"> · groupe commun avec {g.partis.filter((x) => x !== p.nom).join(", ")}</span>}</span>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <p class="partis-vide">Pas de groupe {ou}. Ses éventuels élus siègent dans un autre groupe ou parmi les non-inscrits.</p>
+            )}
+            <p class="mono src">Effectifs relevés le {dateFr(new Date(c.releve))}. Source : <a href={c.source.url} rel="noopener">{c.source.titre}</a>.</p>
+          </section>
+        );
+      })}
+    </div>
+
+    {election && (
+      <section class="fiche-section budget-bloc">
+        <h2 class="fiche-titre">{election.data.menu ?? election.data.nom}</h2>
+        {p.declares.length ? (
+          <div class="ballots bulletins parti-candidats">
+            {p.declares.map((c) => (
+              <div class="ballot-cell">
+                <div class="ballot">
+                  {c.data.photo ? <img class="ballot-photo" src={lien(c.data.photo.fichier)} alt="" width="120" height="160" loading="lazy" /> : <span class="ballot-photo sans-photo" title="Pas de photo sous licence libre disponible">{c.data.prenom[0]}{c.data.nom[0]}</span>}
+                  <a class="name ballot-lien" href={lien(`/elections/${election.id}/candidats/${slugCandidat(c)}`)}>{nomComplet(c)}</a>
+                  <span class="status"><span class="pill ok">{STATUTS[c.data.statut]}</span></span>
+                </div>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <p class="partis-vide">Pas de candidature déclarée pour l'instant.</p>
+        )}
+        {p.retires.length > 0 && <p class="partis-retire">{p.retires.length > 1 ? "Candidatures retirées" : "Candidature retirée"} : {p.retires.map(nomComplet).join(", ")}.</p>}
+        <p class="mono src"><a href={lien(`/elections/${election.id}`)}>Tous les candidats</a> · <a href={lien(`/elections/${election.id}/comparer`)}>Comparer les positions</a></p>
+      </section>
+    )}
+    {logo && <p class="mono src">Logo : <a href={logo.source} rel="noopener">Wikimedia Commons</a> ({logo.licence}).</p>}
+  </article>
+</Base>
