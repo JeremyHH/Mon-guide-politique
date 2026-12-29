@@ -3,13 +3,25 @@ import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { elections, candidatsDe, nomComplet, slugCandidat, parNom, lien, dateFr } from "../lib/data";
 import { logoParti, siteParti } from "../lib/partis";
+import { hemicycle } from "../lib/hemicycle";
 
 type Chambre = Awaited<ReturnType<typeof getCollection<"parlement">>>[number]["data"];
 type Groupe = Chambre["groupes"][number];
 const chambres = Object.fromEntries((await getCollection("parlement")).map((c) => [c.id, c.data])) as Record<"assemblee" | "senat", Chambre>;
 const AN = chambres.assemblee, SE = chambres.senat;
 const total = (g: Groupe) => g.membres + g.apparentes + g.rattaches;
-const tries = (c: Chambre) => [...c.groupes].sort((a, b) => total(b) - total(a) || a.sigle.localeCompare(b.sigle, "fr"));
+// Sièges de l'hémicycle, de la gauche vers la droite : groupes dans l'ordre du fichier, puis non-inscrits et sièges vacants.
+const GRIS = "#9aa0ad";
+const blocs = (c: Chambre) => [
+  ...c.groupes.map((g) => ({ sigle: g.sigle, nom: g.nom, n: total(g), couleur: g.couleur, detail: detail(g), vide: false })),
+  { sigle: "NI", nom: "Non-inscrits (aucun groupe)", n: c.nonInscrits, couleur: GRIS, detail: "", vide: false },
+  ...(c.vacants ? [{ sigle: "—", nom: "Sièges vacants", n: c.vacants, couleur: GRIS, detail: "", vide: true }] : []),
+].filter((b) => b.n > 0);
+const plan = (c: Chambre) => {
+  const { sieges, r } = hemicycle(c.sieges);
+  let i = 0;
+  return { r, blocs: blocs(c).map((b) => ({ ...b, sieges: sieges.slice(i, (i += b.n)) })) };
+};
 
 // Candidats de la prochaine élection (la même que dans le menu), pour les relier à leur parti.
 const election = (await elections()).find((e) => +e.data.date >= Date.now() - 86400000 * 30);
@@ -65,39 +77,53 @@ const elus = (c: Chambre, n: number) => `${n} ${c === AN ? "député" : "sénate
 
   <div class="budget-paire partis-chambres">
     {[AN, SE].map((c, i) => {
-      const liste = tries(c);
-      const max = Math.max(...liste.map(total));
+      const { r, blocs } = plan(c);
       return (
         <section class={i === 0 ? "budget-annee partis-chambre" : "budget-annee partis-chambre senat"}>
           <h2>{c.nom}</h2>
-          <p class="mono" style="margin:0;color:var(--muted)">{c.sieges} sièges · effectifs relevés le {dateFr(new Date(c.releve))}</p>
-          <ul class="partis-barres">
-            {liste.map((g) => (
+          <p class="mono" style="margin:0;color:var(--muted)">{c.sieges} sièges · majorité absolue : {majorite(c)} · effectifs relevés le {dateFr(new Date(c.releve))}</p>
+          <svg class="partis-hemicycle" viewBox="-1.04 -1.04 2.08 1.12" role="img" aria-label={`Répartition des ${c.sieges} sièges ${c === SE ? "du Sénat" : "de l'Assemblée nationale"}, de la gauche vers la droite : ${blocs.map((b) => `${b.sigle} ${b.n}`).join(", ")}`}>
+            {blocs.map((b) => (
+              <g fill={b.vide ? "none" : b.couleur} stroke={b.vide ? b.couleur : "none"} stroke-width={r / 3}>
+                <title>{b.sigle} · {b.nom} : {b.n}</title>
+                {b.sieges.map((p) => <circle cx={p.x.toFixed(4)} cy={(-p.y).toFixed(4)} r={r.toFixed(4)} />)}
+              </g>
+            ))}
+            <text x="0" y="-0.06" text-anchor="middle" class="partis-hemi-total">{c.sieges}</text>
+          </svg>
+          <p class="partis-sens mono"><span>← gauche</span><span>droite →</span></p>
+          <ul class="partis-legende">
+            {blocs.map((b) => (
               <li>
-                <span class="partis-sigle" title={g.nom}>{g.sigle}</span>
-                <span class="partis-barre"><span style={`width:${(100 * total(g)) / max}%`}></span></span>
-                <span class="partis-nb">{total(g)}</span>
-                <span class="partis-nom">{g.nom}{detail(g) && <span class="mono"> · dont {detail(g)}</span>}</span>
+                <span class={b.vide ? "partis-puce vide" : "partis-puce"} style={`--c:${b.couleur}`}></span>
+                <span class="partis-sigle" title={b.nom}>{b.sigle}</span>
+                <span class="partis-nb">{b.n}</span>
+                <span class="partis-nom">{b.nom}{b.detail && <span class="mono"> · dont {b.detail}</span>}</span>
               </li>
             ))}
-            <li class="partis-autre"><span class="partis-sigle">NI</span><span class="partis-barre"><span style={`width:${(100 * c.nonInscrits) / max}%`}></span></span><span class="partis-nb">{c.nonInscrits}</span><span class="partis-nom">Non-inscrits (aucun groupe)</span></li>
-            {c.vacants > 0 && <li class="partis-autre"><span class="partis-sigle">—</span><span class="partis-barre"><span style={`width:${(100 * c.vacants) / max}%`}></span></span><span class="partis-nb">{c.vacants}</span><span class="partis-nom">Sièges vacants</span></li>}
           </ul>
           <p class="mono src">Source : <a href={c.source.url} rel="noopener">{c.source.titre}</a>.</p>
         </section>
       );
     })}
   </div>
+  <p class="mono note-justice partis-note-ordre">Les groupes sont placés de la gauche vers la droite dans l'ordre habituel des schémas de l'hémicycle ; ce placement est une convention et ne dit rien de leurs votes au cas par cas. Les non-inscrits, qui n'appartiennent à aucun groupe, sont placés à droite en gris, par convention également.</p>
 
   <section class="fiche-section budget-bloc">
     <h2 class="fiche-titre">Les partis, leurs élus et leurs candidats</h2>
     <p class="mono note-justice">Groupe où siègent l'essentiel des élus du parti, effectif total du groupe (apparentés et rattachés compris){election && <>, et candidatures à {election.data.menu ?? election.data.nom}</>}. Classement par nombre de sièges à l'Assemblée, puis au Sénat.</p>
+    <div class="filtres partis-filtres" role="group" aria-label="Filtrer les partis">
+      <label class="filtre-case"><input type="checkbox" data-filtre="an" checked /> Présent à l'Assemblée nationale</label>
+      <label class="filtre-case"><input type="checkbox" data-filtre="se" checked /> Présent au Sénat</label>
+      <label class="filtre-case"><input type="checkbox" data-filtre="aucun" /> Sans groupe au Parlement</label>
+      <span class="mono partis-compte" aria-live="polite"></span>
+    </div>
     <div class="partis-grille">
       {[...avecElus, ...sansElus].map((p) => {
         const logo = logoParti(p.nom), site = siteParti(p.nom);
         const titre = <>{logo && <img class="parti-logo-carte" src={lien(logo.fichier)} alt="" height="28" loading="lazy" />}{p.nom}</>;
         return (
-          <article class="partis-carte">
+          <article class="partis-carte" data-an={p.an.length ? "1" : undefined} data-se={p.se.length ? "1" : undefined}>
             <h3>{site ? <a href={site} rel="noopener" title={`Site de ${p.nom}`}>{titre}</a> : titre}</h3>
             <dl>
               <div><dt>Assemblée</dt><dd>{p.an.length ? p.an.map((g) => <span title={g.nom}>{g.sigle} · {elus(AN, total(g))}</span>) : <span class="partis-vide">Pas de groupe</span>}</dd></div>
@@ -116,3 +142,22 @@ const elus = (c: Chambre, n: number) => `${n} ${c === AN ? "député" : "sénate
     <p class="mono src">Les groupes LIOT et RDSE ainsi que l'Union centriste réunissent des élus de plusieurs formations sans parti dominant ; ils ne sont rattachés à aucun parti ici. Les candidats sans étiquette ne figurent pas dans cette liste : voir <a href={election ? lien(`/elections/${election.id}`) : lien("/elections")}>tous les candidats</a>.</p>
   </section>
 </Base>
+
+<script>
+  const cases = [...document.querySelectorAll<HTMLInputElement>(".partis-filtres input")];
+  const cartes = [...document.querySelectorAll<HTMLElement>(".partis-carte")];
+  const compte = document.querySelector<HTMLElement>(".partis-compte")!;
+  const filtrer = () => {
+    const actifs = new Set(cases.filter((c) => c.checked).map((c) => c.dataset.filtre));
+    let n = 0;
+    for (const carte of cartes) {
+      const an = "an" in carte.dataset, se = "se" in carte.dataset;
+      const visible = actifs.size === 0 || (actifs.has("an") && an) || (actifs.has("se") && se) || (actifs.has("aucun") && !an && !se);
+      carte.hidden = !visible;
+      if (visible) n++;
+    }
+    compte.textContent = `${n} parti${n > 1 ? "s" : ""} sur ${cartes.length}`;
+  };
+  cases.forEach((c) => c.addEventListener("change", filtrer));
+  filtrer();
+</script>
